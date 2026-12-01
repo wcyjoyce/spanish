@@ -1,6 +1,6 @@
 # Spanish Learning Plan (Castilian Spanish, from Spain)
 
-_Created: 2026-12-01 · Runs: Tue 1 Dec 2026 → Sun 4 Jul 2027 (31 weeks) · Status: DRAFT, awaiting learner review_
+_Created: 2026-12-01 · Runs: Tue 1 Dec 2026 → Sun 4 Jul 2027 (31 weeks) · Status: v2, revised after learner review_
 
 ---
 
@@ -27,7 +27,7 @@ Benchmarks: approximate guided learning hours per CEFR level (Cambridge English 
 | Goal | Level it needs | Hours you'll have at 9 hrs/week | Verdict |
 |---|---|---|---|
 | **Milestone 1, 31 Mar 2027:** get around when travelling | High A1 to A2 (≈ 150–200 h) | ≈ **150 h** | ✅ **On track** for confident survival travel: ordering, directions, transport, hotels, small talk. At about 11 hrs/week you'd arrive at a comfortable A2 |
-| **Milestone 2, 30 Jun 2027:** read news and books *without trouble*, hold social conversations with native speakers, understand Spanish media | **B2** (≈ 500–600 h) | ≈ **270 h** | ❌ **Gap.** 9 hrs/week gets you to roughly **A2+ / low B1** by June |
+| **Milestone 2, 30 Jun 2027.** **Priority:** hold social conversations with native speakers; read news and books without trouble. **Reach goal:** understand Spanish media | Conversation: B1. Comfortable news reading: B1+ to B2 (≈ 400–500 h). Media at native speed: B2+ | ≈ **270 h** | ❌ **Gap, now smaller.** 9 hrs/week gets you to roughly **A2+ / low B1** by June |
 
 **a) Extra commitment needed to close the gap**
 | Target by 30 Jun | Total hours | Weekly commitment |
@@ -38,7 +38,7 @@ Benchmarks: approximate guided learning hours per CEFR level (Cambridge English 
 **b) Realistic expectation within the timeline**
 - At **9 hrs/week**: travel-ready in March. By June: graded readers and slow news, simple conversations on familiar topics, Spanish TV with Spanish subtitles while catching the gist.
 - With **Boost (≈ 12 hrs/week)**: about B1 by June. That's a reasonable version of "fluent enough", with B2 to follow in roughly Q4 2027.
-- **Recommendation:** keep 9 hrs/week through March. From April (Phase 3), add the **Boost**: +30 min/day of immersion, meaning a Spanish podcast or series, or a graded reader. Passive listening counts, so this is the least painful way to add hours.
+- **Recommendation:** keep 9 hrs/week through March. From April (Phase 3), add the **Boost**: +30 min/day aimed at your two priorities. That means **reading** (graded readers, then real news) and **conversation practice** (a weekly language exchange or online tutor from Phase 4). Media stays a reach goal, so podcasts and series sit in the passive-listening slot. They aren't required.
 
 ---
 
@@ -48,7 +48,7 @@ Benchmarks: approximate guided learning hours per CEFR level (Cambridge English 
 Dec ─────── Jan ─────────────────── Mar ───── Apr ──────────── May ──── Jun ──── Jul
 │ Phase 1    │ Phase 2                    │ Phase 3              │ Phase 4          │
 │ Foundations│ Travel survival            │ Conversation+reading │ Real-world Spanish│
-│ W1–W5      │ W6–W18                     │ W19–W25              │ W26–W31           │
+│ W1–W5      │ W6–W18                     │ W19–W26              │ W27–W31           │
 │ → A1 start │ → A1+/A2  ★M1 31 Mar       │ → A2+                │ → B1-ish ★M2 30 Jun│
 ```
 
@@ -56,8 +56,8 @@ Dec ─────── Jan ────────────────�
 |---|---|---|---|---|
 | 1. Foundations | W1–W5 | 1 Dec – 3 Jan | Pronounce anything you read, survival phrases, the present tense basics | A1 (starting) |
 | 2. Travel survival | W6–W18 | 4 Jan – 4 Apr | Handle every common travel situation in Spain | A1+ / A2 |
-| 3. Conversation and reading | W19–W25 | 5 Apr – 23 May | Tell stories in the past, give opinions, read graded readers | A2+ |
-| 4. Real-world Spanish | W26–W31 | 24 May – 4 Jul | News, media, natural social conversation | B1 (with Boost) |
+| 3. Conversation and reading | W19–W26 | 5 Apr – 30 May | Tell stories in the past, give opinions, read graded readers | A2+ |
+| 4. Real-world Spanish | W27–W31 | 31 May – 4 Jul | Natural social conversation and news reading (priority); media (reach goal) | B1 (with Boost) |
 
 ---
 
@@ -65,13 +65,17 @@ Dec ─────── Jan ────────────────�
 
 | Type | When | What happens | Saved to |
 |---|---|---|---|
-| 🔁 Weekly review | Every **Saturday** | 15-min mixed recall quiz plus a speaking task on the week's topics. Weak items are carried into next week | `lessons/` |
-| 📊 Monthly progress report | Last Saturday of each month: 26 Dec, 30 Jan, 27 Feb, 24 Apr, 29 May | Hours logged, words known, skills self-rating, my assessment, plan adjustments | `progress/` |
-| ✅ Checkpoint 1: Foundations | W5 (by 3 Jan) | Read 20 unseen words aloud correctly; 1-min self-introduction; numbers 0–100 | `progress/` |
-| ✅ Checkpoint 2: Halfway to travel-ready | W12 (by 21 Feb) | 5-min role-play: order a meal and ask for directions, with no English | `progress/` |
+All checkpoints now fall on a **month-end weekend** and share a session with that month's progress report. That gives one "big look back" per month instead of scattered dates.
+
+| Type | When | What happens | Saved to |
+|---|---|---|---|
+| 🔁 Weekly review | Every **weekend**: Saturday by default, Sunday when you prefer | 15-min mixed recall quiz plus a speaking task on the week's topics. Weak items are carried into next week | `lessons/` |
+| 📊 Monthly progress report | Month-end weekend: 2–3 Jan (covers Dec), 30–31 Jan, 27–28 Feb, 31 Mar (with M1), 24–25 Apr, 29–30 May, 30 Jun (with M2) | Hours logged, words known, skills self-rating, my assessment, plan adjustments | `progress/` |
+| ✅ Checkpoint 1: Foundations | **2–3 Jan**, end of Phase 1, with the Dec report | Read 20 unseen words aloud correctly; 1-min self-introduction; numbers 0–100 | `progress/` |
+| ✅ Checkpoint 2: Halfway to travel-ready | **27–28 Feb**, with the Feb report | 5-min role-play: order a meal and ask for directions, with no English | `progress/` |
 | ★ **Milestone 1: Travel-ready** | **W18 (31 Mar)** | Full simulated trip: arrival → metro → hotel check-in → tapas bar → shopping → pharmacy → small talk. Read a menu and signs. Pass = complete it all in Spanish with only minor errors | `progress/` |
-| ✅ Checkpoint 3: Conversation | W25 (by 23 May) | 10-min conversation about your past and your plans; read a graded-reader chapter; summarise a slow news item | `progress/` |
-| ★ **Milestone 2: Fluency check** | **W31 (30 Jun)** | 15-min social conversation; read a real short news article; summarise a Spanish podcast or TV clip. Graded against the B1/B2 descriptors | `progress/` |
+| ✅ Checkpoint 3: Conversation | **29–30 May**, end of Phase 3, with the May report | 10-min conversation about your past and your plans; read a graded-reader chapter; summarise a slow news item | `progress/` |
+| ★ **Milestone 2: Fluency check** | **W31 (30 Jun)** | **Priority:** 15-min social conversation (role-played native-speaker chat) and reading a real short news article plus a book excerpt, then discussing them. **Reach:** summarise a Spanish podcast or TV clip. Graded against the B1/B2 descriptors | `progress/` |
 
 ---
 
@@ -85,8 +89,8 @@ Each week runs Monday to Sunday. Week 1 starts on Tuesday 1 Dec. **G** = grammar
 | 1 | 1–6 Dec | **Sounds of Spain and survival phrases** | Letter sounds (5 vowels, the "th" sound for c/z, j, r/rr, ñ, ll, silent h); 3 stress rules and written accents; *ser* (yo/tú/usted) | 20 survival phrases; greetings; *me llamo…, soy de…* | 🔁 |
 | 2 | 7–13 Dec | **Numbers and the bar** | Masculine/feminine nouns and *el/la/un/una*; plurals; *quiero / tengo* | Numbers 0–100, prices, ordering drinks (*un café con leche, una caña, vale*) | 🔁 |
 | 3 | 14–20 Dec | **All about me** | Present tense of regular -ar/-er/-ir verbs; *tú* vs *usted* vs *vosotros* | Nationality, job, family, where you live | 🔁 |
-| 4 | 21–27 Dec | **Light week 🎄 (≈ 5 h)** | *ser* vs *estar* (introduction) | Feelings, location, Christmas in Spain (*Nochebuena, Reyes*) | 📊 26 Dec |
-| 5 | 28 Dec – 3 Jan | **Light week, consolidation (≈ 5 h)** | Review everything so far | Recycle Weeks 1–4 | ✅ CP1 |
+| 4 | 21–27 Dec | **Light week 🎄 (≈ 5 h)** | *ser* vs *estar* (introduction) | Feelings, location, Christmas in Spain (*Nochebuena, Reyes*) | 🔁 |
+| 5 | 28 Dec – 3 Jan | **Light week, consolidation (≈ 5 h)** | Review everything so far | Recycle Weeks 1–4 | ✅ CP1, 📊 |
 
 ### Phase 2: Travel survival (W6–W18)
 | Wk | Dates | Theme | G | V/S | Check |
@@ -97,33 +101,33 @@ Each week runs Monday to Sunday. Week 1 starts on Tuesday 1 Dec. **G** = grammar
 | 9 | 25–31 Jan | **Hotels** | *tener, necesitar, poder* + infinitive | Booking, checking in, sorting out problems | 📊 30 Jan |
 | 10 | 1–7 Feb | **Shopping and markets** | *este/ese* (this/that); adjective agreement | Sizes, colours, *¿cuánto cuesta?*, markets | 🔁 |
 | 11 | 8–14 Feb | **Likes and small talk** | *gustar, encantar* | Weather, hobbies, food opinions | 🔁 |
-| 12 | 15–21 Feb | **Making plans** | *ir a* + infinitive (going to) | Invitations, *quedar*, accepting and declining | ✅ CP2 |
-| 13 | 22–28 Feb | **Daily routine** | Reflexive verbs; stem-changing verbs (e→ie, o→ue) | Daily routine, schedules | 📊 27 Feb |
+| 12 | 15–21 Feb | **Making plans** | *ir a* + infinitive (going to) | Invitations, *quedar*, accepting and declining | 🔁 |
+| 13 | 22–28 Feb | **Daily routine** | Reflexive verbs; stem-changing verbs (e→ie, o→ue) | Daily routine, schedules | ✅ CP2, 📊 |
 | 14 | 1–7 Mar | **What I've done today** | *Pretérito perfecto* (*he comido*): Spain's everyday recent past | Today and this week, travel experiences | 🔁 |
 | 15 | 8–14 Mar | **Health and emergencies** | *doler* (works like *gustar*) | Pharmacy, doctor, *me duele…*, emergencies | 🔁 |
 | 16 | 15–21 Mar | **Yesterday and last trip** | *Pretérito indefinido*, regular verbs | Telling simple past events | 🔁 |
 | 17 | 22–28 Mar | **Trip simulation week** | Gap-fixing | Full role-plays of a trip | 🔁 |
 | 18 | 29 Mar – 4 Apr | **★ Milestone 1 (31 Mar)** | Review | Travel-ready assessment | ★ M1, 📊 |
 
-### Phase 3: Conversation and reading (W19–W25). Boost recommended from here
+### Phase 3: Conversation and reading (W19–W26). Boost recommended from here
 | Wk | Dates | Theme | G | V/S | Check |
 |---|---|---|---|---|---|
 | 19 | 5–11 Apr | **Telling stories** | Irregular past forms (*fui, tuve, hice, estuve*) | Anecdotes, weekends, trips | 🔁 |
 | 20 | 12–18 Apr | **Describing the past** | *Imperfecto* (the "used to / was doing" past) | Childhood, how things used to be | 🔁 |
-| 21 | 19–25 Apr | **Two pasts together** | *Indefinido* vs *imperfecto* | Narrating; start graded reader #1 | 📊 24 Apr |
+| 21 | 19–25 Apr | **Two pasts together** | *Indefinido* vs *imperfecto* | Narrating; start graded reader #1 | 📊 |
 | 22 | 26 Apr – 2 May | **Opinions** | *creo que, me parece que*; linking words (*porque, aunque, sin embargo*) | Agreeing, disagreeing, debating light topics | 🔁 |
 | 23 | 3–9 May | **Future and polite wishes** | Future tense; conditional (*me gustaría, podría*) | Plans, hopes, polite requests | 🔁 |
 | 24 | 10–16 May | **Sounding natural** | Object pronouns (*lo, la, le, se lo*) | Everyday chat at natural speed | 🔁 |
-| 25 | 17–23 May | **Checkpoint week** | Review | Conversation and reading tasks | ✅ CP3 |
+| 25 | 17–23 May | **Wishes and feelings** | Present subjunctive, introduction (*quiero que, espero que, ojalá*) | Expressing wishes, advice | 🔁 |
+| 26 | 24–30 May | **Checkpoint week** | Review | Conversation and reading tasks | ✅ CP3, 📊 |
 
-### Phase 4: Real-world Spanish (W26–W31)
+### Phase 4: Real-world Spanish (W27–W31)
 | Wk | Dates | Theme | G | V/S | Check |
 |---|---|---|---|---|---|
-| 26 | 24–30 May | **Wishes and feelings** | Present subjunctive, introduction (*quiero que, espero que, ojalá*) | Expressing wishes, advice | 📊 29 May |
-| 27 | 31 May – 6 Jun | **Reading the news** | News style; the passive with *se* | Headlines and short articles from Spanish news sites | 🔁 |
-| 28 | 7–13 Jun | **Spanish media** | Spotting colloquial speech | Podcasts, series with Spanish subtitles; Spain slang (*tío, guay, mola, qué fuerte*) | 🔁 |
-| 29 | 14–20 Jun | **Social Spanish** | Fillers and reactions (*pues, o sea, ¿en serio?*) | Meeting people, conversation-exchange practice | 🔁 |
-| 30 | 21–27 Jun | **Integration** | Gap-fixing from all phases | Mixed real-world tasks | 🔁 |
+| 27 | 31 May – 6 Jun | **Reading the news** ⭐ | News style; the passive with *se* | Headlines and short articles from Spanish news sites | 🔁 |
+| 28 | 7–13 Jun | **Social Spanish** ⭐ | Fillers and reactions (*pues, o sea, ¿en serio?*); Spain slang (*tío, guay, mola, qué fuerte*) | Meeting people, conversation-exchange practice | 🔁 |
+| 29 | 14–20 Jun | **Reading books** ⭐ | Literary past tenses in context | Graded reader #2 → short authentic text; discuss it in Spanish | 🔁 |
+| 30 | 21–27 Jun | **Integration + media (reach)** | Gap-fixing from all phases | Mixed conversation and reading tasks; podcast/series clips if you're on track | 🔁 |
 | 31 | 28 Jun – 4 Jul | **★ Milestone 2 (30 Jun)** | Review | Fluency assessment and next-phase plan | ★ M2, 📊 |
 
 ---
@@ -141,6 +145,8 @@ Each week runs Monday to Sunday. Week 1 starts on Tuesday 1 Dec. **G** = grammar
 | **Sat** | 🔁 Weekly review and speaking task (plus 📊 monthly report when due) | Lock it in, find weak spots |
 | **Sun** | Rest (optional: Spanish music or a show) | Sustainability |
 
+_Saturday and Sunday can swap any week. Just tell me, and the review moves to Sunday with Saturday as the rest day._
+
 ### Daily session template (≈ 60 min focused + 30 min passive)
 | Time | Block | What you do |
 |---|---|---|
@@ -151,7 +157,7 @@ Each week runs Monday to Sunday. Week 1 starts on Tuesday 1 Dec. **G** = grammar
 | 10 min | **Read aloud** | A short text using today's language. Reading plus phonics practice |
 | 5 min | **Recap and flashcards** | Summary saved to `lessons/`, new cards saved to `flashcards/` |
 | 30 min | **Passive listening** (any time) | Phase 1–2: beginner podcast or slow Spanish. Phase 3–4: podcasts, series, music |
-| _+30 min_ | _**Boost** (from Phase 3)_ | _Graded reader or a Spanish series with Spanish subtitles_ |
+| _+30 min_ | _**Boost** (from Phase 3)_ | _Reading (graded reader, then news) or conversation practice (language exchange or online tutor)_ |
 
 Short on time? Do the **20-minute minimum**: shadowing + flashcards + read aloud. A small session still keeps the habit going.
 
@@ -172,3 +178,12 @@ Tell me which ones you adopt and I'll save them to `resources/`:
 - If your weekly time changes, update `learner-profile.md` and I'll rescale this plan.
 - Change log:
   - 2026-12-01: Draft plan created.
+  - 2026-12-01: v2 after learner review.
+    - June priorities set: conversation and reading come first; media becomes a reach goal.
+    - Checkpoints moved to month-end weekends alongside the progress reports.
+    - Reviews can fall on Saturday or Sunday.
+    - Phase 3 extended to W26; Phase 4 reordered around the priorities.
+    - Tentative Q2 2027 trip noted (not a target).
+
+## 9. Note: possible Q2 2027 trip
+Not a target. If it happens, it falls after ★ Milestone 1 (travel-ready, 31 Mar), so you'd arrive with survival Spanish in place. Tell me the dates or destination once you know them, and I'll add a short trip-prep week.

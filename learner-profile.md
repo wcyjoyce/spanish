@@ -11,10 +11,15 @@ _Last updated: 2026-12-01_
 | **Motivation** | Personal interest; a useful skill, especially for travelling |
 | **Practice time** | Flexible (learner will flag changes). Suggested: ~1 hr focused + ~30 min passive listening, 6 days/week (~9 hrs/week) |
 | **Correction style** | After I finish — never mid-sentence |
+| **Weekly review day** | Weekend — Saturday by default, sometimes Sunday (I'll say) |
 
 ## Goals & milestones
 1. **By end of Q1 2027 (31 Mar):** get around a Spanish-speaking country when travelling (ordering, directions, transport, hotels, small talk).
-2. **By end of 1H 2027 (30 Jun):** read a Spanish news article or book without trouble; hold a social conversation with a native speaker; understand Spanish media.
+2. **By end of 1H 2027 (30 Jun):**
+   - **Priority:** hold a social conversation with a native speaker; read a Spanish news article or book without trouble.
+   - **Reach goal (depends on progress):** understand Spanish media.
+
+_Possible trip to Spain or a Spanish-speaking country in Q2 2027: tentative, not a target._
 
 > Tutor note: milestone 2 is ambitious from zero (~B1–B2). At ~9 hrs/week expect solid intermediate by June; closer to 2 hrs/day plus immersion (shows, podcasts) to fully hit it.
 
@@ -56,3 +61,4 @@ None provided yet. Tutor to suggest; save any added under `resources/`.
 
 ## Change log
 - 2026-12-01 — Profile created from onboarding interview.
+- 2026-12-01 — June goal prioritised (conversation + reading; media = reach); weekend review flexibility; tentative Q2 2027 trip noted.
