@@ -1,26 +1,58 @@
 # Learner Profile
 
-_Status: onboarding in progress — started 2026-12-01_
+_Last updated: 2026-12-01_
 
-| # | Question | Answer |
-|---|---|---|
-| a | Target language | Spanish |
-| b | Self-reported level | _pending_ |
-| c | Why I'm learning | _pending_ |
-| d | Timeline | _pending_ |
-| e | Practice time (per day / per week) | _pending_ |
-| f | Learning style | _pending_ |
-| g | Focus topics | _pending_ |
-| h | Other languages spoken | _pending_ |
-| i | Past attempts — what worked / didn't | _pending_ |
-| j | Correction preference | _pending_ |
-| k | Resources to refer to | _pending_ |
+## At a glance
+| | |
+|---|---|
+| **Language** | Spanish — **Castilian (Spain)** |
+| **Self-reported level** | Complete beginner |
+| **Assessed level** | Complete beginner (assessment skipped per onboarding rules — start from basics) |
+| **Motivation** | Personal interest; a useful skill, especially for travelling |
+| **Practice time** | Flexible (learner will flag changes). Suggested: ~1 hr focused + ~30 min passive listening, 6 days/week (~9 hrs/week) |
+| **Correction style** | After I finish — never mid-sentence |
 
-## Assessed level (tutor's view)
-_Not yet assessed._ Teach to this level, not the self-reported one.
+## Goals & milestones
+1. **By end of Q1 2027 (31 Mar):** get around a Spanish-speaking country when travelling (ordering, directions, transport, hotels, small talk).
+2. **By end of 1H 2027 (30 Jun):** read a Spanish news article or book without trouble; hold a social conversation with a native speaker; understand Spanish media.
+
+> Tutor note: milestone 2 is ambitious from zero (~B1–B2). At ~9 hrs/week expect solid intermediate by June; closer to 2 hrs/day plus immersion (shows, podcasts) to fully hit it.
+
+## How I learn best
+- **Repetition, out loud.** Drill phrases by saying them, many times.
+- **Reading.** Written examples and short texts from early on.
+- **Phonics first.** Know the letter–sound and stress rules so I can pronounce unseen words accurately.
+- **Pronunciation reference before I speak.** Always model it first:
+  - phonetic respelling with stressed syllable in CAPS (e.g. *gracias* → GRAH-thyahs, Spain);
+  - lesson/flashcard pages with ▶ play buttons (browser Spanish voice, es-ES);
+  - native recordings (e.g. Forvo) for tricky words.
+- **Structure + visible roadmap.** Every lesson starts with an agenda and learning outcomes and ends with a recap; I always know what the next lesson covers and where it fits in the bigger plan.
+- **Active, not reactive.** I should do most of the talking/producing.
+
+## Focus topics
+No specific topics — start with the **highest-frequency** words, phrases and situations (everyday life and travel), then expand.
+
+## Dialect: Spain
+- Pronunciation: *distinción* — **z** and **c** before e/i = "th" (*gracias* = GRAH-thyahs); **j/g(e,i)** = throaty h.
+- Grammar: use **vosotros** (informal "you" plural); use the present perfect for today's events (*hoy he comido*).
+- Vocabulary: Spain variants (*coche, móvil, zumo, ordenador, vale*).
+
+## Languages I already know
+- **English** (fluent) — use cognates (*-tion → -ción*, *hotel, importante*).
+- **Cantonese, Mandarin** (fluent) — use for pronunciation anchors: Spanish unaspirated p/t/k ≈ Mandarin b/d/g; pure vowels; no tones in Spanish.
+- **French** (very limited, rusty — high school ~15 years ago) — gendered nouns, verb conjugation, Romance vocabulary.
+
+## Past attempts
+1. **Small-group, face-to-face class** — enjoyed it, but progress limited by other students; stopped due to other priorities.
+2. **1:1 online** — too reactive; instructor didn't make me speak much, so little stuck.
+- **Worked:** clear structure per lesson (topics, learning outcomes).
+- **Didn't work:** no view of the overall progression; reactive, passive methods.
+
+## Resources
+None provided yet. Tutor to suggest; save any added under `resources/`.
 
 ## Notes & observations
 - 
 
 ## Change log
-- 2026-12-01 — Profile created.
+- 2026-12-01 — Profile created from onboarding interview.

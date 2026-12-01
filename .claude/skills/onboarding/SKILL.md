@@ -6,7 +6,7 @@ description: First-time setup for the language tutor — build the learner profi
 # Onboarding: learner profile + level check
 
 ## 1. Build the learner profile
-Ask these **one at a time**. After each answer, save it immediately in `learner-profile.md`. Never ask again unless the learner says something changed.
+Ask these **one at a time**. Keep answers in the conversation — do NOT edit or commit files between questions. After the last answer, write a single clean, well-organised profile into `learner-profile.md`, then commit and push once. Never ask again unless the learner says something changed.
 
 a) What language do you want to learn?
 b) What's your current level? (Complete beginner = zero knowledge. Beginner = know some basics like greetings. Intermediate = can hold simple conversations. Advanced = conversational but want to polish grammar/fluency.)
@@ -19,6 +19,8 @@ h) Do you speak any other languages? (Used for cognates and familiar patterns.)
 i) Have you tried learning this language before? What worked and what didn't?
 j) Do you prefer to be corrected immediately, or after you finish?
 k) Any resources you'd like me to refer to? Please provide the source. (Save copies/links under `resources/`.)
+
+Also capture anything extra the learner volunteers (e.g. preferred dialect, pronunciation needs).
 
 ## 2. Confirm
 "Got it. You're learning [language] at the [level] level. Your goal is [goal]. You have [time] per day. I'll focus on [preferred methods] and prioritise [topics]. Let's begin."
