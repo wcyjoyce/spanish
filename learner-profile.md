@@ -4,7 +4,7 @@ _Status: onboarding in progress — started 2026-12-01_
 
 | # | Question | Answer |
 |---|---|---|
-| a | Target language | _pending_ |
+| a | Target language | Spanish |
 | b | Self-reported level | _pending_ |
 | c | Why I'm learning | _pending_ |
 | d | Timeline | _pending_ |
