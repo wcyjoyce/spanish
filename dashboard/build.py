@@ -51,6 +51,106 @@ def section(text, start_pat, end_pat=r"^## "):
     return rest[: e.start()] if e else rest
 
 
+
+
+# ---------- tiny markdown renderer (for our own lesson files) ----------
+import html as _html
+ALLOWED_TAGS = ("details", "summary", "b", "br")
+
+
+def _inline(t):
+    t = _html.escape(t, quote=False)
+    for tag in ALLOWED_TAGS:
+        t = t.replace(f"&lt;{tag}&gt;", f"<{tag}>").replace(f"&lt;/{tag}&gt;", f"</{tag}>")
+    t = re.sub(r"`([^`]+)`", r"<code>\1</code>", t)
+    t = re.sub(r"\[([^\]]+)\]\((https://[^)\s]+)\)", r'<a href="\2" target="_blank" rel="noopener">\1</a>', t)
+    t = re.sub(r"\[([^\]]+)\]\([^)]*\)", r"<span class='lnk'>\1</span>", t)
+    t = re.sub(r"\*\*\*(.+?)\*\*\*", r"<strong><em>\1</em></strong>", t)
+    t = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", t)
+    t = re.sub(r"(?<![\w*])\*(?!\s)(.+?)(?<!\s)\*(?![\w*])", r"<em>\1</em>", t)
+    t = re.sub(r"(?<![\w_])_(?!\s)(.+?)(?<!\s)_(?![\w_])", r"<em>\1</em>", t)
+    return t
+
+
+def render_md(text):
+    lines = text.splitlines()
+    out, i = [], 0
+    while i < len(lines):
+        ln = lines[i]
+        s = ln.strip()
+        if not s:
+            i += 1
+            continue
+        if re.match(r"^-{3,}$", s):
+            out.append("<hr>"); i += 1; continue
+        m = re.match(r"^(#{1,4})\s+(.*)", s)
+        if m:
+            lvl = min(4, len(m[1]) + 1)
+            out.append(f"<h{lvl}>{_inline(m[2])}</h{lvl}>"); i += 1; continue
+        if s.startswith("|"):
+            rows = []
+            while i < len(lines) and lines[i].strip().startswith("|"):
+                r = lines[i].strip()
+                if not re.match(r"^\|\s*:?-", r):
+                    rows.append([c.strip() for c in r.strip("|").split("|")])
+                i += 1
+            head, body = rows[0], rows[1:]
+            h = "".join(f"<th>{_inline(c)}</th>" for c in head)
+            b = "".join("<tr>" + "".join(f"<td>{_inline(c)}</td>" for c in r) + "</tr>" for r in body)
+            out.append(f"<div class='tbl'><table><thead><tr>{h}</tr></thead><tbody>{b}</tbody></table></div>")
+            continue
+        if s.startswith(">"):
+            buf = []
+            while i < len(lines) and lines[i].strip().startswith(">"):
+                buf.append(lines[i].strip()[1:].strip()); i += 1
+            out.append("<blockquote>" + "<br>".join(_inline(x) for x in buf if x) + "</blockquote>")
+            continue
+        if re.match(r"^([-*]|\d+\.)\s", s):
+            ordered = bool(re.match(r"^\d+\.", s))
+            items = []
+            while i < len(lines) and re.match(r"^\s*([-*]|\d+\.)\s", lines[i]):
+                items.append(re.sub(r"^\s*([-*]|\d+\.)\s+", "", lines[i])); i += 1
+            tag = "ol" if ordered else "ul"
+            out.append(f"<{tag}>" + "".join(f"<li>{_inline(x)}</li>" for x in items) + f"</{tag}>")
+            continue
+        if s.startswith("<details") or s.startswith("</details"):
+            buf = []
+            while i < len(lines) and lines[i].strip():
+                buf.append(lines[i].strip()); i += 1
+                if buf[-1].endswith("</details>"):
+                    break
+            out.append(_inline(" ".join(buf)).replace("</summary>", "</summary><div class='ans'>").replace("</details>", "</div></details>"))
+            continue
+        buf = []
+        while i < len(lines) and lines[i].strip() and not re.match(r"^(#|\||>|[-*]\s|\d+\.\s|<details|-{3,}$)", lines[i].strip()):
+            buf.append(lines[i].strip()); i += 1
+        out.append("<p>" + "<br>".join(_inline(x) for x in buf) + "</p>")
+    return "\n".join(out)
+
+
+def parse_deck(text):
+    cards, header = [], None
+    for line in text.splitlines():
+        if not line.startswith("|"):
+            header = None if not line.strip() else header
+            continue
+        if re.match(r"^\|\s*:?-", line):
+            continue
+        cells = [c.strip() for c in line.strip().strip("|").split("|")]
+        if cells and cells[0] == "#":
+            header = [c.lower() for c in cells]
+            continue
+        if not header or not cells[0].isdigit():
+            continue
+        col = lambda key: next((cells[j] for j, h in enumerate(header) if key in h and j < len(cells)), "")
+        front, back = col("front"), col("back")
+        example, sounds, ctx = col("example"), col("sounds like"), col("in context")
+        say = example if example else (back if "spanish" in next((h for h in header if "back" in h), "") else "")
+        cards.append({"front": strip_md(front), "back": strip_md(back), "sounds": strip_md(sounds),
+                      "context": strip_md(ctx or example), "say": strip_md(say)})
+    return cards
+
+
 # ---------- profile ----------
 profile = read("learner-profile.md")
 m = re.search(r"\*\*Assessed level\*\*\s*\|\s*([^|]+)\|", profile)
@@ -120,7 +220,10 @@ for f in sorted((ROOT / "lessons").glob("*_lesson-*.md")):
         ft = (ROOT / fc[1]).read_text(encoding="utf-8")
         cards = len(re.findall(r"^\|\s*\d+\s*\|", ft, re.M))
         deck_title = strip_md(ft.splitlines()[0].lstrip("# ").replace("Flashcards:", ""))
-    lessons.append({"n": int(lm[2]), "date": lm[1], "title": title, "week": int(wkm[1]) if wkm else None,
+    body = "\n".join(l for l in t.splitlines()[1:] if not l.startswith("**Plan:**"))
+    body = body.split("## Session notes")[0]
+    deck_cards = parse_deck((ROOT / fc[1]).read_text(encoding="utf-8")) if fc and (ROOT / fc[1]).exists() else []
+    lessons.append({"html": render_md(body), "md": body, "deck": deck_cards, "n": int(lm[2]), "date": lm[1], "title": title, "week": int(wkm[1]) if wkm else None,
                     "done": done, "file": f"lessons/{f.name}", "load": strip_md(load[1]) if load else "",
                     "flashcards": fc[1] if fc else None, "deckTitle": deck_title, "cards": cards,
                     "audio": au[1] if au else None})
@@ -139,7 +242,12 @@ for r in table_rows(section(tracker, r"^## Practice log")):
 vocab = [r for r in table_rows(section(tracker, r"^## Vocabulary")) if r and r[0]]
 vocab_solid = sum(1 for r in vocab if len(r) > 4 and "solid" in r[4].lower())
 
+claude_md = read("CLAUDE.md")
+rules = section(claude_md, r"^## Hard rules")
+tutor_context = "LEARNER PROFILE:\n" + profile + "\n\nTUTOR HARD RULES:\n" + rules
+
 data = {
+    "tutorContext": tutor_context,
     "generated": dt.datetime.now().isoformat(timespec="minutes"),
     "today": dt.date.today().isoformat(),
     "planStart": PLAN_START.isoformat(),

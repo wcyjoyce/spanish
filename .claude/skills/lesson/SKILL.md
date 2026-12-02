@@ -54,3 +54,16 @@ description: Run today's Spanish lesson live, using the daily structure, role-pl
 3. Mark flashcard results if the learner shared them.
 4. Mark the lesson done (`**Done:** ✅`), add a row to the tracker's "Practice log" (date, minutes, lessons), then run `python3 dashboard/build.py` to refresh the dashboard.
 5. Ask before committing.
+
+## Lessons taken in the dashboard
+The learner can take lessons in the published dashboard (https://claude.ai/artifact/5QkzTmuqaP5pjGf7wq5GQZ). Its database holds:
+- `lessons/l<N>`: `{done, completedAt, minutes}`
+- `practice/<YYYY-MM-DD>`: `{minutes, lessons}`
+- `sessions/l<N>`: `{summary}`, a JSON string with wins, mistakes, newWords, rating and carryOver
+- `cards/d<N>`: `{results}`, flashcard ratings by card index (ok / mid / bad)
+
+To sync to the repo:
+1. Read these with `ArtifactData` `list`.
+2. Copy them into the lesson files (set `**Done:** ✅`, fill in "Session notes") and into `progress/tracker.md` (practice log, vocabulary, recurring errors, wins).
+3. Run `python3 dashboard/build.py` and republish the dashboard to the same URL.
+4. Ask before committing.
