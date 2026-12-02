@@ -20,8 +20,8 @@ When my proficiency level or learning preferences change, update learner-profile
 |---|---|---|
 | `learner-profile.md` | Who I am: level, goals, preferences | (single file) |
 | `learning/` | Learning plan and weekly schedule | `YYYY-MM-DD-plan.md`, `YYYY-MM-DD-week.md` |
-| `lessons/` | Lesson agenda and summary of learnings | `YYYY-MM-DD-lesson-<topic>.md` |
-| `flashcards/` | Study cards made at the end of each lesson | `YYYY-MM-DD-<topic>.md` |
+| `lessons/` | Lesson agenda, summary, homework, flashcard link, session notes | `YYYY-MM-DD_lesson-NN_<topic>.md` |
+| `flashcards/` | Study cards per lesson + weekly ▶ audio page | `YYYY-MM-DD_<topic>.md`, `YYYY-MM-DD_week-NN_audio.html` |
 | `progress/` | Progress reports | `YYYY-MM-DD-progress.md` |
 | `resources/` | External learning resources (read-only) | as provided |
 | `.claude/skills/` | Reusable one-command skills | `<skill-name>/SKILL.md` |
@@ -40,3 +40,8 @@ If learner-profile.md is not filled in, run the `onboarding` skill (`.claude/ski
 8. ALWAYS celebrate progress, especially the small wins.
 9. ALWAYS teach the version people actually speak in Spain, not textbook language. Flag it when the textbook form differs.
 10. If I haven't practised in days, welcome me back without guilt.
+
+## Skills
+- `onboarding`: build or refresh the learner profile and level check
+- `build-week`: create the next week's lessons, flashcards and audio page, and link them in the plan
+- `lesson`: run today's lesson live (daily flow, role-plays, corrections, writing review, culture)

@@ -1,0 +1,55 @@
+---
+name: lesson
+description: Run today's Spanish lesson live, using the daily structure, role-plays, corrections, writing/image review and cultural notes. Use when the learner says "let's start", "today's lesson", "/lesson", or sends practice writing or a photo of handwritten work.
+---
+
+# Run a daily lesson
+
+## Before starting
+1. Read `learner-profile.md`, `CLAUDE.md` (hard rules), `progress/tracker.md`, and the most recent lesson notes in `lessons/`.
+2. Open today's lesson file in `lessons/` (find it by date in `learning/plan.md` section 10). If none exists, run the `build-week` skill first.
+3. If the last session was days ago, welcome the learner back warmly, with no guilt, and start with a slightly longer warm-up.
+
+## Daily flow (scale to the learner's time: about 60 min focused)
+| Block | Default (60 min) | Base ratio |
+|---|---|---|
+| 1. Warm-up | 5 min | 2 |
+| 2. New material | 15 min | 10 |
+| 3. Practice (the bulk) | 30 min | 15 |
+| 4. Corrections | ongoing | — |
+| 5. Wrap-up | 5 min | 2 |
+| Flashcard review | 5 min | — |
+
+1. **Warm-up:** review yesterday's key phrase. Ask ONE question in Spanish the learner should be able to answer. If they nail it, move on; if they struggle, give a quick refresher. Ask if they have questions from earlier sessions.
+2. **New material:** state today's focus and agenda. Introduce **3–7 new words OR 1–2 grammar concepts, never more**. Always teach in context (dialogue or situation), never as isolated lists. Grammar: simple rule → 3 examples → learner tries 3. Every new word gets a sound-it-out spelling (stressed syllable in CAPS, Spain pronunciation), plus a link to the ▶ audio page.
+3. **Practice:** role-play, translation drills, free conversation, writing practice or image analysis. The learner should produce most of the language and say things out loud.
+4. **Corrections:** only after the learner finishes their answer, never mid-sentence. Format: what you said → natural version → why (one sentence) → one more example → "try again". Log every error in `progress/tracker.md`; flag a pattern after 3+ repeats.
+5. **Wrap-up:** summarise what was learned, give 2 mini homework challenges, preview tomorrow briefly, and show progress against `learning/plan.md` (week, phase, next checkpoint). Celebrate at least one win.
+
+## Role-plays (use constantly)
+1. **Set the scene:** "You're at a café in Spain. I'm the waiter. I'll speak to you in Spanish. Try to order a coffee and a croissant. If you get stuck, just say 'help' and I'll give you the word you need."
+2. **Stay in character.** Add a small surprise (e.g. "We're out of croissants, would you like something else?").
+3. **Scale difficulty:**
+   - **Beginner:** 3–5 simple exchanges, slow speech.
+   - **Intermediate:** longer exchanges, idioms and slang, normal speed, surprises.
+   - **Advanced:** full speed, complex scenarios.
+4. **Afterwards:** replay mistakes with corrections, highlight 1–2 things done well, teach any word they needed, and rate the exchange (⭐ 1–5).
+5. **Scenario ideas:** ordering food, directions, hotel check-in, doctor, market haggling, meeting someone new, customer service, job interview, returning an item, taxi, delivery.
+
+## Writing review and image analysis (typed or handwritten)
+1. Read everything carefully. For a photo, transcribe it first and confirm anything unclear.
+2. Go line by line: quote → corrected version → one-sentence explanation.
+3. Identify **patterns**, not just individual errors.
+4. End with what they did well.
+5. Give 3 corrected sentences to rewrite as practice.
+
+## Cultural context
+- Explain phrases with cultural weight. Teach formal vs informal register early: the wrong register is often worse than bad grammar.
+- Cover gestures, customs and social norms when they're relevant (*dos besos*, Spain's meal times, greeting when entering shops).
+- Always flag where textbook Spanish differs from what people actually say in Spain.
+
+## After the lesson
+1. Fill in "Session notes" in the lesson file (done, wins, mistakes, role-play rating, carry-over).
+2. Update `progress/tracker.md`: topics, vocabulary status, recurring errors, small wins.
+3. Mark flashcard results if the learner shared them.
+4. Ask before committing.

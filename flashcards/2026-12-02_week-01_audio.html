@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Week 1 Audio Cards</title>
+<style>
+  :root { --bg:#faf7f2; --card:#ffffff; --ink:#1f1b16; --muted:#6b6259; --accent:#c2410c; --line:#e7e0d6; }
+  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --bg:#171411; --card:#221e1a; --ink:#f3ede6; --muted:#a89f95; --accent:#fb923c; --line:#3a332c; } }
+  :root[data-theme="dark"] { --bg:#171411; --card:#221e1a; --ink:#f3ede6; --muted:#a89f95; --accent:#fb923c; --line:#3a332c; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  main { max-width:760px; margin:0 auto; padding:24px 16px 48px; }
+  h1 { font-size:1.6rem; margin:0 0 4px; }
+  h2 { font-size:1.05rem; margin:28px 0 10px; color:var(--accent); }
+  .sub { color:var(--muted); margin:0 0 16px; }
+  .bar { display:flex; flex-wrap:wrap; gap:12px; align-items:center; padding:12px; border:1px solid var(--line); border-radius:12px; background:var(--card); }
+  .bar label { display:flex; gap:6px; align-items:center; cursor:pointer; }
+  .warn { color:var(--accent); font-size:.9rem; }
+  .card { display:grid; grid-template-columns:auto 1fr; gap:4px 14px; align-items:center; padding:12px 14px; margin:8px 0; border:1px solid var(--line); border-radius:12px; background:var(--card); }
+  button.play { width:44px; height:44px; border-radius:50%; border:none; background:var(--accent); color:#fff; font-size:1rem; cursor:pointer; grid-row:span 2; }
+  .es { font-weight:600; font-size:1.1rem; }
+  .meta { color:var(--muted); font-size:.92rem; }
+  .hide-en .en { filter:blur(5px); }
+  .hide-en .card:hover .en, .hide-en .card:focus-within .en { filter:none; }
+  .playall { padding:8px 14px; border-radius:8px; border:1px solid var(--accent); background:transparent; color:var(--accent); cursor:pointer; font:inherit; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Semana 1: Audio Cards 🇪🇸</h1>
+  <p class="sub">Press ▶, listen, then say it out loud 3×. The voice is your browser's Spain Spanish (es-ES) voice.</p>
+  <div class="bar">
+    <label><input type="checkbox" id="slow"> Slow</label>
+    <label><input type="checkbox" id="hide"> Hide English (test yourself)</label>
+    <button class="playall" id="all">▶ Play all</button>
+    <span class="warn" id="warn"></span>
+  </div>
+  <div id="decks"></div>
+</main>
+<script>
+const decks = [
+  ["Lección 1: Sounds and greetings", [
+    ["¡Hola!","OH-lah","Hi / hello"],["¿Qué tal?","keh TAHL","How's it going?"],["Bien, gracias.","byen, GRAH-thyahs","Fine, thanks."],
+    ["Vale.","BAH-leh","OK / sure"],["¡Adiós!","ah-DYOHS","Bye"],["cerveza","thehr-BEH-thah","beer (z/c = th)"],
+    ["jamón","hah-MOHN","ham (j = throaty h)"],["calle","KAH-yeh","street (ll = y)"],["España","ehs-PAH-nyah","Spain (ñ = ny)"],
+    ["pero, perro","PEH-roh, PEH-rrroh","but, dog (r vs rr)"]]],
+  ["Lección 2: Stress and politeness", [
+    ["Buenos días.","BWEH-nohs DEE-ahs","Good morning (until about 2–3 pm)"],["Buenas tardes.","BWEH-nahs TAR-dehs","Good afternoon (until dark)"],
+    ["Buenas noches.","BWEH-nahs NOH-chehs","Good evening / goodnight"],["¡Buenas!","BWEH-nahs","Hi! (any time)"],
+    ["Por favor.","por fah-BOR","Please"],["De nada.","deh NAH-dah","You're welcome"],
+    ["Perdona.","pehr-DOH-nah","Excuse me / sorry (informal)"],["Perdone.","pehr-DOH-neh","Excuse me / sorry (formal)"],
+    ["Una barra, por favor.","OO-nah BAH-rrah, por fah-BOR","A baguette, please."]]],
+  ["Lección 3: Introductions and ser", [
+    ["Me llamo Laura.","meh YAH-moh LAU-rah","My name is Laura."],["¿Cómo te llamas?","KOH-moh teh YAH-mahs","What's your name? (informal)"],
+    ["¿Cómo se llama?","KOH-moh seh YAH-mah","What's your name? (formal)"],["Soy de Londres.","SOY deh LOHN-drehs","I'm from London."],
+    ["¿De dónde eres?","deh DOHN-deh EH-rehs","Where are you from? (informal)"],["¿De dónde es?","deh DOHN-deh EHS","Where are you from? (formal)"],
+    ["Encantado.","en-kahn-TAH-doh","Nice to meet you (male speaker)"],["Encantada.","en-kahn-TAH-dah","Nice to meet you (female speaker)"],
+    ["¿Y tú?","ee TOO","And you?"]]],
+  ["Lección 4: Rescue phrases", [
+    ["No entiendo.","noh en-TYEN-doh","I don't understand"],["¿Puedes repetir?","PWEH-dehs reh-peh-TEER","Can you repeat? (informal)"],
+    ["Más despacio, por favor.","MAHS dehs-PAH-thyoh, por fah-BOR","Slower, please"],["¿Cómo se dice «receipt»?","KOH-moh seh DEE-theh","How do you say 'receipt'?"],
+    ["¿Hablas inglés?","AH-blahs een-GLEHS","Do you speak English?"],["¿Cómo?","KOH-moh","Sorry, what?"],["No sé.","noh SEH","I don't know"]]]
+];
+const synth = window.speechSynthesis;
+let voice = null;
+function pickVoice(){
+  if(!synth) return;
+  const vs = synth.getVoices();
+  voice = vs.find(v=>v.lang==="es-ES") || vs.find(v=>v.lang && v.lang.startsWith("es")) || null;
+  document.getElementById("warn").textContent = !vs.length ? "" :
+    (voice ? (voice.lang==="es-ES" ? "" : "No Spain voice found; using " + voice.lang + ".") : "No Spanish voice installed on this device.");
+}
+function say(text){
+  if(!synth) { document.getElementById("warn").textContent = "Audio isn't supported in this browser."; return Promise.resolve(); }
+  return new Promise(res=>{
+    const u = new SpeechSynthesisUtterance(text.replace(/[«»]/g,""));
+    u.lang = "es-ES"; if(voice) u.voice = voice;
+    u.rate = document.getElementById("slow").checked ? 0.6 : 0.9;
+    u.onend = res; u.onerror = res; synth.speak(u);
+  });
+}
+const root = document.getElementById("decks");
+decks.forEach(([title, cards])=>{
+  const h = document.createElement("h2"); h.textContent = title; root.appendChild(h);
+  cards.forEach(([es, sl, en])=>{
+    const d = document.createElement("div"); d.className = "card";
+    const b = document.createElement("button"); b.className = "play"; b.textContent = "▶"; b.setAttribute("aria-label","Play " + es);
+    b.onclick = ()=>{ synth && synth.cancel(); say(es); };
+    const e = document.createElement("div"); e.className = "es"; e.textContent = es;
+    const m = document.createElement("div"); m.className = "meta"; m.innerHTML = "<span></span> · <span class='en'></span>";
+    m.children[0].textContent = sl; m.children[1].textContent = en;
+    d.append(b, e, m); root.appendChild(d);
+  });
+});
+document.getElementById("hide").onchange = e => document.body.classList.toggle("hide-en", e.target.checked);
+document.getElementById("all").onclick = async ()=>{
+  if(!synth) return; synth.cancel();
+  for(const [, cards] of decks) for(const [es] of cards){ await say(es); await new Promise(r=>setTimeout(r, 2500)); }
+};
+pickVoice(); if(synth) synth.onvoiceschanged = pickVoice;
+</script>
+</body>
+</html>

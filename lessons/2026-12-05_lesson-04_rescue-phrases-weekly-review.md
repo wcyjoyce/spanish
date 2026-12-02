@@ -1,0 +1,101 @@
+# Lección 4: Rescue Phrases and 🔁 Week 1 Review
+
+**Date:** Sat 5 Dec 2026 (can move to Sun 6 Dec) · **Week 1** (Foundations) · **Day type:** weekly review
+**Time:** ≈ 60 min focused + 30 min passive listening
+**Plan:** [Week 1 in learning/plan.md](../learning/plan.md#10-lesson--flashcard-index) · **Flashcards:** [2026-12-05_rescue-phrases](../flashcards/2026-12-05_rescue-phrases.md) · **▶ Audio:** [Week 1 audio cards](../flashcards/2026-12-02_week-01_audio.html)
+
+---
+
+## A) Agenda
+
+**By the end of today you can:**
+1. Keep a conversation going when you don't understand (**5 rescue phrases**)
+2. Hold a full beginner exchange using everything from Week 1 with no English
+3. See your Week 1 wins and weak spots, saved to the tracker
+
+**Today's load:** **5 phrases**: *no entiendo · ¿puedes repetir? · más despacio, por favor · ¿cómo se dice…? · ¿hablas inglés?* Then review only, no new grammar.
+
+| Block | Time | What happens |
+|---|---|---|
+| 1. Warm-up | 5 min | Answer: *"¿Cómo te llamas? ¿De dónde eres?"* Homework check. Questions from the week? |
+| 2. New material | 10 min | 5 rescue phrases in context |
+| 3. Review quiz | 15 min | 🔁 Mixed recall: phonics, stress, greetings, *ser* |
+| 4. Practice | 20 min | Big role-play using all of Week 1, plus rescue phrases |
+| 5. Wrap-up | 5 min | Week 1 scorecard, homework, preview of Week 2 |
+| Flashcards | 5 min | Full Week 1 deck |
+
+---
+
+## B) Lesson summary
+
+### 1. Rescue phrases: in context
+On the street in Madrid, someone asks you something fast:
+> **Señor:** Perdone, ¿sabe dónde está la estación de Atocha?
+> **Tú:** Perdone, no entiendo. Más despacio, por favor.
+> **Señor:** ¿Sabe… dónde… está… Atocha?
+> **Tú:** Ah, ¡Atocha! Lo siento, no sé.
+
+| Phrase | Sounds like | Meaning | Notes |
+|---|---|---|---|
+| **No entiendo** | noh en-TYEN-doh | I don't understand | Your most important phrase this month |
+| **¿Puedes repetir?** | PWEH-dehs reh-peh-TEER | Can you repeat? | Informal. Formal: ***¿Puede repetir?*** |
+| **Más despacio, por favor** | MAHS dehs-PAH-thyoh, por fah-BOR | Slower, please | Spaniards speak fast. Use this without embarrassment |
+| **¿Cómo se dice…?** | KOH-moh seh DEE-theh | How do you say…? | *¿Cómo se dice "receipt" en español?* |
+| **¿Hablas inglés?** | AH-blahs een-GLEHS | Do you speak English? | Last resort. Trying Spanish first earns goodwill |
+
+**Bonus (recognise it):** ***No sé*** (noh SEH) = I don't know.
+
+> 💡 **Cognates:** *repetir* ≈ repeat; *inglés* ≈ English / French *anglais*.
+> 🗣️ **Real Spain:** you'll often hear ***¿Cómo?*** (KOH-moh, "Sorry, what?") instead of a full "can you repeat?". It's the quickest way to ask.
+
+### 2. 🔁 Review quiz (Week 1)
+**Phonics:** read aloud: *Zaragoza · jueves · llave · niño · guerra · hielo*
+<details><summary>Answers</summary>thah-rah-GOH-thah · HWEH-behs · YAH-beh · NEE-nyoh · GEH-rrah (gu before e = hard g) · YEH-loh (hi + vowel ≈ "y")</details>
+
+**Stress:** where's the stress? *Alicante · Gibraltar · café · lápiz*
+<details><summary>Answers</summary>A-li-<b>CAN</b>-te · Gi-bral-<b>TAR</b> · ca-<b>FÉ</b> · <b>LÁ</b>-piz</details>
+
+**Greetings:** what do you say at 11:00 · 16:00 · 23:00 (leaving)? And the all-day shortcut?
+<details><summary>Answers</summary>Buenos días · Buenas tardes · Buenas noches · ¡Buenas!</details>
+
+**ser:** fill the gap: *(yo) ___ de Londres · ¿(tú) ___ de Madrid? · ¿(usted) ___ de aquí?*
+<details><summary>Answers</summary>soy · eres · es</details>
+
+### 3. 🎭 Big role-play: a tapas bar in Madrid, 9 pm (5 exchanges)
+> *Scene:* You walk into a tapas bar. A friendly local (me) starts chatting. Greet them correctly for the time, swap names and where you're from, and keep it going with rescue phrases when I speak too fast. Say goodbye properly. Stuck? Say **"help"**.
+> *Surprises:* I'll deliberately speak too fast once, and I'll ask you a word you haven't learned yet (use *¿cómo se dice…?* or *no entiendo*).
+
+**After the role-play:** I'll replay your mistakes with corrections, point out 1–2 things you did well, teach any word you needed, and rate the exchange (⭐ 1–5).
+
+### 4. Week 1 scorecard _(filled in during the wrap-up)_
+| Skill | Target | Result |
+|---|---|---|
+| Read unseen words aloud | 8 / 10 correct | |
+| Stress rules | 4 / 4 | |
+| Survival phrases | 21 recalled | |
+| *ser* (soy / eres / es) | 3 / 3 | |
+| Role-play with no English | ✅ | |
+
+- **Preview of Week 2 (7–13 Dec):** numbers 0–100, prices, masculine/feminine nouns and *el/la/un/una*, ordering at a bar (*un café con leche, una caña*).
+- **Progress:** Week 1 ✅ · 21 of 21 survival phrases · next checkpoint: ✅ Checkpoint 1 on 2–3 Jan.
+
+---
+
+## C) Homework challenges
+1. 🗣️ **Shadow the week:** play the full ▶ Week 1 audio deck and repeat every phrase once, without looking at the text.
+2. ✍️ **Rescue script:** write a 4-line exchange where someone speaks too fast and you rescue yourself with at least 3 rescue phrases.
+
+---
+
+## D) Flashcards
+Deck: [flashcards/2026-12-05_rescue-phrases.md](../flashcards/2026-12-05_rescue-phrases.md): 7 phrase cards + a 10-card Week 1 mixed review.
+
+---
+
+## Session notes _(filled in after the lesson)_
+- **Done:** ☐
+- **Wins 🎉:**
+- **Mistakes and corrections:**
+- **Role-play rating:**
+- **Patterns flagged (3+ repeats):**
+- **Carry-over to Week 2:**
