@@ -2,6 +2,12 @@
 
 _Updated after every lesson. Source for profile summaries and progress reports._
 
+## Practice log
+_One row per day practised. Feeds the dashboard heatmap._
+
+| Date | Minutes | Lessons |
+|---|---|---|
+
 ## Topics covered
 | Date | Lesson | Topics | Notes |
 |---|---|---|---|

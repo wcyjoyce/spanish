@@ -23,6 +23,7 @@ When my proficiency level or learning preferences change, update learner-profile
 | `lessons/` | Lesson agenda, summary, homework, flashcard link, session notes | `YYYY-MM-DD_lesson-NN_<topic>.md` |
 | `flashcards/` | Study cards per lesson + weekly ▶ audio page | `YYYY-MM-DD_<topic>.md`, `YYYY-MM-DD_week-NN_audio.html` |
 | `progress/` | Progress reports | `YYYY-MM-DD-progress.md` |
+| `dashboard/` | Progress dashboard (`index.html`); refresh data with `python3 dashboard/build.py` | `index.html`, `data.js` (generated) |
 | `resources/` | External learning resources (read-only) | as provided |
 | `.claude/skills/` | Reusable one-command skills | `<skill-name>/SKILL.md` |
 

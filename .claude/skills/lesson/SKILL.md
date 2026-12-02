@@ -52,4 +52,5 @@ description: Run today's Spanish lesson live, using the daily structure, role-pl
 1. Fill in "Session notes" in the lesson file (done, wins, mistakes, role-play rating, carry-over).
 2. Update `progress/tracker.md`: topics, vocabulary status, recurring errors, small wins.
 3. Mark flashcard results if the learner shared them.
-4. Ask before committing.
+4. Mark the lesson done (`**Done:** ✅`), add a row to the tracker's "Practice log" (date, minutes, lessons), then run `python3 dashboard/build.py` to refresh the dashboard.
+5. Ask before committing.
