@@ -20,6 +20,7 @@ description: Build the next week's Spanish lesson files, flashcard decks and aud
    - Header: date, week, day type, time, links to the plan, flashcards and audio
    - **A) Agenda:** learning outcomes, today's load, timed block table (warm-up / new material / practice / corrections / wrap-up + feedback / flashcards)
    - **B) Lesson summary:** content taught in context (dialogue first). Sound-it-out spellings in Spain pronunciation. Anchors to English, French, Mandarin and Cantonese. 🗣️ "Real Spain vs textbook" and 🌍 culture notes. Practice set including one 🎭 role-play with a scene, a "help" option and a surprise. Wrap-up with progress.
+   - **Audio-ready content:** write dialogue lines as `> **Speaker:** Spanish line {English translation}` (the dashboard adds ▶ and a tap-to-show translation). Give every new word its English meaning; open with *tú* vs *usted* whenever a lesson uses both registers so the dashboard adds ▶ to each one. Put every new phrase in the flashcard deck so it appears as a ▶ chip. When teaching sounds, cover the whole alphabet (all 27 letters plus ch, ll, rr, qu, gu, gü), not only the sounds that differ from English.
    - **C) Homework challenges:** 2 mini challenges, prioritising speaking and writing
    - **D) Flashcards:** link to the deck
    - **Session notes:** blank, filled in after the lesson, including a **Learner feedback** line (liked / improve / rating 0–5)

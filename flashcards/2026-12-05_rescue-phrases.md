@@ -15,16 +15,26 @@
 | 6 | Sorry, what? (quick) | **¿Cómo?** | KOH-moh | *¿Cómo? ¿Puedes repetir?* | |
 | 7 | I don't know | **No sé** | noh SEH | *Lo siento, no sé.* | |
 
+## Subject pronouns
+| # | Front (English) | Back (Spanish) | Sounds like | In context | ✅🟡❌ |
+|---|---|---|---|---|---|
+| 8 | I | **yo** | yoh | *Yo soy de Londres, ¿y tú?* | |
+| 9 | you (informal) / you (formal) | **tú / usted** | too / oos-TEHD | *¿Eres de aquí? · ¿Es usted de aquí?* | |
+| 10 | he / she | **él / ella** | ehl / EH-yah | *Ella es de Sevilla.* | |
+| 11 | we | **nosotros / nosotras** | noh-SOH-trohs / -trahs | *Nosotros somos de Londres.* | |
+| 12 | you all (informal, Spain) / you all (formal) | **vosotros / ustedes** | boh-SOH-trohs / oos-TEH-dehs | *¿Vosotros sois de Madrid?* | |
+| 13 | they | **ellos / ellas** | EH-yohs / EH-yahs | *Ellos son de Barcelona.* | |
+
 ## 🔁 Week 1 mixed review
 | # | Front | Back | ✅🟡❌ |
 |---|---|---|---|
-| 8 | Read aloud: *Zaragoza* | thah-rah-GOH-thah | |
-| 9 | Read aloud: *jueves* | HWEH-behs | |
-| 10 | Where's the stress: *Alicante*? | A-li-**CAN**-te (rule 1) | |
-| 11 | It's 16:00. Greet the shopkeeper | ***Buenas tardes*** (or ***¡Buenas!***) | |
-| 12 | Elderly man, you bumped into him | ***Perdone*** | |
-| 13 | "I'm from London" | ***Soy de Londres.*** | |
-| 14 | Ask a new friend where they're from | ***¿De dónde eres?*** | |
-| 15 | Spain's most-used "OK" | ***Vale*** | |
-| 16 | Reply to *¿Qué tal?* | ***Bien, gracias. ¿Y tú?*** | |
-| 17 | Someone says *gracias*. You reply… | ***De nada*** | |
+| 14 | Read aloud: *Zaragoza* | thah-rah-GOH-thah | |
+| 15 | Read aloud: *jueves* | HWEH-behs | |
+| 16 | Where's the stress: *Alicante*? | A-li-**CAN**-te (rule 1) | |
+| 17 | It's 16:00. Greet the shopkeeper | ***Buenas tardes*** (or ***¡Buenas!***) | |
+| 18 | Elderly man, you bumped into him | ***Perdone*** | |
+| 19 | "I'm from London" | ***Soy de Londres.*** | |
+| 20 | Ask a new friend where they're from | ***¿De dónde eres?*** | |
+| 21 | Spain's most-used "OK" | ***Vale*** | |
+| 22 | Reply to *¿Qué tal?* | ***Bien, gracias. ¿Y tú?*** | |
+| 23 | Someone says *gracias*. You reply… | ***De nada*** | |

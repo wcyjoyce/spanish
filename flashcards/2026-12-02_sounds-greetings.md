@@ -13,12 +13,39 @@
 | 4 | OK / sure / got it | **Vale** | BAH-leh | *Tu habitación es la 12. ¿Vale? Vale.* | |
 | 5 | Bye | **¡Adiós!** | ah-DYOHS | *¡Adiós! ¡Hasta luego!* | |
 
-## Sounds (read the word aloud, then check)
-| # | Front (spelling) | Back (Spain sound) | Example | Sounds like | ✅🟡❌ |
+## The alphabet (say the sound and read the example aloud, then check)
+_Revised 2 Dec 2026: covers every letter, not just the ones that differ from English._
+
+| # | Front (letter) | Back (Spain sound) | Example | Sounds like | ✅🟡❌ |
 |---|---|---|---|---|---|
-| 6 | **z**, and **c** + e/i | "th" as in *think* | *cerveza* | thehr-BEH-thah | |
-| 7 | **j**, and **g** + e/i | throaty h (Mandarin *hǎo*) | *jamón* | hah-MOHN | |
-| 8 | **h** | silent | *hotel* | oh-TEL | |
-| 9 | **ll** | "y" as in *yes* | *calle* | KAH-yeh | |
-| 10 | **ñ** | "ny" as in *canyon* | *España* | ehs-PAH-nyah | |
-| 11 | **r** vs **rr** | quick tap vs rolled trill | *pero* / *perro* | PEH-roh / PEH-rrroh | |
+| 6 | **A** | "ah" | *casa* | KAH-sah | |
+| 7 | **B** | "b", soft between vowels | *bien* | byen | |
+| 8 | **C** | "k" before a/o/u; "th" before e/i | *cine* | THEE-neh | |
+| 9 | **D** | "d"; soft "th" (as in *this*) between vowels | *nada* | NAH-dha | |
+| 10 | **E** | "eh" | *mesa* | MEH-sah | |
+| 11 | **F** | "f" | *foto* | FOH-toh | |
+| 12 | **G** | hard g before a/o/u; throaty h before e/i | *gente* | HEN-teh | |
+| 13 | **H** | silent | *hola* | OH-lah | |
+| 14 | **I** | "ee" | *sí* | see | |
+| 15 | **J** | throaty h (Mandarin *hǎo*) | *jamón* | hah-MOHN | |
+| 16 | **K** | "k" (borrowed words) | *kilo* | KEE-loh | |
+| 17 | **L** | clear "l" | *libro* | LEE-broh | |
+| 18 | **M** | "m" | *mamá* | mah-MAH | |
+| 19 | **N** | "n" | *no* | noh | |
+| 20 | **Ñ** | "ny" as in *canyon* | *España* | ehs-PAH-nyah | |
+| 21 | **O** | "oh", short | *no* | noh | |
+| 22 | **P** | "p", no puff | *pan* | pahn | |
+| 23 | **Q** | "k"; always *qu*, u silent | *queso* | KEH-soh | |
+| 24 | **R** | tap between vowels; rolled at start | *rojo* | RROH-hoh | |
+| 25 | **S** | crisp "s" | *sol* | sohl | |
+| 26 | **T** | "t", no puff | *tomate* | toh-MAH-teh | |
+| 27 | **U** | "oo"; silent in que/qui/gue/gui | *uno* | OO-noh | |
+| 28 | **V** | same as b | *vino* | BEE-noh | |
+| 29 | **W** | "w" (borrowed words) | *web* | wehb | |
+| 30 | **X** | "ks" | *taxi* | TAHK-see | |
+| 31 | **Y** | "y" as in *yes*; *y* (and) = "ee" | *yo* | yoh | |
+| 32 | **Z** | "th" as in *think* | *zapato* | thah-PAH-toh | |
+| 33 | **ch** | "ch" as in *church* | *chocolate* | choh-koh-LAH-teh | |
+| 34 | **ll** | "y" as in *yes* | *calle* | KAH-yeh | |
+| 35 | **rr** | always rolled | *perro* | PEH-rrroh | |
+| 36 | **gu + e/i** | hard g, u silent | *guitarra* | gee-TAH-rrah | |

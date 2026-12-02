@@ -17,7 +17,7 @@
 
 | Block | Time | What happens |
 |---|---|---|
-| 1. Warm-up | 5 min | Answer: *"¡Hola! ¿Qué tal?"* Check your homework phonics hunt. Questions from Lesson 1? |
+| 1. Warm-up | 5 min | Answer: *"¡Hola! ¿Qué tal?"* Quick alphabet refresher (Lesson 1 now covers all 27 letters): read *guitarra, queso, zapato, gente, chocolate* aloud. Check your homework phonics hunt. Questions from Lesson 1? |
 | 2. New material | 15 min | 3 stress rules (3 examples, then you try 3) → time-of-day greetings → politeness phrases |
 | 3. Practice | 30 min | Stress spotting, register switch drill, role-play in a bakery |
 | 4. Corrections | ongoing | Given after each answer |
@@ -62,12 +62,12 @@
 **Register in Spain:** Spain uses informal **tú** a lot, even with waiters and shop staff your age. Use formal **usted** for clearly older people, police, doctors and formal settings. If in doubt with someone older, start with *usted*; they'll often say *"de tú, de tú"* (call me tú).
 
 **In context: at a bakery in the morning**
-> **Tú:** ¡Buenos días!
-> **Panadera:** ¡Buenas! ¿Qué te pongo?
-> **Tú:** Una barra, por favor.
-> **Panadera:** Aquí tienes.
-> **Tú:** Gracias.
-> **Panadera:** De nada. ¡Adiós!
+> **Tú:** ¡Buenos días! {Good morning!}
+> **Panadera:** ¡Buenas! ¿Qué te pongo? {Hi! What can I get you?}
+> **Tú:** Una barra, por favor. {A baguette, please.}
+> **Panadera:** Aquí tienes. {Here you go.}
+> **Tú:** Gracias. {Thanks.}
+> **Panadera:** De nada. ¡Adiós! {You're welcome. Bye!}
 
 (*¿Qué te pongo?* = "What can I get you?", a common phrase in Spanish shops. *Una barra* = a baguette. Recognising them is enough for now.)
 
@@ -102,10 +102,21 @@ Deck: [flashcards/2026-12-03_politeness.md](../flashcards/2026-12-03_politeness.
 
 ---
 
-## Session notes _(filled in after the lesson)_
-- **Done:** ☐
+## Session notes _(from the dashboard lesson, Wed 2 Dec 2026, 10 min)_
+- **Done:** ✅
 - **Wins 🎉:**
+  - Answered the greeting with *Muy bien, gracias*
+  - Applied the stress rules correctly to *casa, hotel, café, ciudad, teléfono*
+  - Picked the right greeting for 11:00, 13:00, 17:00 and 22:00
+  - Chose *perdone* for an elderly man and *perdona* for a waiter your age
+  - Completed the Sevilla bakery role-play in Spanish
+  - Fixed *zapato* and *queso* yourself on the second try
 - **Mistakes and corrections:**
-- **Role-play rating:**
-- **Learner feedback:** Liked: · Improve: · Rating: _/5
-- **Carry-over to next lesson:**
+  - *questo, zapata* → **queso, zapato** (Spanish spelling follows the sound: no *t* in *queso*; *zapato* ends in -o)
+  - *tomato* → **tomate** (that's the English word; the Spanish one ends in -e, so stress rule 1)
+  - *Qué tal?* → **¿Qué tal?** (Spanish questions open with **¿**)
+- **Role-play rating:** ⭐⭐⭐⭐⭐ (5/5, tutor's rating)
+- **Learner feedback:** Liked: n/a · Improve: "Add English translations for any words that haven't been introduced before. For words introduced previously (including in earlier lessons), add an option to show the English only when clicked." · Rating: n/a
+  - ✅ **Actioned 2 Dec:** the dashboard tutor now shows English for new words and hides it behind a tap for words you've already met; dialogue lines in lesson notes have a tap-to-show translation.
+- **Flashcards:** Deck 2 reviewed: 10 ✅, 1 🟡 (*De nada*)
+- **Carry-over to next lesson:** homework: say the right greeting each time you check the clock; stress detective with 5 Spanish place names.

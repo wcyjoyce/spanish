@@ -103,7 +103,19 @@ def render_md(text):
             buf = []
             while i < len(lines) and lines[i].strip().startswith(">"):
                 buf.append(lines[i].strip()[1:].strip()); i += 1
-            out.append("<blockquote>" + "<br>".join(_inline(x) for x in buf if x) + "</blockquote>")
+            def _bq(x):
+                en = ""
+                tm = re.search(r"\s*\{([^}]+)\}\s*$", x)
+                if tm:
+                    en, x = tm[1].strip(), x[:tm.start()]
+                m2 = re.match(r"^\*\*([^*]{1,30}):\*\*\s*(.+)$", x)
+                if not m2:
+                    return _inline(x)
+                spoken = re.sub(r"\([^)]*\)", "", strip_md(m2[2])).strip()
+                btn = f'<button class="say" data-say="{_html.escape(spoken, quote=True)}" aria-label="Play">▶</button> ' if spoken else ""
+                tr = f' <button class="tr-btn" data-tr aria-label="Show English">EN</button><span class="tr">{_html.escape(en)}</span>' if en else ""
+                return btn + _inline(x) + tr
+            out.append("<blockquote>" + "<br>".join(_bq(x) for x in buf if x) + "</blockquote>")
             continue
         if re.match(r"^([-*]|\d+\.)\s", s):
             ordered = bool(re.match(r"^\d+\.", s))
@@ -146,7 +158,8 @@ def parse_deck(text):
         front, back = col("front"), col("back")
         example, sounds, ctx = col("example"), col("sounds like"), col("in context")
         say = example if example else (back if "spanish" in next((h for h in header if "back" in h), "") else "")
-        cards.append({"front": strip_md(front), "back": strip_md(back), "sounds": strip_md(sounds),
+        is_letter = "letter" in next((h for h in header if "front" in h), "")
+        cards.append({"letter": strip_md(front) if is_letter else "", "front": strip_md(front), "back": strip_md(back), "sounds": strip_md(sounds),
                       "context": strip_md(ctx or example), "say": strip_md(say)})
     return cards
 
@@ -246,7 +259,10 @@ claude_md = read("CLAUDE.md")
 rules = section(claude_md, r"^## Hard rules")
 tutor_context = "LEARNER PROFILE:\n" + profile + "\n\nTUTOR HARD RULES:\n" + rules
 
+vocab_known = [strip_md(r[0]) for r in vocab]
+
 data = {
+    "vocabKnown": vocab_known,
     "tutorContext": tutor_context,
     "generated": dt.datetime.now().isoformat(timespec="minutes"),
     "today": dt.date.today().isoformat(),

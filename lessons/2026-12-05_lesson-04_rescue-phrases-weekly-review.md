@@ -9,17 +9,18 @@
 ## A) Agenda
 
 **By the end of today you can:**
-1. Keep a conversation going when you don't understand (**5 rescue phrases**)
-2. Hold a full beginner exchange using everything from Week 1 with no English
-3. See your Week 1 wins and weak spots, saved to the tracker
+1. Know **who's who**: every subject pronoun (I, you, he, she, we, they), singular and plural, formal and informal
+2. Keep a conversation going when you don't understand (**5 rescue phrases**)
+3. Hold a full beginner exchange using everything from Week 1 with no English
+4. See your Week 1 wins and weak spots, saved to the tracker
 
-**Today's load:** **5 phrases**: *no entiendo · ¿puedes repetir? · más despacio, por favor · ¿cómo se dice…? · ¿hablas inglés?* Then review only, no new grammar.
+**Today's load:** 1 concept (subject pronouns: who's who, formal vs informal; recognising them for now) + **5 phrases**: *no entiendo · ¿puedes repetir? · más despacio, por favor · ¿cómo se dice…? · ¿hablas inglés?*
 
 | Block | Time | What happens |
 |---|---|---|
 | 1. Warm-up | 5 min | Answer: *"¿Cómo te llamas? ¿De dónde eres?"* Homework check. Questions from the week? |
-| 2. New material | 10 min | 5 rescue phrases in context |
-| 3. Review quiz | 15 min | 🔁 Mixed recall: phonics, stress, greetings, *ser* |
+| 2. New material | 15 min | Pronoun map (*tú* vs *usted* first) → 5 rescue phrases in context, each in its *tú* and *usted* version |
+| 3. Review quiz | 10 min | 🔁 Mixed recall: phonics, stress, greetings, *ser* |
 | 4. Practice | 20 min | Big role-play using all of Week 1, plus rescue phrases |
 | 5. Wrap-up | 5 min | Week 1 scorecard, homework, preview of Week 2, then your feedback |
 | Flashcards | 5 min | Full Week 1 deck |
@@ -28,12 +29,34 @@
 
 ## B) Lesson summary
 
+> 🔄 _Moved earlier after your Lesson 3 feedback: the full pronoun map comes before any more formal/informal switching._
+
+### 0. Who's who: subject pronouns
+| | Singular | Plural |
+|---|---|---|
+| **I / we** | **yo** (yoh) | **nosotros** / **nosotras** (noh-SOH-trohs / -trahs) |
+| **you (informal)** | **tú** (too) | **vosotros** / **vosotras** (boh-SOH-trohs / -trahs): Spain only |
+| **you (formal)** | **usted** (oos-TEHD) | **ustedes** (oos-TEH-dehs) |
+| **he / she** | **él** (ehl) / **ella** (EH-yah) | **ellos** / **ellas** (EH-yohs / EH-yahs) |
+
+- **Formal "you" uses the he/she/they verb:** *usted es* (like *él es*), *ustedes son* (like *ellos son*).
+- **-as forms** (*nosotras, vosotras, ellas*) are for all-female groups. Mixed groups use **-os**.
+- **Spain vs Latin America:** in Spain, *vosotros* = you all, informal (friends); *ustedes* = you all, formal. Latin America uses *ustedes* for both.
+- **Real Spain:** pronouns are usually dropped because the verb already shows who (*Soy de Londres*, not *Yo soy…*). You'll mostly *hear* them for emphasis or contrast: *Yo soy de Londres, ¿y tú?*
+
+> 💡 **Anchors:** **tú/usted** = Mandarin **你/您**, French **tu/vous**. **él/ella** = 他/她, the same sound with a different character, just like Spanish.
+
+Today you only need to **recognise** them. The verb forms for each pronoun come in Week 3.
+
+**Your turn: which "you"?** (a) your friend's little brother (b) a police officer (c) two friends at a bar (d) a group of older hotel guests
+<details><summary>Answers</summary>(a) tú · (b) usted · (c) vosotros · (d) ustedes</details>
+
 ### 1. Rescue phrases: in context
 On the street in Madrid, someone asks you something fast:
-> **Señor:** Perdone, ¿sabe dónde está la estación de Atocha?
-> **Tú:** Perdone, no entiendo. Más despacio, por favor.
-> **Señor:** ¿Sabe… dónde… está… Atocha?
-> **Tú:** Ah, ¡Atocha! Lo siento, no sé.
+> **Señor:** Perdone, ¿sabe dónde está la estación de Atocha? {Excuse me, do you know where Atocha station is?}
+> **Tú:** Perdone, no entiendo. Más despacio, por favor. {Sorry, I don't understand. Slower, please.}
+> **Señor:** ¿Sabe… dónde… está… Atocha? {Do you know… where… Atocha… is?}
+> **Tú:** Ah, ¡Atocha! Lo siento, no sé. {Ah, Atocha! Sorry, I don't know.}
 
 | Phrase | Sounds like | Meaning | Notes |
 |---|---|---|---|
@@ -88,7 +111,7 @@ On the street in Madrid, someone asks you something fast:
 ---
 
 ## D) Flashcards
-Deck: [flashcards/2026-12-05_rescue-phrases.md](../flashcards/2026-12-05_rescue-phrases.md): 7 phrase cards + a 10-card Week 1 mixed review.
+Deck: [flashcards/2026-12-05_rescue-phrases.md](../flashcards/2026-12-05_rescue-phrases.md): 7 phrase cards + 6 pronoun cards + a 10-card Week 1 mixed review.
 
 ---
 

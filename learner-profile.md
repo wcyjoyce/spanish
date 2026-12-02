@@ -31,6 +31,10 @@ _Possible trip to Spain or a Spanish-speaking country in Q2 2027: tentative, not
   - phonetic respelling with stressed syllable in CAPS (e.g. *gracias* → GRAH-thyahs, Spain);
   - lesson/flashcard pages with ▶ play buttons (browser Spanish voice, es-ES);
   - native recordings (e.g. Forvo) for tricky words.
+- **Audio for everything Spanish.** Every Spanish word, phrase and role-play line the tutor says should be playable, so I pick up phrases and pronunciation by ear (added 2 Dec 2026 after Lesson 1).
+- **Full-alphabet phonics.** Teach how every letter sounds in Spanish, not just the ones that differ from English, so I can sound out any unseen word (added 2 Dec 2026 after Lesson 1).
+- **Translations.** Show the English for any word I haven't met before. For words I've already met (in this or earlier lessons), show the English only when I tap (added 2 Dec 2026 after Lesson 2).
+- **Register and pronouns first.** Introduce formal vs informal ("you") and the pronoun map at the start, before switching between them (added 2 Dec 2026 after Lesson 3).
 - **Structure + visible roadmap.** Every lesson starts with an agenda and learning outcomes and ends with a recap; I always know what the next lesson covers and where it fits in the bigger plan.
 - **Active, not reactive.** I should do most of the talking/producing.
 
@@ -61,4 +65,6 @@ None provided yet. Tutor to suggest; save any added under `resources/`.
 
 ## Change log
 - 2026-12-01 — Profile created from onboarding interview.
+- 2026-12-02 — Lesson 2–3 feedback: translations for new words (tap-to-show for words already met); register and pronouns introduced first.
+- 2026-12-02 — Lesson 1 feedback: audio for everything the tutor says in Spanish (role-plays especially); full-alphabet phonics.
 - 2026-12-01 — June goal prioritised (conversation + reading; media = reach); weekend review flexibility; tentative Q2 2027 trip noted.

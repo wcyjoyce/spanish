@@ -18,7 +18,7 @@
 | Block | Time | What happens |
 |---|---|---|
 | 1. Warm-up | 5 min | It's evening: greet me correctly. Where's the stress in *Valladolid*? Homework check. Questions? |
-| 2. New material | 15 min | Name and origin phrases in a dialogue → *ser* (rule, 3 examples, you try 3) |
+| 2. New material | 15 min | First: *tú* vs *usted* (two ways to say "you") → name and origin phrases in a dialogue → *ser* (rule, 3 examples, you try 3) |
 | 3. Practice | 30 min | Translation drill, *tú*/*usted* switch, role-play at a party |
 | 4. Corrections | ongoing | Given after each answer |
 | 5. Wrap-up | 5 min | Recap, homework, preview, progress, then your feedback |
@@ -28,13 +28,25 @@
 
 ## B) Lesson summary
 
+> 🔄 _Revised 2 Dec 2026 after your feedback: formal and informal "you" now comes first, before the phrases that use it._
+
+### 0. First: two ways to say "you"
+Spanish has an **informal** and a **formal** "you", and the verb changes with it. Learn this first, because every question today comes in both versions.
+
+| | Who you use it with | "Are you from…?" | Anchor |
+|---|---|---|---|
+| **tú** (too) | friends, people your age or younger, most people in casual Spain | ¿**Eres** de…? | Mandarin **你** · French **tu** |
+| **usted** (oos-TEHD) | older people, officials, formal settings | ¿**Es** usted de…? | Mandarin **您** · French **vous** |
+
+> 💡 *Usted* uses the same verb form as "he/she" (*es*). That's why *¿Es usted de Madrid?* looks like "Is he from Madrid?". The full set of pronouns (I, you, he, she, we, they) comes on Saturday.
+
 ### 1. Meeting someone: in context
 At a friend's party in Barcelona:
-> **Laura:** ¡Hola! Me llamo Laura. ¿Cómo te llamas?
-> **Tú:** ¡Hola! Me llamo ___. *(your name)*
-> **Laura:** ¡Encantada! ¿De dónde eres?
-> **Tú:** Soy de ___. *(your city)* ¿Y tú?
-> **Laura:** Soy de aquí, de Barcelona.
+> **Laura:** ¡Hola! Me llamo Laura. ¿Cómo te llamas? {Hi! My name is Laura. What's your name?}
+> **Tú:** ¡Hola! Me llamo ___. *(your name)* {Hi! My name is ___.}
+> **Laura:** ¡Encantada! ¿De dónde eres? {Nice to meet you! Where are you from?}
+> **Tú:** Soy de ___. *(your city)* ¿Y tú? {I'm from ___. And you?}
+> **Laura:** Soy de aquí, de Barcelona. {I'm from here, from Barcelona.}
 
 | Phrase | Sounds like | Meaning | Notes |
 |---|---|---|---|
@@ -99,10 +111,21 @@ Deck: [flashcards/2026-12-04_introductions.md](../flashcards/2026-12-04_introduc
 
 ---
 
-## Session notes _(filled in after the lesson)_
-- **Done:** ☐
+## Session notes _(from the dashboard lesson, Wed 2 Dec 2026, 22 min)_
+- **Done:** ✅
 - **Wins 🎉:**
+  - Greeted with *¡Buenas!*, then *Buenas noches* for the evening
+  - Got the stress in *Valladolid* right (-LID)
+  - Introduced yourself with *Me llamo…* and *¡Encantada! Soy de… ¿Y tú?*
+  - Built *¿Eres de España?* and *¿Es usted de Madrid?* correctly
+  - Switched to *usted* unprompted with Doña Carmen in the role-play, and asked your own follow-up question
+  - Translation drill 5/5; register switch in both directions
 - **Mistakes and corrections:**
-- **Role-play rating:**
-- **Learner feedback:** Liked: · Improve: · Rating: _/5
-- **Carry-over to next lesson:**
+  - *Espana* → **España** (ñ is its own letter: "ny")
+  - *Soy de Londres, y tú?* → **Soy de Londres, ¿y tú?** (opening **¿**)
+  - *¿Como se llama…?* → **¿Cómo se llama…?** (question words take an accent; *como* = like / I eat)
+  - Register-switch drill: answered the question instead of rephrasing it (*te llamas → se llama*, *es → eres*). Your answers were right for a real chat.
+- **Role-play rating:** ⭐⭐⭐⭐⭐ (5/5, tutor's rating)
+- **Learner feedback:** Liked: n/a · Improve: "Better to introduce the notion of formal/informal pronouns at the start. May move the lesson about I/you/he/she/you/they (singular/plural) earlier so that it's easier to switch from formal/informal." · Rating: n/a
+  - ✅ **Actioned 2 Dec:** Lesson 3 now opens with *tú* vs *usted*; the full pronoun map moved forward to Lesson 4 (Sat); the plan's Week 3 builds on it.
+- **Carry-over to next lesson:** homework: 15-second self-introduction ×5; write where 3 people are from (question + answer).

@@ -86,9 +86,9 @@ Each week runs Monday to Sunday. Week 1 starts on Tuesday 1 Dec. **G** = grammar
 ### Phase 1: Foundations (W1–W5)
 | Wk | Dates | Theme | G | V/S | Check |
 |---|---|---|---|---|---|
-| 1 | 1–6 Dec | **Sounds of Spain and survival phrases** · 📚 [lessons + flashcards](#10-lesson--flashcard-index) | Letter sounds (5 vowels, the "th" sound for c/z, j, r/rr, ñ, ll, silent h); 3 stress rules and written accents; *ser* (yo/tú/usted) | 20 survival phrases; greetings; *me llamo…, soy de…* | 🔁 |
+| 1 | 1–6 Dec | **Sounds of Spain and survival phrases** · 📚 [lessons + flashcards](#10-lesson--flashcard-index) | Letter sounds (5 vowels, the "th" sound for c/z, j, r/rr, ñ, ll, silent h); 3 stress rules and written accents; *ser* (yo/tú/usted); **subject pronouns** (all persons, formal vs informal), moved up from Week 3 | 20 survival phrases; greetings; *me llamo…, soy de…* | 🔁 |
 | 2 | 7–13 Dec | **Numbers and the bar** | Masculine/feminine nouns and *el/la/un/una*; plurals; *quiero / tengo* | Numbers 0–100, prices, ordering drinks (*un café con leche, una caña, vale*) | 🔁 |
-| 3 | 14–20 Dec | **All about me** | Present tense of regular -ar/-er/-ir verbs; *tú* vs *usted* vs *vosotros* | Nationality, job, family, where you live | 🔁 |
+| 3 | 14–20 Dec | **All about me** | Present tense of regular -ar/-er/-ir verbs with every pronoun (the pronoun map is already covered in Week 1) | Nationality, job, family, where you live | 🔁 |
 | 4 | 21–27 Dec | **Light week 🎄 (≈ 5 h)** | *ser* vs *estar* (introduction) | Feelings, location, Christmas in Spain (*Nochebuena, Reyes*) | 🔁 |
 | 5 | 28 Dec – 3 Jan | **Light week, consolidation (≈ 5 h)** | Review everything so far | Recycle Weeks 1–4 | ✅ CP1, 📊 |
 
@@ -185,6 +185,7 @@ Tell me which ones you adopt and I'll save them to `resources/`:
     - Phase 3 extended to W26; Phase 4 reordered around the priorities.
     - Tentative Q2 2027 trip noted (not a target).
   - 2026-12-02: Week 1 lessons and flashcards built and linked in section 10.
+  - 2026-12-02: After Lesson 1–3 feedback: the full alphabet in Lesson 1; formal/informal "you" first in Lesson 3; subject pronouns moved from Week 3 to Week 1 (Lesson 4); translations for new words, tap-to-show for words already met.
 
 ## 9. Note: possible Q2 2027 trip
 Not a target. If it happens, it falls after ★ Milestone 1 (travel-ready, 31 Mar), so you'd arrive with survival Spanish in place. Tell me the dates or destination once you know them, and I'll add a short trip-prep week.

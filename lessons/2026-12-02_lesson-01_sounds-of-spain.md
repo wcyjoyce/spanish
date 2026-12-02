@@ -10,15 +10,15 @@
 
 **By the end of today you can:**
 1. Pronounce the 5 Spanish vowels cleanly
-2. Recognise the 6 sounds that work differently from English in Spain Spanish
+2. Pronounce **every letter of the alphabet** the Spain way, so you can sound out any word you've never seen
 3. Greet someone and say thanks and goodbye, out loud and from memory
 
-**Today's load:** 1 concept (letter sounds) + **5 phrases**: *hola · ¿qué tal? · gracias · vale · adiós*
+**Today's load:** 1 concept (the full alphabet: letter sounds) + **5 phrases**: *hola · ¿qué tal? · gracias · vale · adiós*
 
 | Block | Time | What happens |
 |---|---|---|
 | 1. Warm-up | 5 min | *¡Hola!* Any Spanish you already know? A quick check of what you remember from French |
-| 2. New material | 15 min | Vowels → Spain's 6 special sounds → 5 phrases in a mini dialogue |
+| 2. New material | 15 min | The alphabet A–Z, letter by letter → letter pairs and rules → 5 phrases in a mini dialogue |
 | 3. Practice | 30 min | Sound drills, read unseen words aloud, role-play at a hostel |
 | 4. Corrections | ongoing | Given after each answer, never mid-sentence |
 | 5. Wrap-up | 5 min | Recap, 2 homework challenges, tomorrow's preview, progress check, then your feedback |
@@ -28,43 +28,65 @@
 
 ## B) Lesson summary
 
-### 1. The 5 vowels: short, pure, never sliding
-Spanish has **5 vowel sounds**, compared with English's 12 or more. Each letter always makes the same sound.
+> 🔄 _Revised 2 Dec 2026 after your feedback: the whole alphabet, letter by letter, instead of only the sounds that differ from English._
 
-| Letter | Sounds like | Anchor you already know |
-|---|---|---|
-| **a** | "ah" | *father* · Mandarin **a** (啊) |
-| **e** | "eh" | *bed* · French **é** (*café*) |
-| **i** | "ee" | *see* · Mandarin **yi** (一) |
-| **o** | "oh", short, with no "w" at the end | *hot* (British) · NOT English *go* ("goh-w") |
-| **u** | "oo" | *food* · Mandarin **wu** (五) |
+### 1. The Spanish alphabet, letter by letter
+Spanish is spelled the way it sounds. Learn these **27 letters** and you can pronounce almost any word you read. Vowels are in **bold**. Tap ▶ on the phrase chips to hear each example word.
 
-> 💡 Mandarin and Cantonese help you here: Chinese vowels are also clean and don't glide. English speakers tend to say *no* as "noh-w". Keep it short: **no**.
+| Letter | Name | Sound in Spain | Example | Sounds like | Anchor you already know |
+|---|---|---|---|---|---|
+| **A a** | a | "ah", short and open | **casa** (house) | KAH-sah | *father* · Mandarin **a** 啊 |
+| B b | be | "b". Between vowels it's soft, with the lips barely touching | **bien** (well) | byen | *b*, but gentler |
+| C c | ce | "k" before a/o/u; **"th"** before e/i | **casa** · **cine** (cinema) | KAH-sah · THEE-neh | *cat* · *think* |
+| D d | de | "d" at the start; soft "th" (as in *this*) between vowels and at the end | **día** · **nada** | DEE-ah · NAH-dha | *day* · *this* |
+| **E e** | e | "eh" | **mesa** (table) | MEH-sah | *bed* · French **é** |
+| F f | efe | "f" | **foto** | FOH-toh | *f* |
+| G g | ge | hard "g" before a/o/u; **throaty h** before e/i | **gato** (cat) · **gente** (people) | GAH-toh · HEN-teh | *go* · Mandarin **h** 好 |
+| H h | hache | **silent**, always | **hola** | OH-lah | French *h* (*hôtel*) |
+| **I i** | i | "ee" | **sí** (yes) | see | *see* · Mandarin **yi** 一 |
+| J j | jota | **throaty h** | **jamón** (ham) | hah-MOHN | Mandarin **h** 好 |
+| K k | ka | "k" (only in borrowed words) | **kilo** | KEE-loh | *k* |
+| L l | ele | clear "l" | **libro** (book) | LEE-broh | *light* |
+| M m | eme | "m" | **mamá** | mah-MAH | *m* |
+| N n | ene | "n" | **no** | noh | *n* |
+| Ñ ñ | eñe | "ny" | **España** | ehs-PAH-nyah | *canyon* · French *gn* (*champagne*) |
+| **O o** | o | "oh", short, with no "w" at the end | **no** | noh | *hot* (British) · NOT *go* |
+| P p | pe | "p" with no puff of air | **pan** (bread) | pahn | Mandarin **b** 爸 |
+| Q q | cu | "k". Always written **qu**, and the u is silent | **queso** (cheese) | KEH-soh | *k* · French *qu* |
+| R r | erre | quick **tap** between vowels; **rolled** at the start of a word or after l/n/s | **pero** (but) · **rojo** (red) | PEH-roh · RROH-hoh | *tt* in American *butter* |
+| S s | ese | always a crisp "s", never a "z" sound | **sol** (sun) | sohl | *sun* |
+| T t | te | "t" with no puff of air | **tomate** | toh-MAH-teh | Mandarin **d** 大 |
+| **U u** | u | "oo". Silent in **que/qui/gue/gui** | **uno** (one) | OO-noh | *food* · Mandarin **wu** 五 |
+| V v | uve | the **same sound as b** | **vale** · **vino** (wine) | BAH-leh · BEE-noh | *b* |
+| W w | uve doble | "w" (only in borrowed words) | **web** | wehb | *w* |
+| X x | equis | "ks" (and "h" in *México*) | **taxi** | TAHK-see | *taxi* |
+| Y y | ye | "y" as in *yes*; on its own (*y* = and) it's "ee" | **yo** (I) · **y** (and) | yoh · ee | *yes* |
+| Z z | zeta | **"th"** | **zapato** (shoe) | thah-PAH-toh | *think* |
 
-### 2. Six sounds that work differently in Spain
-| Spelling | Spain sound | Example | Sounds like |
+> 🗣️ **Real Spain vs Latin America:** in Spain, **z**, and **c** before e/i, are "th" (*gracias* = GRAH-thyahs). It's called *distinción* and it isn't a lisp. Latin America uses "s" instead.
+
+### 2. Letter pairs and rules to remember
+| Pair or rule | Sound | Example | Sounds like |
 |---|---|---|---|
-| **z**, and **c** before e/i | "th" as in *think* | **gracias**, **Barcelona** | GRAH-thyahs, bar-theh-LOH-nah |
-| **j**, and **g** before e/i | throaty "h" | **jamón**, **Gijón** | hah-MOHN · Mandarin **h** in *hǎo* (好) |
-| **h** | silent, always | **hola** | OH-lah |
-| **ll** | "y" as in *yes* | **paella** | pah-EH-yah |
-| **ñ** | "ny" as in *canyon* | **España** | ehs-PAH-nyah |
-| **r** (single) | a quick tap, like the *tt* in American *butter* | **pero** (but) | PEH-roh |
-| **rr**, or **r** at the start of a word | a rolled trill | **perro** (dog) | PEH-rrroh |
+| **ch** | "ch" as in *church* | **chocolate** | choh-koh-LAH-teh |
+| **ll** | "y" as in *yes* | **calle** (street) | KAH-yeh |
+| **rr** | always rolled | **perro** (dog) | PEH-rrroh |
+| **qu** + e/i | "k" (u silent) | **aquí** (here) | ah-KEE |
+| **gu** + e/i | hard "g" (u silent) | **guitarra** | gee-TAH-rrah |
+| **gü** + e/i | "gw" | **pingüino** (penguin) | peen-GWEE-noh |
+| Two vowels together | each one keeps its sound, blended quickly | **bueno** (good) · **ciudad** (city) | BWEH-noh · thyoo-DAHD |
 
-Bonus: **v** and **b** sound the same in Spanish, a soft "b": **vale** = BAH-leh.
-
-> 🗣️ **Real Spain vs textbook:** Latin American Spanish says *gracias* as "GRAH-syahs". In Spain it's the "th" sound. This isn't a lisp: it's called *distinción*, and it's standard across most of Spain.
+> 💡 **Vowels are short and pure.** Chinese vowels don't slide either, which helps you. English speakers tend to say *no* as "noh-w"; keep it short: **no**.
 
 ### 3. Today's 5 phrases in context
 A mini dialogue at a hostel reception in Madrid:
 
-> **Recepcionista:** ¡Hola! ¿Qué tal?
-> **Tú:** ¡Hola! Bien, gracias.
-> **Recepcionista:** Tu habitación es la 12. ¿Vale?
-> **Tú:** Vale, gracias.
-> **Recepcionista:** ¡Adiós!
-> **Tú:** ¡Adiós!
+> **Recepcionista:** ¡Hola! ¿Qué tal? {Hi! How's it going?}
+> **Tú:** ¡Hola! Bien, gracias. {Hi! Fine, thanks.}
+> **Recepcionista:** Tu habitación es la 12. ¿Vale? {Your room is number 12. OK?}
+> **Tú:** Vale, gracias. {OK, thanks.}
+> **Recepcionista:** ¡Adiós! {Bye!}
+> **Tú:** ¡Adiós! {Bye!}
 
 | Phrase | Sounds like | Meaning | How it's really used |
 |---|---|---|---|
@@ -107,7 +129,7 @@ A mini dialogue at a hostel reception in Madrid:
 ---
 
 ## D) Flashcards
-Deck: [flashcards/2026-12-02_sounds-greetings.md](../flashcards/2026-12-02_sounds-greetings.md): 5 phrase cards + 6 sound cards.
+Deck: [flashcards/2026-12-02_sounds-greetings.md](../flashcards/2026-12-02_sounds-greetings.md): 5 phrase cards + 31 alphabet cards.
 
 ---
 
