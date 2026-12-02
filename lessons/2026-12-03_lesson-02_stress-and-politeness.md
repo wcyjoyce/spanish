@@ -21,7 +21,7 @@
 | 2. New material | 15 min | 3 stress rules (3 examples, then you try 3) → time-of-day greetings → politeness phrases |
 | 3. Practice | 30 min | Stress spotting, register switch drill, role-play in a bakery |
 | 4. Corrections | ongoing | Given after each answer |
-| 5. Wrap-up | 5 min | Recap, homework, preview, progress |
+| 5. Wrap-up | 5 min | Recap, homework, preview, progress, then your feedback |
 | Flashcards | 5 min | Lesson 1 + 2 decks |
 
 ---
@@ -107,4 +107,5 @@ Deck: [flashcards/2026-12-03_politeness.md](../flashcards/2026-12-03_politeness.
 - **Wins 🎉:**
 - **Mistakes and corrections:**
 - **Role-play rating:**
+- **Learner feedback:** Liked: · Improve: · Rating: _/5
 - **Carry-over to next lesson:**

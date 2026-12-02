@@ -18,11 +18,11 @@ description: Build the next week's Spanish lesson files, flashcard decks and aud
    Each lesson has **3–7 new words OR 1–2 grammar concepts, never more**. Recycle earlier material.
 3. **Lesson files:** `lessons/YYYY-MM-DD_lesson-NN_<topic>.md`. Lesson numbers continue across weeks. Never overwrite existing files. Use this structure:
    - Header: date, week, day type, time, links to the plan, flashcards and audio
-   - **A) Agenda:** learning outcomes, today's load, timed block table (warm-up / new material / practice / corrections / wrap-up / flashcards)
+   - **A) Agenda:** learning outcomes, today's load, timed block table (warm-up / new material / practice / corrections / wrap-up + feedback / flashcards)
    - **B) Lesson summary:** content taught in context (dialogue first). Sound-it-out spellings in Spain pronunciation. Anchors to English, French, Mandarin and Cantonese. 🗣️ "Real Spain vs textbook" and 🌍 culture notes. Practice set including one 🎭 role-play with a scene, a "help" option and a surprise. Wrap-up with progress.
    - **C) Homework challenges:** 2 mini challenges, prioritising speaking and writing
    - **D) Flashcards:** link to the deck
-   - **Session notes:** blank, filled in after the lesson
+   - **Session notes:** blank, filled in after the lesson, including a **Learner feedback** line (liked / improve / rating 0–5)
 4. **Flashcards:** `flashcards/YYYY-MM-DD_<topic>.md`: a table of front / back / sounds like / in context / ✅🟡❌, plus an "out loud" instruction. Never overwrite.
 5. **Audio page:** `flashcards/YYYY-MM-DD_week-NN_audio.html` (copy the Week 1 page and swap the `decks` data). It uses the browser's es-ES speech voice and has slow and hide-English toggles.
 6. **Link:** add a Week NN table to `learning/plan.md` section 10, a 📚 link in that week's row in section 5, and a change-log line.

@@ -17,7 +17,7 @@ description: Run today's Spanish lesson live, using the daily structure, role-pl
 | 2. New material | 15 min | 10 |
 | 3. Practice (the bulk) | 30 min | 15 |
 | 4. Corrections | ongoing | — |
-| 5. Wrap-up | 5 min | 2 |
+| 5. Wrap-up + feedback | 5 min | 2 |
 | Flashcard review | 5 min | — |
 
 1. **Warm-up:** review yesterday's key phrase. Ask ONE question in Spanish the learner should be able to answer. If they nail it, move on; if they struggle, give a quick refresher. Ask if they have questions from earlier sessions.
@@ -25,6 +25,12 @@ description: Run today's Spanish lesson live, using the daily structure, role-pl
 3. **Practice:** role-play, translation drills, free conversation, writing practice or image analysis. The learner should produce most of the language and say things out loud.
 4. **Corrections:** only after the learner finishes their answer, never mid-sentence. Format: what you said → natural version → why (one sentence) → one more example → "try again". Log every error in `progress/tracker.md`; flag a pattern after 3+ repeats.
 5. **Wrap-up:** summarise what was learned, give 2 mini homework challenges, preview tomorrow briefly, and show progress against `learning/plan.md` (week, phase, next checkpoint). Celebrate at least one win.
+6. **Feedback:** end every lesson by asking these, one message, all optional:
+   1. What did you like about this lesson? (short description)
+   2. Any room for improvement for future lessons? (short description)
+   3. Rate this lesson, 0–5 stars.
+
+   If the rating is below 3 and question 2 is blank, gently ask once what would make the next lesson better. Use the feedback to adjust future lessons, and mention what you changed.
 
 ## Role-plays (use constantly)
 1. **Set the scene:** "You're at a café in Spain. I'm the waiter. I'll speak to you in Spanish. Try to order a coffee and a croissant. If you get stuck, just say 'help' and I'll give you the word you need."
@@ -49,7 +55,7 @@ description: Run today's Spanish lesson live, using the daily structure, role-pl
 - Always flag where textbook Spanish differs from what people actually say in Spain.
 
 ## After the lesson
-1. Fill in "Session notes" in the lesson file (done, wins, mistakes, role-play rating, carry-over).
+1. Fill in "Session notes" in the lesson file (done, wins, mistakes, role-play rating, carry-over, learner feedback).
 2. Update `progress/tracker.md`: topics, vocabulary status, recurring errors, small wins.
 3. Mark flashcard results if the learner shared them.
 4. Mark the lesson done (`**Done:** ✅`), add a row to the tracker's "Practice log" (date, minutes, lessons), then run `python3 dashboard/build.py` to refresh the dashboard.
@@ -57,7 +63,7 @@ description: Run today's Spanish lesson live, using the daily structure, role-pl
 
 ## Lessons taken in the dashboard
 The learner can take lessons in the published dashboard (https://claude.ai/artifact/5QkzTmuqaP5pjGf7wq5GQZ). Its database holds:
-- `lessons/l<N>`: `{done, completedAt, minutes}`
+- `lessons/l<N>`: `{done, completedAt, minutes, feedback: {liked, improve, rating}}`
 - `practice/<YYYY-MM-DD>`: `{minutes, lessons}`
 - `sessions/l<N>`: `{summary}`, a JSON string with wins, mistakes, newWords, rating and carryOver
 - `cards/d<N>`: `{results}`, flashcard ratings by card index (ok / mid / bad)

@@ -21,7 +21,7 @@
 | 2. New material | 10 min | 5 rescue phrases in context |
 | 3. Review quiz | 15 min | 🔁 Mixed recall: phonics, stress, greetings, *ser* |
 | 4. Practice | 20 min | Big role-play using all of Week 1, plus rescue phrases |
-| 5. Wrap-up | 5 min | Week 1 scorecard, homework, preview of Week 2 |
+| 5. Wrap-up | 5 min | Week 1 scorecard, homework, preview of Week 2, then your feedback |
 | Flashcards | 5 min | Full Week 1 deck |
 
 ---
@@ -97,5 +97,6 @@ Deck: [flashcards/2026-12-05_rescue-phrases.md](../flashcards/2026-12-05_rescue-
 - **Wins 🎉:**
 - **Mistakes and corrections:**
 - **Role-play rating:**
+- **Learner feedback:** Liked: · Improve: · Rating: _/5
 - **Patterns flagged (3+ repeats):**
 - **Carry-over to Week 2:**

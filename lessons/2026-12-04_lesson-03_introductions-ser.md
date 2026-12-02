@@ -21,7 +21,7 @@
 | 2. New material | 15 min | Name and origin phrases in a dialogue → *ser* (rule, 3 examples, you try 3) |
 | 3. Practice | 30 min | Translation drill, *tú*/*usted* switch, role-play at a party |
 | 4. Corrections | ongoing | Given after each answer |
-| 5. Wrap-up | 5 min | Recap, homework, preview, progress |
+| 5. Wrap-up | 5 min | Recap, homework, preview, progress, then your feedback |
 | Flashcards | 5 min | Lesson 1–3 decks |
 
 ---
@@ -104,4 +104,5 @@ Deck: [flashcards/2026-12-04_introductions.md](../flashcards/2026-12-04_introduc
 - **Wins 🎉:**
 - **Mistakes and corrections:**
 - **Role-play rating:**
+- **Learner feedback:** Liked: · Improve: · Rating: _/5
 - **Carry-over to next lesson:**

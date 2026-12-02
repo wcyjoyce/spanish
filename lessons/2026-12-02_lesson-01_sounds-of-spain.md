@@ -21,7 +21,7 @@
 | 2. New material | 15 min | Vowels → Spain's 6 special sounds → 5 phrases in a mini dialogue |
 | 3. Practice | 30 min | Sound drills, read unseen words aloud, role-play at a hostel |
 | 4. Corrections | ongoing | Given after each answer, never mid-sentence |
-| 5. Wrap-up | 5 min | Recap, 2 homework challenges, tomorrow's preview, progress check |
+| 5. Wrap-up | 5 min | Recap, 2 homework challenges, tomorrow's preview, progress check, then your feedback |
 | Flashcards | 5 min | First run through today's deck |
 
 ---
@@ -116,4 +116,5 @@ Deck: [flashcards/2026-12-02_sounds-greetings.md](../flashcards/2026-12-02_sound
 - **Wins 🎉:**
 - **Mistakes and corrections:**
 - **Role-play rating:**
+- **Learner feedback:** Liked: · Improve: · Rating: _/5
 - **Carry-over to next lesson:**
