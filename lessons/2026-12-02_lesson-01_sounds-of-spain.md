@@ -111,10 +111,18 @@ Deck: [flashcards/2026-12-02_sounds-greetings.md](../flashcards/2026-12-02_sound
 
 ---
 
-## Session notes _(filled in after the lesson)_
-- **Done:** ☐
+## Session notes _(from the dashboard lesson, Wed 2 Dec 2026, 20 min)_
+- **Done:** ✅
 - **Wins 🎉:**
+  - Greeted the receptionist with *¡Hola! Bien, gracias.* and held a short exchange in Spanish
+  - Read the five vowels and *ma, me, mi, mo, mu* cleanly. Typed *casa, mesa, sí, no, tú* with correct accents
+  - Produced the Spain "th" in *gracias, cerveza, jamón*. Typed *hola, paella, España* correctly, ñ included
+  - Kept going through the role-play surprise (*¿Vale?*) without understanding every word
+  - Typed the hostel dialogue from memory, with accents
 - **Mistakes and corrections:**
-- **Role-play rating:**
-- **Learner feedback:** Liked: · Improve: · Rating: _/5
-- **Carry-over to next lesson:**
+  - *Vale, gracias* in reply to *¿qué tal?* → **Bien, gracias.** (*vale* confirms something; *bien* answers "how's it going?"). Self-corrected.
+  - *No problemo* → **Vale.** (*problemo* isn't Spanish; in Spain you answer *¿Vale?* with *vale*). Self-corrected.
+  - *Si, por favor* → **Sí, por favor.** (*sí* = yes needs the accent; *si* = if)
+- **Role-play rating:** ⭐⭐⭐⭐ (4/5, tutor's rating of the session)
+- **Learner feedback:** not collected (this lesson was finished before the feedback form existed)
+- **Carry-over to next lesson:** keep practising the rolled *rr* in *perro* (the tap is fine for now). Homework: say *¡Hola! ¿Qué tal? Bien, gracias. ¡Adiós!* aloud 10×, and find 3 Spanish words around you for tomorrow's warm-up.
