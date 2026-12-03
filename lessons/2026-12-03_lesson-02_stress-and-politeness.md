@@ -2,6 +2,7 @@
 
 **Date:** Thu 3 Dec 2026 · **Week 1** (Foundations) · **Day type:** grammar (phonics) + phrases
 **Time:** ≈ 60 min focused + 30 min passive listening
+**In short:** Word stress rules · time-of-day greetings · please, sorry and thanks
 **Plan:** [Week 1 in learning/plan.md](../learning/plan.md#10-lesson--flashcard-index) · **Flashcards:** [2026-12-03_politeness](../flashcards/2026-12-03_politeness.md) · **▶ Audio:** [Week 1 audio cards](../flashcards/2026-12-02_week-01_audio.html)
 
 ---

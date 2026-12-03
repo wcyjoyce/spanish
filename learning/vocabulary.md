@@ -2,7 +2,7 @@
 
 _Everything taught so far, grouped by category. Castilian Spanish (Spain); sound-it-out spellings use Spain pronunciation with the stressed syllable in CAPS. Updated after every lesson. Learning status (new / shaky / solid) is tracked in `progress/tracker.md`._
 
-_Last updated: 2026-12-03 (Lessons 1–4) · ▶ Audio: [Week 1 audio cards](../flashcards/2026-12-02_week-01_audio.html)_
+_Last updated: 2026-12-03 (Lessons 1–10; Lessons 5–10 are built but not yet taken) · ▶ Audio: [Week 1](../flashcards/2026-12-02_week-01_audio.html) · [Week 2](../flashcards/2026-12-07_week-02_audio.html)_
 
 ## 🔤 The alphabet
 _27 letters plus the letter pairs. Spanish spelling is phonetic: learn these and you can sound out any word._
@@ -102,6 +102,19 @@ _27 letters plus the letter pairs. Spanish spelling is phonetic: learn these and
 | es | ehs | you are (formal) / he, she is | 3 |
 | me gusta / te gusta | meh GOOS-tah / teh GOOS-tah | I like / you like (preview) | 4 |
 | Estoy de vacaciones | ehs-TOY deh bah-kah-THYOH-nehs | I'm on holiday | 4 |
+| ¿Tienes…? / ¿Tiene…? | TYEH-nehs / TYEH-neh | Have you got…? (informal / formal) | 6 |
+| hay / no hay | eye / noh eye | there is, there are / there isn't, there aren't | 8 |
+| somos | SOH-mohs | we are | 9 |
+| sois | soys | you all are (informal, Spain) | 9 |
+| son | sohn | they are / you all are (formal) | 9 |
+
+## 🔗 Articles
+| Spanish | Sounds like | English | Lesson |
+|---|---|---|---|
+| el / la | ehl / lah | the (masculine / feminine) | 6 |
+| un / una | oon / OO-nah | a, an (masculine / feminine) | 6 |
+| los / las | lohs / lahs | the (plural) | 8 |
+| unos / unas | OO-nohs / OO-nahs | some (plural) | 8 |
 
 ## 🛟 Rescue phrases
 | Spanish | Sounds like | English | Lesson |
@@ -115,6 +128,80 @@ _27 letters plus the letter pairs. Spanish spelling is phonetic: learn these and
 | ¿Habla inglés? | AH-blah een-GLEHS | Do you speak English? (formal) | 4 |
 | ¿Cómo? | KOH-moh | Sorry, what? | 4 |
 | No sé | noh SEH | I don't know | 4 |
+
+## 🔢 Numbers
+| Spanish | Sounds like | English | Lesson |
+|---|---|---|---|
+| cero | THEH-roh | 0 | 5 |
+| uno / un | OO-noh / oon | 1 (*un* before a noun) | 5 |
+| dos | dohs | 2 | 5 |
+| tres | trehs | 3 | 5 |
+| cuatro | KWAH-troh | 4 | 5 |
+| cinco | THEEN-koh | 5 | 5 |
+| seis | seys | 6 | 5 |
+| siete | SYEH-teh | 7 | 5 |
+| ocho | OH-choh | 8 | 5 |
+| nueve | NWEH-beh | 9 | 5 |
+| diez | dyeth | 10 | 5 |
+| once | OHN-theh | 11 | 5 |
+| doce | DOH-theh | 12 | 5 |
+| trece | TREH-theh | 13 | 5 |
+| catorce | kah-TOR-theh | 14 | 5 |
+| quince | KEEN-theh | 15 | 5 |
+| dieciséis | dyeh-thee-SEYS | 16 | 5 |
+| diecisiete | dyeh-thee-SYEH-teh | 17 | 5 |
+| dieciocho | dyeh-thee-OH-choh | 18 | 5 |
+| diecinueve | dyeh-thee-NWEH-beh | 19 | 5 |
+| veinte | BEYN-teh | 20 | 5 |
+| veintiuno | beyn-tee-OO-noh | 21 | 7 |
+| veintidós | beyn-tee-DOHS | 22 (accent) | 7 |
+| veintitrés | beyn-tee-TREHS | 23 (accent) | 7 |
+| veintiséis | beyn-tee-SEYS | 26 (accent) | 7 |
+| treinta | TREYN-tah | 30 | 7 |
+| treinta y cinco | TREYN-tah ee THEEN-koh | 35 (tens + y + units) | 7 |
+| cuarenta | kwah-REN-tah | 40 | 7 |
+| cincuenta | theen-KWEN-tah | 50 | 7 |
+| sesenta | seh-SEN-tah | 60 | 7 |
+| setenta | seh-TEN-tah | 70 | 7 |
+| ochenta | oh-CHEN-tah | 80 | 7 |
+| noventa | noh-BEN-tah | 90 | 7 |
+| cien | thyen | 100 | 7 |
+
+## 🛍️ Shopping and paying
+| Spanish | Sounds like | English | Lesson |
+|---|---|---|---|
+| ¿Cuánto es? | KWAHN-toh EHS | How much is it? | 5 |
+| Es un euro / Son tres euros | ehs oon EH-oo-roh / sohn trehs EH-oo-rohs | It's one euro / It's three euros | 5 |
+| Aquí tienes | ah-KEE TYEH-nehs | Here you are (informal) | 5 |
+| Aquí tiene | ah-KEE TYEH-neh | Here you are (formal) | 5 |
+| ¿Me cobras? / ¿Me cobra? | meh KOH-brahs / KOH-brah | Can I pay? (informal / formal) | 5 |
+| Quería… | keh-REE-ah | I'd like… (polite) | 9 |
+| ¿Algo más? | AHL-goh MAHS | Anything else? | 9 |
+| Nada más, gracias | NAH-dah MAHS, GRAH-thyahs | Nothing else, thanks | 9 |
+| cuatro euros con cincuenta | KWAH-troh EH-oo-rohs kohn theen-KWEN-tah | €4.50 | 9 |
+
+## 🎒 Things
+| Spanish | Sounds like | English | Lesson |
+|---|---|---|---|
+| el móvil | ehl MOH-beel | mobile phone | 6 |
+| la llave | lah YAH-beh | key | 6 |
+| el boli | ehl BOH-lee | pen | 6 |
+| la mochila | lah moh-CHEE-lah | backpack | 8 |
+| el cuaderno | ehl kwah-DEHR-noh | notebook | 8 |
+| las gafas (de sol) | lahs GAH-fahs (deh sohl) | glasses (sunglasses) | 8 |
+| el libro | ehl LEE-broh | book | 8 |
+
+## 📞 Phone numbers and spelling
+| Spanish | Sounds like | English | Lesson |
+|---|---|---|---|
+| ¿Cuál es tu número? | kwahl ehs too NOO-meh-roh | What's your number? (informal) | 7 |
+| Mi número es… | mee NOO-meh-roh ehs | My number is… | 7 |
+| ¿Cómo se escribe? | KOH-moh seh ehs-KREE-beh | How do you spell it? | 10 |
+| con hache / con be / con uve | kohn AH-cheh / beh / OO-beh | with an H / a B / a V | 10 |
+| ge / jota | heh / HOH-tah | the letters G / J | 10 |
+| hache | AH-cheh | the letter H | 10 |
+| uve | OO-beh | the letter V | 10 |
+| arroba / punto | ah-RROH-bah / POON-toh | @ / dot (in emails) | 10 |
 
 ## 📦 Other words met
 | Spanish | Sounds like | English | Lesson |
@@ -141,3 +228,8 @@ _27 letters plus the letter pairs. Spanish spelling is phonetic: learn these and
 | español | ehs-pah-NYOHL | Spanish | 4 |
 | una caña | OO-nah KAH-nyah | a small draught beer | 4 |
 | el agua | ehl AH-gwah | water | 4 |
+| el día | ehl DEE-ah | day (masculine, despite the -a) | 6 |
+| la botella de agua | lah boh-TEH-yah deh AH-gwah | bottle of water | 9 |
+| ¡Qué calor! / ¡Qué frío! | keh kah-LOR / keh FREE-oh | It's so hot! / It's so cold! | 8 |
+| también | tahm-BYEHN | also | 8 |
+| muchas cosas | MOO-chahs KOH-sahs | lots of things | 8 |

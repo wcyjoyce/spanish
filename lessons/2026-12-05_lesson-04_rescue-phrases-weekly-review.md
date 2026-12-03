@@ -2,6 +2,7 @@
 
 **Date:** Sat 5 Dec 2026 (can move to Sun 6 Dec) · **Week 1** (Foundations) · **Day type:** weekly review
 **Time:** ≈ 60 min focused + 30 min passive listening
+**In short:** Subject pronouns · rescue phrases · Week 1 review
 **Plan:** [Week 1 in learning/plan.md](../learning/plan.md#10-lesson--flashcard-index) · **Flashcards:** [2026-12-05_rescue-phrases](../flashcards/2026-12-05_rescue-phrases.md) · **▶ Audio:** [Week 1 audio cards](../flashcards/2026-12-02_week-01_audio.html)
 
 ---

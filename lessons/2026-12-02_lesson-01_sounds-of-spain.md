@@ -2,6 +2,7 @@
 
 **Date:** Wed 2 Dec 2026 · **Week 1** (Foundations) · **Day type:** new topic + phonics
 **Time:** ≈ 60 min focused + 30 min passive listening
+**In short:** 5 Spanish vowels · Spanish alphabet pronunciation · greetings
 **Plan:** [Week 1 in learning/plan.md](../learning/plan.md#10-lesson--flashcard-index) · **Flashcards:** [2026-12-02_sounds-greetings](../flashcards/2026-12-02_sounds-greetings.md) · **▶ Audio:** [Week 1 audio cards](../flashcards/2026-12-02_week-01_audio.html)
 
 ---

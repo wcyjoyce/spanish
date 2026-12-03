@@ -2,6 +2,7 @@
 
 **Date:** Fri 4 Dec 2026 · **Week 1** (Foundations) · **Day type:** role-play day
 **Time:** ≈ 60 min focused + 30 min passive listening
+**In short:** Tú vs usted · introducing yourself · ser (soy, eres, es)
 **Plan:** [Week 1 in learning/plan.md](../learning/plan.md#10-lesson--flashcard-index) · **Flashcards:** [2026-12-04_introductions](../flashcards/2026-12-04_introductions.md) · **▶ Audio:** [Week 1 audio cards](../flashcards/2026-12-02_week-01_audio.html)
 
 ---

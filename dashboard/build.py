@@ -227,6 +227,7 @@ for f in sorted((ROOT / "lessons").glob("*_lesson-*.md")):
     fc = re.search(r"\*\*Flashcards:\*\*\s*\[[^\]]*\]\(\.\./(flashcards/[^)]+)\)", t)
     au = re.search(r"\*\*▶ Audio:\*\*\s*\[[^\]]*\]\(\.\./(flashcards/[^)]+)\)", t)
     load = re.search(r"\*\*Today's load:\*\*\s*(.+)", t)
+    short = re.search(r"\*\*In short:\*\*\s*(.+)", t)
     ag = re.search(r"\*\*By the end of today you can:\*\*\s*\n((?:\d+\..*\n?)+)", t)
     outcomes = [strip_md(re.sub(r"^\d+\.\s*", "", x)) for x in ag[1].strip().splitlines()] if ag else []
     cards = 0
@@ -239,7 +240,7 @@ for f in sorted((ROOT / "lessons").glob("*_lesson-*.md")):
     body = body.split("## Session notes")[0]
     deck_cards = parse_deck((ROOT / fc[1]).read_text(encoding="utf-8")) if fc and (ROOT / fc[1]).exists() else []
     lessons.append({"html": render_md(body), "md": body, "deck": deck_cards, "n": int(lm[2]), "date": lm[1], "title": title, "week": int(wkm[1]) if wkm else None,
-                    "done": done, "file": f"lessons/{f.name}", "load": strip_md(load[1]) if load else "", "outcomes": outcomes,
+                    "done": done, "file": f"lessons/{f.name}", "load": strip_md(load[1]) if load else "", "outcomes": outcomes, "short": strip_md(short[1]) if short else "",
                     "flashcards": fc[1] if fc else None, "deckTitle": deck_title, "cards": cards,
                     "audio": au[1] if au else None})
 lessons.sort(key=lambda x: x["n"])
