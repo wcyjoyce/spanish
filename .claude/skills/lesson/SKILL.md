@@ -59,7 +59,7 @@ description: Run today's Spanish lesson live, using the daily structure, role-pl
 
 ## After the lesson
 1. Fill in "Session notes" in the lesson file (done, wins, mistakes, role-play rating, carry-over, learner feedback).
-2. Update `progress/tracker.md`: topics, vocabulary status, recurring errors, small wins.
+2. Update `progress/tracker.md`: topics, vocabulary status, recurring errors, small wins. Add any new words to `learning/vocabulary.md` (by category, with the lesson number).
 3. Mark flashcard results if the learner shared them.
 4. Mark the lesson done (`**Done:** ✅`), add a row to the tracker's "Practice log" (date, minutes, lessons), then run `python3 dashboard/build.py` to refresh the dashboard.
 5. Ask before committing.
@@ -73,6 +73,6 @@ The learner can take lessons in the published dashboard (https://claude.ai/artif
 
 To sync to the repo:
 1. Read these with `ArtifactData` `list`.
-2. Copy them into the lesson files (set `**Done:** ✅`, fill in "Session notes") and into `progress/tracker.md` (practice log, vocabulary, recurring errors, wins).
+2. Copy them into the lesson files (set `**Done:** ✅`, fill in "Session notes"), into `progress/tracker.md` (practice log, vocabulary, recurring errors, wins) and into `learning/vocabulary.md` (new words).
 3. Run `python3 dashboard/build.py` and republish the dashboard to the same URL.
 4. Ask before committing.

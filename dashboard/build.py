@@ -255,6 +255,41 @@ for r in table_rows(section(tracker, r"^## Practice log")):
 vocab = [r for r in table_rows(section(tracker, r"^## Vocabulary")) if r and r[0]]
 vocab_solid = sum(1 for r in vocab if len(r) > 4 and "solid" in r[4].lower())
 
+# ---------- vocabulary by category (learning/vocabulary.md) ----------
+status_by = {}
+for r in vocab:
+    if len(r) > 4:
+        for part in strip_md(r[0]).split("/"):
+            status_by[part.strip().lower()] = r[4].strip().lower()
+vocabulary = []
+for block in re.split(r"^## ", read("learning/vocabulary.md"), flags=re.M)[1:]:
+    head = block.splitlines()[0].strip()
+    note = re.search(r"^_(.+)_\s*$", block, re.M)
+    rows = [l for l in block.splitlines() if l.startswith("|") and not re.match(r"^\|\s*:?-", l)]
+    if not rows:
+        continue
+    hdr = [c.strip().lower() for c in rows[0].strip("|").split("|")]
+    items = []
+    for l in rows[1:]:
+        c = [strip_md(x) for x in l.strip().strip("|").split("|")]
+        get = lambda k: next((c[j] for j, h in enumerate(hdr) if h.startswith(k) and j < len(c)), "")
+        lesson = int(re.sub(r"\D", "", get("lesson")) or 0)
+        if "letter" in hdr:
+            items.append({"es": get("letter"), "en": get("spain sound"), "say": get("example"), "example": get("example"),
+                          "sounds": get("sounds"), "lesson": lesson, "status": ""})
+        else:
+            es = get("spanish")
+            st = status_by.get(es.lower(), "") or next((status_by[k] for k in (x.strip().lower() for x in es.split("/")) if k in status_by), "")
+            items.append({"es": es, "en": get("english"), "say": es, "sounds": get("sounds"), "lesson": lesson,
+                          "status": "solid" if "solid" in st else "shaky" if "shaky" in st else ""})
+    vocabulary.append({"cat": head, "note": strip_md(note[1]) if note and not note[1].startswith("Everything") else "", "items": items})
+
+# language profiles (one per learner-profile file; more can be added later)
+FLAGS = {"spanish": ("es", "Español", "🇪🇸", "¡Hola")}
+lang_key = language.split()[0].lower()
+code, label, flag, hello = FLAGS.get(lang_key, (lang_key[:2], language.split()[0], "🌍", "Hello"))
+profiles = [{"code": code, "label": label, "language": language.split()[0], "flag": flag, "hello": hello, "current": True}]
+
 claude_md = read("CLAUDE.md")
 rules = section(claude_md, r"^## Hard rules")
 tutor_context = "LEARNER PROFILE:\n" + profile + "\n\nTUTOR HARD RULES:\n" + rules
@@ -270,6 +305,8 @@ data = {
     "planEnd": weeks[-1]["end"] if weeks else None,
     "language": language,
     "assessed": assessed,
+    "vocabulary": vocabulary,
+    "profiles": profiles,
     "phases": phases,
     "weeks": weeks,
     "milestones": milestones,
@@ -286,4 +323,5 @@ if n != 1:
     raise SystemExit("Data markers not found in dashboard/index.html")
 out.write_text(html, encoding="utf-8")
 print(f"Updated {out.relative_to(ROOT)}: {len(weeks)} weeks, {len(milestones)} milestones, "
-      f"{len(lessons)} lessons, {len(practice)} practice days, {len(vocab)} vocab")
+      f"{len(lessons)} lessons, {len(practice)} practice days, {len(vocab)} vocab, "
+      f"{sum(len(c['items']) for c in vocabulary)} vocabulary items in {len(vocabulary)} categories")

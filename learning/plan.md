@@ -1,6 +1,6 @@
 # Spanish Learning Plan (Castilian Spanish, from Spain)
 
-_Created: 2026-12-01 · Runs: Tue 1 Dec 2026 → Sun 4 Jul 2027 (31 weeks) · Status: v2, revised after learner review_
+_Created: 2026-12-01 · Runs: Tue 1 Dec 2026 → Sun 4 Jul 2027 (31 weeks) · Status: v3, a general course (revised after Lesson 4 feedback)_
 
 ---
 
@@ -15,7 +15,7 @@ _Created: 2026-12-01 · Runs: Tue 1 Dec 2026 → Sun 4 Jul 2027 (31 weeks) · St
 | Past attempts: structure helped; no roadmap and passive lessons didn't | Each lesson has an agenda and outcomes. This roadmap shows every week ahead. Lessons are active: you produce most of the language |
 | Correct after I finish | Corrections come at the end of each answer, never mid-sentence |
 | Speaks English, Cantonese, Mandarin and some French | Use English look-alike words (*-ción*, *-dad*), French grammar parallels (gender, conjugation), and Mandarin sound anchors (Spanish p/t/k ≈ Mandarin b/d/g, j ≈ h) |
-| No topic preference | Order topics by frequency: the most-used words and travel situations first |
+| No topic preference; wants a general track (Lesson 4 feedback) | Follow a **general, textbook-style course**: CEFR A1 → A2 → B1 in the order a regular Spanish course teaches it (identity, things, family, home, routine, likes, food, shopping, plans, past tenses, opinions). Travel situations are practice settings inside that course, not the syllabus |
 | Time: flexible (suggested about 9 hrs/week) | The plan is built on **9 hrs/week**, with an optional **Boost** to reach the June goal (see section 2) |
 
 ---
@@ -47,7 +47,7 @@ Benchmarks: approximate guided learning hours per CEFR level (Cambridge English 
 ```
 Dec ─────── Jan ─────────────────── Mar ───── Apr ──────────── May ──── Jun ──── Jul
 │ Phase 1    │ Phase 2                    │ Phase 3              │ Phase 4          │
-│ Foundations│ Travel survival            │ Conversation+reading │ Real-world Spanish│
+│ Foundations│ A1 → A2 everyday life      │ A2 → B1 past+opinions│ B1 real-world     │
 │ W1–W5      │ W6–W18                     │ W19–W26              │ W27–W31           │
 │ → A1 start │ → A1+/A2  ★M1 31 Mar       │ → A2+                │ → B1-ish ★M2 30 Jun│
 ```
@@ -55,8 +55,8 @@ Dec ─────── Jan ────────────────�
 | Phase | Weeks | Dates | Goal | Target level |
 |---|---|---|---|---|
 | 1. Foundations | W1–W5 | 1 Dec – 3 Jan | Pronounce anything you read, survival phrases, the present tense basics | A1 (starting) |
-| 2. Travel survival | W6–W18 | 4 Jan – 4 Apr | Handle every common travel situation in Spain | A1+ / A2 |
-| 3. Conversation and reading | W19–W26 | 5 Apr – 30 May | Tell stories in the past, give opinions, read graded readers | A2+ |
+| 2. Everyday life (A1 → A2) | W6–W18 | 4 Jan – 4 Apr | Talk about yourself, your day, likes, food, shopping and plans; the present tense in full, plus the recent past. Travel-ready falls out of this | A1+ / A2 |
+| 3. Past, opinions and reading (A2 → B1) | W19–W26 | 5 Apr – 30 May | Tell stories in the past, give opinions, read graded readers | A2+ |
 | 4. Real-world Spanish | W27–W31 | 31 May – 4 Jul | Natural social conversation and news reading (priority); media (reach goal) | B1 (with Boost) |
 
 ---
@@ -83,36 +83,38 @@ All checkpoints now fall on a **month-end weekend** and share a session with tha
 
 Each week runs Monday to Sunday. Week 1 starts on Tuesday 1 Dec. **G** = grammar, **V/S** = vocabulary and situations.
 
+_v3 (3 Dec 2026): from Week 2 the syllabus follows a general course, the way a regular student learns Spanish (the usual A1–B1 textbook order). Travel scenarios (bar, hotel, directions, pharmacy) are practice settings within each unit._
+
 ### Phase 1: Foundations (W1–W5)
 | Wk | Dates | Theme | G | V/S | Check |
 |---|---|---|---|---|---|
-| 1 | 1–6 Dec | **Sounds of Spain and survival phrases** · 📚 [lessons + flashcards](#10-lesson--flashcard-index) | Letter sounds (5 vowels, the "th" sound for c/z, j, r/rr, ñ, ll, silent h); 3 stress rules and written accents; *ser* (yo/tú/usted); **subject pronouns** (all persons, formal vs informal), moved up from Week 3 | 20 survival phrases; greetings; *me llamo…, soy de…* | 🔁 |
-| 2 | 7–13 Dec | **Numbers and the bar** | Masculine/feminine nouns and *el/la/un/una*; plurals; *quiero / tengo* | Numbers 0–100, prices, ordering drinks (*un café con leche, una caña, vale*) | 🔁 |
-| 3 | 14–20 Dec | **All about me** | Present tense of regular -ar/-er/-ir verbs with every pronoun (the pronoun map is already covered in Week 1) | Nationality, job, family, where you live | 🔁 |
-| 4 | 21–27 Dec | **Light week 🎄 (≈ 5 h)** | *ser* vs *estar* (introduction) | Feelings, location, Christmas in Spain (*Nochebuena, Reyes*) | 🔁 |
+| 1 | 1–6 Dec | **Sounds of Spain and first phrases** · 📚 [lessons + flashcards](#10-lesson--flashcard-index) | The full alphabet and letter pairs; 3 stress rules and written accents; *ser* (yo/tú/usted); **subject pronouns** (all persons, formal vs informal) | Greetings, politeness, *me llamo…, soy de…*, rescue phrases | 🔁 |
+| 2 | 7–13 Dec | **Things and numbers** | Nouns: masculine/feminine, *el/la/un/una*, plurals; *hay* (there is/are) | Numbers 0–100, everyday objects, *¿cuánto es?*, the full *ser* (*somos, sois, son*) | 🔁 |
+| 3 | 14–20 Dec | **All about me** | Present tense of regular -ar/-er/-ir verbs with every pronoun; *tener* (age, *tengo 30 años*) | Nationalities, jobs, languages, age | 🔁 |
+| 4 | 21–27 Dec | **Light week 🎄 (≈ 5 h): family and people** | Adjective agreement; possessives (*mi, tu, su*); *ser* vs *estar*, introduction | Family, describing people, Christmas in Spain (*Nochebuena, Reyes*) | 🔁 |
 | 5 | 28 Dec – 3 Jan | **Light week, consolidation (≈ 5 h)** | Review everything so far | Recycle Weeks 1–4 | ✅ CP1, 📊 |
 
-### Phase 2: Travel survival (W6–W18)
+### Phase 2: Everyday life, A1 → A2 (W6–W18)
 | Wk | Dates | Theme | G | V/S | Check |
 |---|---|---|---|---|---|
-| 6 | 4–10 Jan | **Eating out I** | *hay*; polite requests (*quería…, me pone…*) | Menus, tapas, *la cuenta, por favor* | 🔁 |
-| 7 | 11–17 Jan | **Directions** | *estar* for location; prepositions; recognising polite commands (*gire, siga*) | *¿Dónde está…?*, left/right, near/far, landmarks | 🔁 |
-| 8 | 18–24 Jan | **Transport and time** | Telling the time; days and months | Metro, Renfe trains, buses, taxis, tickets | 🔁 |
-| 9 | 25–31 Jan | **Hotels** | *tener, necesitar, poder* + infinitive | Booking, checking in, sorting out problems | 📊 30 Jan |
-| 10 | 1–7 Feb | **Shopping and markets** | *este/ese* (this/that); adjective agreement | Sizes, colours, *¿cuánto cuesta?*, markets | 🔁 |
-| 11 | 8–14 Feb | **Likes and small talk** | *gustar, encantar* | Weather, hobbies, food opinions | 🔁 |
-| 12 | 15–21 Feb | **Making plans** | *ir a* + infinitive (going to) | Invitations, *quedar*, accepting and declining | 🔁 |
-| 13 | 22–28 Feb | **Daily routine** | Reflexive verbs; stem-changing verbs (e→ie, o→ue) | Daily routine, schedules | ✅ CP2, 📊 |
-| 14 | 1–7 Mar | **What I've done today** | *Pretérito perfecto* (*he comido*): Spain's everyday recent past | Today and this week, travel experiences | 🔁 |
-| 15 | 8–14 Mar | **Health and emergencies** | *doler* (works like *gustar*) | Pharmacy, doctor, *me duele…*, emergencies | 🔁 |
-| 16 | 15–21 Mar | **Yesterday and last trip** | *Pretérito indefinido*, regular verbs | Telling simple past events | 🔁 |
-| 17 | 22–28 Mar | **Trip simulation week** | Gap-fixing | Full role-plays of a trip | 🔁 |
+| 6 | 4–10 Jan | **Where I live** | *estar* for location; *hay* vs *está*; prepositions of place | Home, rooms, the town (shops, places), *¿dónde está…?* | 🔁 |
+| 7 | 11–17 Jan | **My day** | Reflexive verbs (*me levanto*); telling the time | Daily routine, days of the week, how often | 🔁 |
+| 8 | 18–24 Jan | **What I want and can do** | Stem-changing verbs (e→ie, o→ue, e→i): *querer, poder, preferir* | Free time, abilities, saying what you'd like | 🔁 |
+| 9 | 25–31 Jan | **Likes and dislikes** | *gustar, encantar*; *también / tampoco* | Hobbies, music, food opinions, agreeing | 📊 30 Jan |
+| 10 | 1–7 Feb | **Food and eating** | Irregular *yo* forms (*hago, pongo, salgo*); quantities | Meals and Spain's meal times; a café or restaurant as the practice setting | 🔁 |
+| 11 | 8–14 Feb | **Shopping and clothes** | *este/ese* (this/that); adjective agreement and position | Colours, sizes, prices, *¿cuánto cuesta?* | 🔁 |
+| 12 | 15–21 Feb | **Plans and the weather** | *ir a* + infinitive (going to); weather with *hace / hay / está* | Invitations, *quedar*, accepting and declining, months and seasons | 🔁 |
+| 13 | 22–28 Feb | **Getting around** | Commands (recognise and give basic ones: *gire, siga*); *tener que* + infinitive | Directions, transport, tickets | ✅ CP2, 📊 |
+| 14 | 1–7 Mar | **What I've done** | *Pretérito perfecto* (*he comido*): Spain's everyday recent past | Today, this week, experiences (*¿has estado en…?*) | 🔁 |
+| 15 | 8–14 Mar | **Health and body** | *doler* (works like *gustar*); *deber* + infinitive (advice) | Body, symptoms, the pharmacy and doctor | 🔁 |
+| 16 | 15–21 Mar | **Yesterday and last weekend** | *Pretérito indefinido*, regular verbs | Telling simple past events; time markers (*ayer, el sábado pasado*) | 🔁 |
+| 17 | 22–28 Mar | **Comparing, plus the trip in practice** | Comparatives and superlatives (*más… que, el mejor*) | Comparing places and things; full trip role-plays that apply everything so far | 🔁 |
 | 18 | 29 Mar – 4 Apr | **★ Milestone 1 (31 Mar)** | Review | Travel-ready assessment | ★ M1, 📊 |
 
-### Phase 3: Conversation and reading (W19–W26). Boost recommended from here
+### Phase 3: Past, opinions and reading, A2 → B1 (W19–W26). Boost recommended from here
 | Wk | Dates | Theme | G | V/S | Check |
 |---|---|---|---|---|---|
-| 19 | 5–11 Apr | **Telling stories** | Irregular past forms (*fui, tuve, hice, estuve*) | Anecdotes, weekends, trips | 🔁 |
+| 19 | 5–11 Apr | **Telling stories** | Irregular past forms (*fui, tuve, hice, estuve*) | Anecdotes, weekends, trips, biographies | 🔁 |
 | 20 | 12–18 Apr | **Describing the past** | *Imperfecto* (the "used to / was doing" past) | Childhood, how things used to be | 🔁 |
 | 21 | 19–25 Apr | **Two pasts together** | *Indefinido* vs *imperfecto* | Narrating; start graded reader #1 | 📊 |
 | 22 | 26 Apr – 2 May | **Opinions** | *creo que, me parece que*; linking words (*porque, aunque, sin embargo*) | Agreeing, disagreeing, debating light topics | 🔁 |
@@ -185,6 +187,7 @@ Tell me which ones you adopt and I'll save them to `resources/`:
     - Phase 3 extended to W26; Phase 4 reordered around the priorities.
     - Tentative Q2 2027 trip noted (not a target).
   - 2026-12-02: Week 1 lessons and flashcards built and linked in section 10.
+  - 2026-12-03: v3 after Lesson 4 feedback: from Week 2 the syllabus is a general, textbook-style course (A1 → A2 → B1 in the usual order) instead of a travel-scenario track. Phase 2 renamed *Everyday life (A1 → A2)*, Phase 3 *Past, opinions and reading*. Travel situations stay as practice settings; milestones and dates unchanged.
   - 2026-12-02: After Lesson 1–3 feedback: the full alphabet in Lesson 1; formal/informal "you" first in Lesson 3; subject pronouns moved from Week 3 to Week 1 (Lesson 4); translations for new words, tap-to-show for words already met.
 
 ## 9. Note: possible Q2 2027 trip
@@ -202,4 +205,4 @@ _Starts Wed 2 Dec (1 Dec was used for setup). Sunday 6 Dec is the rest day, or t
 | Wed 2 Dec | New topic + phonics | [Lección 1: Sounds of Spain](../lessons/2026-12-02_lesson-01_sounds-of-spain.md) | [sounds-greetings](../flashcards/2026-12-02_sounds-greetings.md) | Vowels, the 6 Spain sounds | 5 phrases |
 | Thu 3 Dec | Grammar (stress) | [Lección 2: Stress and politeness](../lessons/2026-12-03_lesson-02_stress-and-politeness.md) | [politeness](../flashcards/2026-12-03_politeness.md) | 3 stress rules, time-of-day greetings, tú/usted | 6 phrases |
 | Fri 4 Dec | Role-play | [Lección 3: Introductions and ser](../lessons/2026-12-04_lesson-03_introductions-ser.md) | [introductions](../flashcards/2026-12-04_introductions.md) | Name and origin, *soy/eres/es*, *dos besos* | 5 phrases + *ser* |
-| Sat 5 Dec | 🔁 Weekly review | [Lección 4: Rescue phrases and review](../lessons/2026-12-05_lesson-04_rescue-phrases-weekly-review.md) | [rescue-phrases](../flashcards/2026-12-05_rescue-phrases.md) | Rescue phrases, Week 1 quiz, big role-play | 5 phrases |
+| Sat 5 Dec (taken Thu 3 Dec) | 🔁 Weekly review | [Lección 4: Rescue phrases and review](../lessons/2026-12-05_lesson-04_rescue-phrases-weekly-review.md) | [rescue-phrases](../flashcards/2026-12-05_rescue-phrases.md) | Rescue phrases, Week 1 quiz, big role-play | 5 phrases |

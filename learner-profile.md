@@ -1,6 +1,6 @@
 # Learner Profile
 
-_Last updated: 2026-12-01_
+_Last updated: 2026-12-03_
 
 ## At a glance
 | | |
@@ -39,7 +39,8 @@ _Possible trip to Spain or a Spanish-speaking country in Q2 2027: tentative, not
 - **Active, not reactive.** I should do most of the talking/producing.
 
 ## Focus topics
-No specific topics — start with the **highest-frequency** words, phrases and situations (everyday life and travel), then expand.
+**A general learning track**, the way a regular student learns Spanish to become proficient: a textbook-style A1 → A2 → B1 course (identity, things, family, home, routine, likes, food, shopping, plans, the past tenses, opinions). Travel stays the motivation, but travel scenarios are practice settings inside that course, not the syllabus (changed 3 Dec 2026 after Lesson 4).
+- **Liked so far:** practical, immediately usable phrases (e.g. the rescue phrases). Keep a "use it today" phrase set in each lesson.
 
 ## Dialect: Spain
 - Pronunciation: *distinción* — **z** and **c** before e/i = "th" (*gracias* = GRAH-thyahs); **j/g(e,i)** = throaty h.
@@ -64,6 +65,7 @@ None provided yet. Tutor to suggest; save any added under `resources/`.
 - 
 
 ## Change log
+- 2026-12-03: Lesson 4 feedback: focus changed from travel scenarios to a general, textbook-style track; noted that practical phrases (rescue phrases) land well.
 - 2026-12-01 — Profile created from onboarding interview.
 - 2026-12-02 — Lesson 2–3 feedback: translations for new words (tap-to-show for words already met); register and pronouns introduced first.
 - 2026-12-02 — Lesson 1 feedback: audio for everything the tutor says in Spanish (role-plays especially); full-alphabet phonics.

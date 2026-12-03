@@ -19,7 +19,7 @@ When my proficiency level or learning preferences change, update learner-profile
 | Path | What goes there | Filename pattern |
 |---|---|---|
 | `learner-profile.md` | Who I am: level, goals, preferences | (single file) |
-| `learning/` | Learning plan and weekly schedule | `YYYY-MM-DD-plan.md`, `YYYY-MM-DD-week.md` |
+| `learning/` | Learning plan and weekly schedule; `vocabulary.md` is every word and phrase taught so far, by category | `YYYY-MM-DD-plan.md`, `YYYY-MM-DD-week.md`, `vocabulary.md` |
 | `lessons/` | Lesson agenda, summary, homework, flashcard link, session notes | `YYYY-MM-DD_lesson-NN_<topic>.md` |
 | `flashcards/` | Study cards per lesson + weekly ▶ audio page | `YYYY-MM-DD_<topic>.md`, `YYYY-MM-DD_week-NN_audio.html` |
 | `progress/` | Progress reports | `YYYY-MM-DD-progress.md` |

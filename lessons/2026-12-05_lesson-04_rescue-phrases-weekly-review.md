@@ -115,11 +115,23 @@ Deck: [flashcards/2026-12-05_rescue-phrases.md](../flashcards/2026-12-05_rescue-
 
 ---
 
-## Session notes _(filled in after the lesson)_
-- **Done:** ☐
+## Session notes _(from the dashboard lesson, Thu 3 Dec 2026, 27 min, taken two days early)_
+- **Done:** ✅
 - **Wins 🎉:**
+  - Greeted Pablo for the time of day and swapped names and origins in Spanish
+  - Wrote the formal *¿Habla inglés?* with accents on the second try
+  - Used *Más despacio, por favor* at the right moment in the tapas-bar role-play
+  - Turned *¿Cómo se dice…?* around to ask what *gusta* means: a smart learning move
+  - All four "you" forms right (*tú, usted, vosotros, ustedes*) and the whole pronoun map right first time
+  - Recalled all four time-of-day greetings from memory; stress right on all four quiz words
+  - Fixed every phonics slip (j, v, ll, gu, rr) by the end of the quiz, and used all five rescue phrases
 - **Mistakes and corrections:**
-- **Role-play rating:**
-- **Learner feedback:** Liked: · Improve: · Rating: _/5
-- **Patterns flagged (3+ repeats):**
-- **Carry-over to Week 2:**
+  - *¿que tal? ¿Haba inglés?* → **¿qué tal? ¿Habla inglés?** (accent on *qué*; *habla* has an l, the h is silent)
+  - *¿Es de Madrid? ¿Eres de aquí?* (to a friend, then a stranger) → **¿Eres de Madrid? ¿Es de aquí?** (*tú* → *eres*, *usted* → *es*)
+  - *Si gracias* → **Sí, gracias** · *buenos dias* → **buenos días** · *espanol* → **español** (accents and ñ: the flagged pattern)
+  - Sound-it-out slips: *jueves* = HWEH-behs (v = b) · *guerra* = GEH-rrah · *Gibraltar* = hee-bral-TAR · *lápiz* = LAH-peeth
+- **Role-play rating:** ⭐⭐⭐⭐⭐ (5/5, tutor's rating)
+- **Learner feedback:** Liked: "Rescue phrases are very practical" · Improve: "Even though my goal is to converse in Spanish when travelling, the learning plan can be less focused on travel-specific scenarios and can focus on a more general learning track, like how a normal student will learn Spanish to get proficient." · Rating: n/a
+  - ✅ **Actioned 3 Dec:** the plan from Week 2 on is now a general, textbook-style course (A1 → A2 → B1 in the order a regular Spanish course teaches it). Travel situations become practice settings within that course rather than the backbone. See `learning/plan.md` v3.
+- **Patterns flagged (3+ repeats):** accents and ñ (now seen 6 times); *tú*/*usted* verb pairs (*eres*/*es*) swapped once, so watch.
+- **Carry-over to Week 2:** homework: shadow the full Week 1 audio deck without looking; write a 4-line exchange using at least 3 rescue phrases. Keep practising: the throaty j/g, v = b, accents (*días, qué, sí*), *eres* vs *es*.

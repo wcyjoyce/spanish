@@ -8,12 +8,14 @@ _One row per day practised. Feeds the dashboard heatmap._
 | Date | Minutes | Lessons |
 |---|---|---|
 | 2026-12-02 | 52 | 3 |
+| 2026-12-03 | 27 | 1 |
 
 ## Topics covered
 | Date | Lesson | Topics | Notes |
 |---|---|---|---|
 | 2026-12-02 | Lección 1: Sounds of Spain | 5 vowels, the 6 sounds that differ in Spain, greetings (*hola, qué tal, gracias, vale, adiós*), hostel role-play | Dashboard lesson, 20 min, tutor rating 4/5 |
 | 2026-12-02 | Lección 2: Stress and politeness | 3 stress rules, greetings by time of day, *¡Buenas!*, please/sorry/you're welcome, *perdona* vs *perdone*, bakery role-play | Dashboard lesson, 10 min, 5/5 |
+| 2026-12-03 | Lección 4: Rescue phrases and Week 1 review | subject pronouns (all persons, formal/informal, *vosotros*), 5 rescue phrases, Week 1 quiz (phonics, stress, greetings, register), tapas-bar role-play | Dashboard lesson, 27 min, 5/5 |
 | 2026-12-02 | Lección 3: Introductions and *ser* | *tú* vs *usted*, *me llamo / soy de / encantado/a*, *ser* (soy/eres/es), *dos besos*, party role-play | Dashboard lesson, 22 min, 5/5 |
 
 ## Vocabulary
@@ -52,17 +54,37 @@ _One row per day practised. Feeds the dashboard heatmap._
 | ¿De dónde eres? / ¿De dónde es? | deh DOHN-deh EH-rehs / EHS | Where are you from? (inf. / formal) | 2026-12-02 | new |
 | Encantado / Encantada | en-kahn-TAH-doh / -dah | Nice to meet you | 2026-12-02 | new |
 | ser: soy / eres / es | SOY / EH-rehs / EHS | to be: I am / you are / you (formal) are | 2026-12-02 | new |
-| tú / usted | too / oos-TEHD | you (informal / formal) | 2026-12-02 | new |
+| tú / usted | too / oos-TEHD | you (informal / formal) | 2026-12-02 | solid |
+| yo | yoh | I | 2026-12-03 | solid |
+| él / ella | ehl / EH-yah | he / she | 2026-12-03 | solid |
+| nosotros / nosotras | noh-SOH-trohs / -trahs | we | 2026-12-03 | solid |
+| vosotros / vosotras | boh-SOH-trohs / -trahs | you all (informal, Spain) | 2026-12-03 | solid |
+| ustedes | oos-TEH-dehs | you all (formal) | 2026-12-03 | solid |
+| ellos / ellas | EH-yohs / EH-yahs | they | 2026-12-03 | solid |
+| No entiendo | noh en-TYEN-doh | I don't understand | 2026-12-03 | new |
+| ¿Puedes repetir? / ¿Puede repetir? | PWEH-dehs / PWEH-deh reh-peh-TEER | Can you repeat? (inf. / formal) | 2026-12-03 | new |
+| Más despacio, por favor | MAHS dehs-PAH-thyoh | Slower, please | 2026-12-03 | solid |
+| ¿Cómo se dice…? | KOH-moh seh DEE-theh | How do you say…? | 2026-12-03 | solid |
+| ¿Hablas inglés? / ¿Habla inglés? | AH-blahs / AH-blah een-GLEHS | Do you speak English? (inf. / formal) | 2026-12-03 | shaky |
+| ¿Cómo? | KOH-moh | Sorry, what? | 2026-12-03 | new |
+| No sé | noh SEH | I don't know | 2026-12-03 | new |
+| español | ehs-pah-NYOHL | Spanish | 2026-12-03 | shaky |
+| una caña | OO-nah KAH-nyah | a small draught beer | 2026-12-03 | new |
+| Estoy de vacaciones | ehs-TOY deh bah-kah-THYOH-nehs | I'm on holiday | 2026-12-03 | new |
+| me gusta / te gusta | meh GOOS-tah | I like / you like (preview) | 2026-12-03 | new |
 
 ## Recurring errors
 | Error | Natural version | Why | Times seen | Last seen | Status |
 |---|---|---|---|---|---|
-| ⚠️ **PATTERN: missing accents / ñ** (*si → sí*, *Como → Cómo*, *Espana → España*) | *Sí · ¿Cómo…? · España* | accents and ñ change the word (*sí* = yes vs *si* = if; *cómo* = how vs *como* = like) | 3 | 2026-12-02 | **flagged (3+)**: practise typing them |
+| ⚠️ **PATTERN: missing accents / ñ** (*si → sí*, *Como → Cómo*, *Espana → España*, *que → qué*, *dias → días*, *espanol → español*) | *Sí · ¿Cómo…? · España · ¿qué? · días · español* | accents and ñ change the word (*sí* = yes vs *si* = if; *cómo* = how vs *como* = like) | 6 | 2026-12-03 | **flagged (3+)**: practise typing them |
 | Missing opening **¿** (*Qué tal?*, *y tú?*) | *¿Qué tal? · ¿y tú?* | questions open with ¿ | 2 | 2026-12-02 | watch |
+| *tú*/*usted* verb swapped (*¿Es de Madrid?* to a friend) | *¿Eres de Madrid?* (tú) · *¿Es de aquí?* (usted) | tú → eres, usted → es | 1 | 2026-12-03 | watch |
+| Sound-it-out: v said as English v (*jueves*), g before i as hard g (*Gibraltar*) | HWEH-behs · hee-bral-TAR | v = b; g before e/i = throaty h | 2 | 2026-12-03 | watch |
 | Spelling from English (*tomato*, *questo*, *zapata*) | *tomate · queso · zapato* | Spanish spelling follows the sound | 2 | 2026-12-02 | watch |
 | Answering *¿qué tal?* with *vale* | *Bien, gracias.* | *vale* confirms something; *bien* answers how you are | 1 | 2026-12-02 | self-corrected |
 | *No problemo* | *Vale.* / *No pasa nada.* | *problemo* isn't Spanish | 1 | 2026-12-02 | self-corrected |
 
 ## Small wins 🎉
+- 2026-12-03: Week 1 finished two days early! Whole pronoun map right first time, all five rescue phrases used, another 5/5 role-play 🎉
 - 2026-12-02: 3 lessons in one day (52 min)! Two 5/5 role-plays, and *usted* used unprompted with an older person 🎉
 - 2026-12-02: First lesson done! 20 minutes, the Spain "th" in *gracias* nailed, and the hostel dialogue typed from memory 🎉
