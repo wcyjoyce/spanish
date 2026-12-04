@@ -41,6 +41,9 @@ header.top.stuck{border-bottom-color:var(--line)}
 .seg{display:inline-flex;background:var(--surface-2);border:1px solid var(--line);border-radius:10px;padding:3px}
 .seg button{border:0;background:transparent;color:var(--ink-2);font-size:.85rem;font-weight:500;padding:6px 12px;border-radius:7px;cursor:pointer}
 .seg button[aria-pressed="true"]{background:var(--surface);color:var(--ink);box-shadow:var(--shadow)}
+.iconbtn.active{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.page-h{display:flex;align-items:center;gap:12px;margin:0 0 14px}
+.page-h h2{margin:0;font-size:1.15rem;letter-spacing:-.01em}
 .iconbtn{width:36px;height:36px;border-radius:10px;border:1px solid var(--line);background:var(--surface);color:var(--ink);display:grid;place-items:center;cursor:pointer;flex:none}
 .note{margin:0 0 16px;padding:10px 14px;border-radius:12px;background:var(--surface-2);border:1px dashed var(--line);color:var(--ink-2);font-size:.86rem}
 .card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:20px;box-shadow:var(--shadow)}
@@ -49,6 +52,7 @@ section{margin-top:28px}
 section > h2{font-size:1.1rem;margin:0 0 12px;letter-spacing:-.01em;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
 section > h2 .sub{font-size:.85rem;font-weight:400;color:var(--ink-3)}
 .hero{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.hero > .cta{grid-column:1 / -1}
 .cta{background:var(--cta-bg);color:var(--cta-ink);border-color:var(--cta-bg);display:flex;flex-direction:column;gap:6px}
 .cta .label{color:inherit;opacity:.65;margin:0 0 4px}
 .cta h3{margin:0;font-size:1.35rem;letter-spacing:-.02em;line-height:1.25}
@@ -67,6 +71,21 @@ section > h2 .sub{font-size:.85rem;font-weight:400;color:var(--ink-3)}
 .pill.new{background:transparent;color:var(--ink);border-color:var(--ink)}
 .vc-head{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-bottom:12px}
 .vc-search{flex:1;min-width:160px;max-width:300px;height:36px;border:1px solid var(--line);border-radius:10px;background:var(--surface);color:var(--ink);font:inherit;font-size:.88rem;padding:0 10px}
+.vc-topics{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px}
+.vc-topic{display:flex;align-items:center;gap:10px;text-align:left;padding:10px 14px;border:1px solid var(--line);border-radius:14px;background:var(--surface);color:var(--ink);font:inherit;cursor:pointer}
+.vc-topic:hover{border-color:var(--ink-3)}
+.vc-topic .emo{font-size:1.15rem;line-height:1;flex:none}
+.vc-topic b{font-size:.9rem;font-weight:600}
+.vc-topic .cnt{font-size:.78rem;color:var(--ink-3)}
+.vc-topic .pre{font-size:.82rem;color:var(--ink-2);margin-top:4px}
+.vc-back{margin-bottom:12px;display:flex;gap:8px;align-items:center}
+.vc-sec{margin:4px 0 8px}
+.vc-topics + .vc-sec{margin-top:20px}
+.vc-mark{margin-left:auto;flex:none;border:0;background:transparent;color:var(--ink-3);font-size:1.05rem;line-height:1;cursor:pointer;padding:4px;border-radius:6px}
+.vc-mark:hover{color:var(--ink)}
+.vc-mark.on{color:var(--warn)}
+.vc-mark.lab{margin-left:0;font-size:.82rem;font-weight:600;border:1px solid var(--line);padding:4px 10px;border-radius:9px;color:var(--ink-2)}
+.vc-mark.lab.on{color:var(--warn);border-color:var(--warn)}
 .vc-cats{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:16px}
 .vc-cat{border:1px solid var(--line);background:var(--surface);color:var(--ink-2);border-radius:999px;padding:5px 11px;font-size:.8rem;font-weight:500;cursor:pointer}
 .vc-cat[aria-pressed="true"]{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
@@ -75,7 +94,7 @@ section > h2 .sub{font-size:.85rem;font-weight:400;color:var(--ink-3)}
 .vc-group h3 span{font-weight:400;font-size:.8rem;color:var(--ink-3)}
 .vc-note{margin:0 0 8px;font-size:.8rem;color:var(--ink-3)}
 .vc-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));column-gap:20px}
-.vc-row{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:8px;align-items:start;padding:8px 0;border-bottom:1px solid var(--line);font-size:.88rem}
+.vc-row{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px;align-items:start;padding:8px 0;border-bottom:1px solid var(--line);font-size:.88rem}
 .vc-row .say{margin:1px 0 0}
 .vc-row .es{font-weight:600}
 .vc-row .snd{color:var(--ink-3);font-size:.76rem;margin-left:6px}
@@ -145,6 +164,8 @@ details.phase summary .t{font-weight:600}
 .wk.cur{background:var(--surface-2)}
 .wk.past{color:var(--ink-3)}
 .wk .g{color:var(--ink-3);font-size:.8rem}
+.more-row{display:flex;justify-content:center;margin-top:12px}
+.grid > [hidden]{display:none}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px}
 .item{display:flex;flex-direction:column;gap:8px;min-height:150px;text-decoration:none;text-align:left;cursor:pointer}
 .item .top{display:flex;justify-content:space-between;align-items:center;gap:8px}
@@ -311,6 +332,7 @@ let db = null, dbState = "connecting", busy = false;
   const timer = setTimeout(() => { if (dbState === "connecting") { dbState = "offline"; route(); } }, 10000);
   try { db = await claude.use("db"); } catch(e) { db = null; }
   if (!db) { clearTimeout(timer); dbState = "offline"; route(); return; }
+  initMarks();
   let first = 0;
   ["lessons","practice","cards"].forEach(name => db.collection(name).onSnapshot(snap => {
     live[name] = {}; snap.docs.forEach(d => live[name][d.id] = d.data());
@@ -346,6 +368,13 @@ function vocabBtn(){
   if (!taught.length) return null;
   const n = taught.reduce((a,c) => a + c.items.length, 0);
   return h("button",{class:"iconbtn", title:`Vocabulary (${n})`, "aria-label":"Open vocabulary", html: BOOK, onclick: () => go("#/vocab")});
+}
+function navBar(){
+  const home = !location.hash || location.hash === "#/" || location.hash === "#";
+  const vb = vocabBtn(); if (vb && location.hash === "#/vocab") vb.classList.add("active");
+  return h("header",{class:"top"},
+    h("div",{class:"brand"}, h("h1",{id:"hello", title: home ? "Back to top" : "Back to dashboard", onclick: () => home ? window.scrollTo({top:0, behavior:"smooth"}) : go("#/")}, helloText()), h("p",{}, D.language)),
+    h("div",{class:"controls"}, vb, langPicker(), themeBtn()));
 }
 function langPicker(){
   const sel = h("select",{class:"lang", "aria-label":"Language: " + P.label, title:"Language: " + P.label},
@@ -435,9 +464,7 @@ function renderDashboard(){
   const curPhase = D.phases.find(p => p.num === curWeek.phase);
   const st = streaks(S.practice, S.today);
 
-  app.append(h("header",{class:"top"},
-    h("div",{class:"brand"}, h("h1",{id:"hello", title:"Back to top", onclick: () => window.scrollTo({top:0, behavior:"smooth"})}, helloText()), h("p",{}, D.language)),
-    h("div",{class:"controls"}, vocabBtn(), langPicker(), themeBtn())));
+  app.append(navBar());
   if (dbState === "offline") app.append(h("div",{class:"note"},"Progress saving isn't available in this view, so finishing a lesson only unlocks the next one for this visit. Open the page on claude.ai while signed in to save progress."));
 
   const lv = cefr(hours);
@@ -451,26 +478,18 @@ function renderDashboard(){
     h("ul",{}, CEFR.map(c => h("li",{class: c[0] === lv.name ? "cur" : null}, h("b",{}, c[0]), ` ${CEFR_SHORT[c[0]]}`))),
     h("p",{class:"small muted", style:"margin:8px 0 0"}, "CEFR is the Common European Framework of Reference for languages. This estimate is based on the hours you've logged, using typical guided-learning hours for each level."));
   helpBtn.onclick = () => { const open = pop.hidden; pop.hidden = !open; helpBtn.setAttribute("aria-expanded", String(open)); };
-  app.append(h("div",{class:"hero"},
+  app.append(h("div",{class:"hero"}, nextLessonCard(S),
     h("div",{class:"card"},
       h("p",{class:"label"},"Estimated CEFR level"), h("div",{class:"big"}, lv.name, helpBtn),
       h("div",{class:"small muted", style:"margin-top:6px"}, lv.next ? `${Math.round(lv.toNext)} h to ${lv.next} · ${hours.toFixed(1)} h logged` : ""),
       h("div",{class:"ladder"}, CEFR.map((c,i) => h("div",{}, h("span",{style:`transform:scaleX(${i < lv.idx ? 1 : i === lv.idx ? Math.max(.04, lv.pct) : 0})`})))),
       h("div",{class:"ladder-l"}, CEFR.map(c => h("span",{},c[0]))), pop),
-    nextLessonCard(S),
     h("div",{class:"card"},
       h("p",{class:"label"},"Progress since start"),
       h("div",{class:"countdown"}, h("span",{class:"big"}, `${done}`), h("span",{class:"muted"}, `lesson${done===1?"":"s"} completed`)),
       h("div",{class:"bar"}, h("span",{style:`width:${pctPlan}%`})),
       h("div",{class:"small muted", style:"margin-top:6px"}, `${pctPlan}% through the plan · started ${fmt(D.planStart,{day:"numeric",month:"short",year:"numeric"})}`),
-      h("div",{class:"stats three"}, stat(`${hours.toFixed(1)} h`,"practised"), stat(`${st.days}`,"days practised"), stat(`${st.cur} 🔥`,"day streak"))),
-    h("div",{class:"card"},
-      h("p",{class:"label"},"Next milestone"),
-      h("div",{class:"countdown"}, h("span",{class:"big"}, `${left}`), h("span",{class:"muted"}, `day${left===1?"":"s"} to go`)),
-      h("div",{style:"margin-top:8px;font-weight:600"}, `${nx.kind === "Milestone" ? "★ " : ""}${nx.name}`),
-      h("div",{class:"small muted"}, fmt(nx.date,{weekday:"short",day:"numeric",month:"short",year:"numeric"})),
-      h("p",{class:"small", style:"margin:10px 0 0;color:var(--ink-2)"}, nx.criteria),
-      h("div",{class:"mini-ms"}, D.milestones.map(m => h("span",{class:"pill" + (m.date < S.today ? " ok" : ""), title:m.name}, m.date < S.today ? h("span",{html:CHECK}) : null, m.code))))));
+      h("div",{class:"stats three"}, stat(`${hours.toFixed(1)} h`,"practised"), stat(`${st.days}`,"days practised"), stat(`${st.cur} 🔥`,"day streak")))));
 
   const viewSeg = h("div",{class:"seg", role:"group", "aria-label":"Heatmap view"},
     ["days","lessons"].map(v => h("button",{"aria-pressed": String(view === v), onclick: () => { view = v; renderDashboard(); }}, v === "days" ? "Days practised" : "Lessons covered")));
@@ -487,6 +506,13 @@ function renderDashboard(){
   app.append(h("section",{}, h("h2",{},"Lessons"), h("div",{class:"grid", id:"lessons"})));
   app.append(h("section",{}, h("h2",{},"Flashcards"), h("div",{class:"grid", id:"decks"})));
   renderLessonCards(S);
+  { // show 2 rows of each grid, around where you are now
+    const nextIdx = S.lessons.findIndex(l => !l.done);
+    const decks = S.lessons.filter(l => l.deck.length);
+    const lastOpen = decks.map(l => l.done).lastIndexOf(true);
+    clampRows($("lessons"), nextIdx < 0 ? S.lessons.length - 1 : nextIdx, "lessons", "start");
+    clampRows($("decks"), Math.max(0, lastOpen), "decks", "end");
+  }
 }
 
 function nextLessonCard(S){
@@ -583,6 +609,27 @@ function renderPlan(S, curWeek, curPhase){
 }
 
 const agendaEl = l => h("p",{}, l.short || (l.outcomes || []).join(" · ") || l.load);
+const expanded = {};
+function clampRows(grid, focus, key, align){
+  if (!grid) return;
+  const kids = [...grid.children];
+  const cols = Math.max(1, getComputedStyle(grid).gridTemplateColumns.split(" ").filter(Boolean).length);
+  const max = cols * 2;
+  if (kids.length <= max) return;
+  const focusRow = Math.floor(focus / cols), lastRow = Math.ceil(kids.length / cols) - 1;
+  // "start": the row before the focus and the focus row (recent + up next); "end": the focus row and the one before it
+  let r0 = Math.max(0, focusRow - 1);
+  if (align === "start" && focusRow === 0) r0 = 0;
+  r0 = Math.min(r0, Math.max(0, lastRow - 1));
+  const lo = r0 * cols, hi = lo + max;
+  const apply = () => kids.forEach((k, i) => { k.hidden = !expanded[key] && (i < lo || i >= hi); });
+  apply();
+  const btn = h("button",{class:"btn ghost sm more-btn"});
+  const label = () => { btn.textContent = expanded[key] ? "Show less" : `Show all (${kids.length})`; };
+  btn.onclick = () => { expanded[key] = !expanded[key]; apply(); label(); if (!expanded[key]) grid.parentElement.scrollIntoView({block:"start"}); };
+  label();
+  grid.after(h("div",{class:"more-row"}, btn));
+}
 function renderLessonCards(S){
   const L = $("lessons"), F = $("decks");
   const nextIdx = S.lessons.findIndex(l => !l.done);
@@ -622,13 +669,37 @@ function renderVocabPage(){
   const taught = vocabTaught();
   if (!taught.length) { go("#/"); return; }
   busy = true; // no live data here; keep the search box steady
+  vcCat = "all"; vcQ = ""; // always open on the topic list
   const app = $("app"); app.innerHTML = "";
-  const vcount = taught.reduce((a,c) => a + c.items.length, 0);
-  app.append(h("div",{class:"lv-top"}, h("button",{class:"btn ghost", onclick: () => go("#/")}, "← Dashboard"), h("h1",{}, `Vocabulary · ${vcount} words, phrases and letters`), themeBtn()));
+  app.append(navBar(), h("div",{class:"page-h"}, h("button",{class:"btn ghost sm", onclick: () => go("#/")}, "← Dashboard"), h("h2",{}, "📚 Vocabulary")));
   app.append(h("div",{class:"card", id:"vocab-card"}));
   renderVocab();
 }
 let vcCat = store.get("es-vc-cat") || "all", vcQ = "", vcHideEn = store.get("es-vc-hide") === "1";
+let vcMarks = new Set((() => { try { return JSON.parse(store.get("es-vc-marks") || "[]"); } catch(e) { return []; } })());
+let marksRef = null;
+async function initMarks(){ // called once db is ready: bookmarks follow the viewer across devices
+  try {
+    const u = await claude.use("user"); const id = u && await u.id();
+    if (!db || !id) return;
+    marksRef = db.collection("data/users/" + id).doc("vocab-bookmarks");
+    marksRef.onSnapshot(snap => {
+      const d = snap.exists ? (snap.data() || {}) : null;
+      if (d && Array.isArray(d.topics)) { if (d.topics.length === vcMarks.size && d.topics.every(t => vcMarks.has(t))) return; vcMarks = new Set(d.topics); store.set("es-vc-marks", JSON.stringify(d.topics)); if (location.hash === "#/vocab") renderVocab(); }
+      else if (!d && vcMarks.size) marksRef.set({topics:[...vcMarks]}).catch(() => {});
+    }, () => {});
+  } catch(e) { marksRef = null; }
+}
+function toggleMark(cat){
+  vcMarks.has(cat) ? vcMarks.delete(cat) : vcMarks.add(cat);
+  const list = [...vcMarks]; store.set("es-vc-marks", JSON.stringify(list));
+  if (marksRef) marksRef.set({topics: list, updatedAt: new Date().toISOString()}).catch(() => {});
+}
+function markBtn(cat, redraw, labelled){
+  const on = vcMarks.has(cat);
+  return h("button",{class:"vc-mark" + (on ? " on" : "") + (labelled ? " lab" : ""), "aria-pressed": String(on), title: on ? "Remove bookmark" : "Bookmark this topic", "aria-label": (on ? "Remove bookmark: " : "Bookmark: ") + cat,
+    onclick: e => { e.stopPropagation(); toggleMark(cat); redraw(); }}, on ? "★" : "☆", labelled ? (on ? " Bookmarked" : " Bookmark") : null);
+}
 function renderVocab(){
   const card = $("vocab-card"); if (!card) return;
   card.innerHTML = "";
@@ -640,16 +711,28 @@ function renderVocab(){
   const enSeg = h("div",{class:"seg", role:"group", "aria-label":"English"},
     [["show","Show English"],["hide","Hide English"]].map(([k,t]) => h("button",{"aria-pressed": String((k === "hide") === vcHideEn), onclick: () => { vcHideEn = k === "hide"; store.set("es-vc-hide", vcHideEn ? "1" : "0"); renderVocab(); }}, t)));
   card.append(h("div",{class:"vc-head"}, search, enSeg));
-  card.append(h("div",{class:"vc-cats"},
-    [["all", "All"], ...cats.map(c => [c.cat, c.cat])].map(([k,t]) => h("button",{class:"vc-cat", "aria-pressed": String(vcCat === k), onclick: () => { vcCat = k; store.set("es-vc-cat", k); renderVocab(); }}, k === "all" ? t : `${t} · ${cats.find(c => c.cat === k).items.length}`))));
+  const setCat = k => { vcCat = k; store.set("es-vc-cat", k); renderVocab(); window.scrollTo(0,0); };
+  const splitCat = c => { const m = c.match(/^(\S+)\s+(.*)$/); return m && !/^[A-Za-z]/.test(m[1]) ? [m[1], m[2]] : ["", c]; };
   const body = h("div",{});
   card.append(body);
   const en = (x) => vcHideEn ? [h("button",{class:"tr-btn", "data-tr":"", "aria-label":"Show English"}, "EN"), h("span",{class:"tr"}, x)] : x;
   const drawBody = () => {
     body.innerHTML = "";
     const q = norm(vcQ.trim());
+    enSeg.style.visibility = (vcCat === "all" && !q) ? "hidden" : "";
+    if (vcCat === "all" && !q) { // topics only, bookmarked ones first
+      const topic = c => { const [emo, name] = splitCat(c.cat);
+        return h("div",{class:"vc-topic", role:"button", tabindex:"0", onclick: () => setCat(c.cat), onkeydown: e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); setCat(c.cat); } }},
+          h("span",{class:"emo"}, emo || "•"), h("b",{}, name), markBtn(c.cat, drawBody)); };
+      const marked = cats.filter(c => vcMarks.has(c.cat));
+      if (marked.length) body.append(h("p",{class:"label vc-sec"}, "★ Bookmarked"), h("div",{class:"vc-topics"}, marked.map(topic)));
+      body.append(h("p",{class:"label vc-sec"}, marked.length ? "All topics" : "Topics · tap ☆ to bookmark one"), h("div",{class:"vc-topics"}, cats.map(topic)));
+      return;
+    }
+    if (vcCat !== "all" && !q) {
+      body.append(h("div",{class:"vc-back"}, h("button",{class:"btn ghost sm", onclick: () => setCat("all")}, "← All topics"), markBtn(vcCat, drawBody, true))); }
     let shown = 0;
-    cats.filter(c => vcCat === "all" || c.cat === vcCat).forEach(c => {
+    cats.filter(c => q || c.cat === vcCat).forEach(c => {
       const items = c.items.filter(it => !q || norm(it.es + " " + it.en + " " + (it.example || "")).includes(q));
       if (!items.length) return;
       shown += items.length;
@@ -660,11 +743,10 @@ function renderVocab(){
         : h("div",{class:"vc-list"}, items.map(it => h("div",{class:"vc-row"},
             h("button",{class:"say", "data-say": it.say, "aria-label":"Play " + it.es}, "▶"),
             h("div",{}, h("span",{class:"es"}, it.es), it.sounds ? h("span",{class:"snd"}, it.sounds) : null, h("div",{class:"en"}, en(it.en))),
-            h("div",{class:"meta"}, it.status ? h("span",{class:"dot " + it.status, title: it.status === "solid" ? "Solid" : "Shaky"}) : null, `L${it.lesson}`))));
-      body.append(h("div",{class:"vc-group"}, h("h3",{}, c.cat, h("span",{}, `${items.length}`)), c.note && !q ? h("p",{class:"vc-note"}, c.note) : null, list));
+            null)));
+      body.append(h("div",{class:"vc-group"}, h("h3",{}, c.cat), c.note && !q ? h("p",{class:"vc-note"}, c.note) : null, list));
     });
     if (!shown) body.append(h("p",{class:"muted small"}, "No matches yet. Try another word."));
-    body.append(h("div",{class:"vc-legend"}, h("span",{}, h("i",{class:"dot solid"}), "Solid"), h("span",{}, h("i",{class:"dot shaky"}), "Shaky (practise this)"), h("span",{}, "L1, L2… = the lesson it's from")));
   };
   search.addEventListener("input", () => { vcQ = search.value; drawBody(); });
   drawBody();
