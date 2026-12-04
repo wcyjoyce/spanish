@@ -9,6 +9,7 @@ _One row per day practised. Feeds the dashboard heatmap._
 |---|---|---|
 | 2026-12-02 | 52 | 3 |
 | 2026-12-03 | 27 | 1 |
+| 2026-12-04 | 82 | 1 |
 
 ## Topics covered
 | Date | Lesson | Topics | Notes |
@@ -16,6 +17,7 @@ _One row per day practised. Feeds the dashboard heatmap._
 | 2026-12-02 | Lección 1: Sounds of Spain | 5 vowels, the 6 sounds that differ in Spain, greetings (*hola, qué tal, gracias, vale, adiós*), hostel role-play | Dashboard lesson, 20 min, tutor rating 4/5 |
 | 2026-12-02 | Lección 2: Stress and politeness | 3 stress rules, greetings by time of day, *¡Buenas!*, please/sorry/you're welcome, *perdona* vs *perdone*, bakery role-play | Dashboard lesson, 10 min, 5/5 |
 | 2026-12-03 | Lección 4: Rescue phrases and Week 1 review | subject pronouns (all persons, formal/informal, *vosotros*), 5 rescue phrases, Week 1 quiz (phonics, stress, greetings, register), tapas-bar role-play | Dashboard lesson, 27 min, 5/5 |
+| 2026-12-04 | Lección 5: How a Spanish sentence works | 5 sentence rules, verb endings for every pronoun, *usted* = the *él* form, *hablar/trabajar/estudiar*, full *ser* (*somos, sois, son*), *intercambio* role-play | Dashboard lesson, 82 min, 4/5 |
 | 2026-12-02 | Lección 3: Introductions and *ser* | *tú* vs *usted*, *me llamo / soy de / encantado/a*, *ser* (soy/eres/es), *dos besos*, party role-play | Dashboard lesson, 22 min, 5/5 |
 
 ## Vocabulary
@@ -72,19 +74,31 @@ _One row per day practised. Feeds the dashboard heatmap._
 | una caña | OO-nah KAH-nyah | a small draught beer | 2026-12-03 | new |
 | Estoy de vacaciones | ehs-TOY deh bah-kah-THYOH-nehs | I'm on holiday | 2026-12-03 | new |
 | me gusta / te gusta | meh GOOS-tah | I like / you like (preview) | 2026-12-03 | new |
+| hablar: hablo · hablas · habla · hablamos · habláis · hablan | AH-bloh… | to speak | 2026-12-04 | solid |
+| trabajar: trabajo · trabajas · trabaja · trabajamos · trabajáis · trabajan | trah-BAH-hoh… | to work | 2026-12-04 | shaky |
+| estudiar: estudio · estudias · estudia · estudiamos · estudiáis · estudian | ehs-TOO-dyoh… | to study | 2026-12-04 | solid |
+| ser: somos · sois · son | SOH-mohs · soys · sohn | we are · you all are · they are | 2026-12-04 | solid |
+| Hablo un poco de español | AH-bloh oon POH-koh deh ehs-pah-NYOHL | I speak a little Spanish | 2026-12-04 | new |
+| ¿Trabajas o estudias? | trah-BAH-hahs oh ehs-TOO-dyahs | Do you work or study? | 2026-12-04 | new |
+| ¿Dónde trabajas? | DOHN-deh trah-BAH-hahs | Where do you work? | 2026-12-04 | new |
+| ¡Genial! | heh-NYAHL | Great! | 2026-12-04 | new |
+| los idiomas | lohs ee-DYOH-mahs | languages | 2026-12-04 | new |
+| el / la estudiante | ehs-too-DYAHN-teh | student | 2026-12-04 | new |
 
 ## Recurring errors
 | Error | Natural version | Why | Times seen | Last seen | Status |
 |---|---|---|---|---|---|
-| ⚠️ **PATTERN: missing accents / ñ** (*si → sí*, *Como → Cómo*, *Espana → España*, *que → qué*, *dias → días*, *espanol → español*) | *Sí · ¿Cómo…? · España · ¿qué? · días · español* | accents and ñ change the word (*sí* = yes vs *si* = if; *cómo* = how vs *como* = like) | 6 | 2026-12-03 | **flagged (3+)**: practise typing them |
-| Missing opening **¿** (*Qué tal?*, *y tú?*) | *¿Qué tal? · ¿y tú?* | questions open with ¿ | 2 | 2026-12-02 | watch |
-| *tú*/*usted* verb swapped (*¿Es de Madrid?* to a friend) | *¿Eres de Madrid?* (tú) · *¿Es de aquí?* (usted) | tú → eres, usted → es | 1 | 2026-12-03 | watch |
+| ⚠️ **PATTERN: missing accents / ñ** (*si → sí*, *Como → Cómo*, *Espana → España*, *que → qué*, *dias → días*, *espanol → español*) | *Sí · ¿Cómo…? · España · ¿qué? · días · español* | accents and ñ change the word (*sí* = yes vs *si* = if; *cómo* = how vs *como* = like) | 7 | 2026-12-04 | **flagged (3+)**: practise typing them (*francés*) |
+| ⚠️ **PATTERN: missing opening ¿** (*Qué tal?*, *y tú?*, *Hablas español?*) | *¿Qué tal? · ¿y tú? · ¿Hablas español?* | questions open with ¿ | 3 | 2026-12-04 | **flagged (3+)** |
+| *tú*/*usted* verb swapped (*¿Es de Madrid?*, *¿Habla inglés?* to a friend) | *¿Eres de Madrid? · ¿Hablas inglés?* (tú) | the *tú* form ends in -s; *usted* uses the *él* form | 2 | 2026-12-04 | watch |
 | Sound-it-out: v said as English v (*jueves*), g before i as hard g (*Gibraltar*) | HWEH-behs · hee-bral-TAR | v = b; g before e/i = throaty h | 2 | 2026-12-03 | watch |
 | Spelling from English (*tomato*, *questo*, *zapata*) | *tomate · queso · zapato* | Spanish spelling follows the sound | 2 | 2026-12-02 | watch |
 | Answering *¿qué tal?* with *vale* | *Bien, gracias.* | *vale* confirms something; *bien* answers how you are | 1 | 2026-12-02 | self-corrected |
+| Letters swapped in a verb (*trajaba* for *trabaja*); *ello* for *ellos* | *trabaja · ellos* | stem *trabaj-* + ending; *ellos* keeps its -s | 1 | 2026-12-04 | watch |
 | *No problemo* | *Vale.* / *No pasa nada.* | *problemo* isn't Spanish | 1 | 2026-12-02 | self-corrected |
 
 ## Small wins 🎉
+- 2026-12-04: 82 minutes on Lesson 5! All six persons for four verbs, 6/6 on the ending detective, and every *vosotros* accent right 🎉
 - 2026-12-03: Week 1 finished two days early! Whole pronoun map right first time, all five rescue phrases used, another 5/5 role-play 🎉
 - 2026-12-02: 3 lessons in one day (52 min)! Two 5/5 role-plays, and *usted* used unprompted with an older person 🎉
 - 2026-12-02: First lesson done! 20 minutes, the Spain "th" in *gracias* nailed, and the hostel dialogue typed from memory 🎉

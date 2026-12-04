@@ -14,7 +14,6 @@
 2. Use ***ser*** (to be) for **I / you (informal) / you (formal)**
 3. Meet someone new in Spain: words **and** the *dos besos* greeting
 
-**Today's load:** 1 grammar point (*ser*: soy / eres / es) + **5 phrases**: *me llamo · ¿cómo te llamas? · soy de · ¿de dónde eres? · encantado/a*
 
 | Block | Time | What happens |
 |---|---|---|
@@ -73,7 +72,7 @@ At a friend's party in Barcelona:
 | **usted** (you, formal) | **es** | EHS | ¿**Es** usted de aquí? |
 
 > 💡 **Like English and French:** *soy / eres / es* ≈ *I am / you are / you are (polite)*, and French *je suis / tu es / vous êtes*. Same idea: the verb changes with the person.
-> 💡 **Drop the pronoun:** Spaniards usually skip *yo* and *tú*, because the verb ending already shows who: ***Soy de Londres***, not *Yo soy de Londres*. Mandarin also drops pronouns when the context is clear (来了 = "[I'm] coming").
+> 💡 **Drop the pronoun:** Spaniards usually skip *yo* and *tú*, because the verb ending already shows who: ***Soy de Londres***, not *Yo soy de Londres*. Mandarin also drops pronouns when the context is clear (來了 = "[I'm] coming").
 
 **Your turn: say these in Spanish**
 1. I'm from China.
@@ -108,7 +107,7 @@ At a friend's party in Barcelona:
 ---
 
 ## D) Flashcards
-Deck: [flashcards/2026-12-04_introductions.md](../flashcards/2026-12-04_introductions.md): 6 phrase cards + 3 *ser* cards + 1 culture card.
+Deck: [2026-12-04_introductions](../flashcards/2026-12-04_introductions.md)
 
 ---
 

@@ -89,8 +89,8 @@ _v3 (3 Dec 2026): from Week 2 the syllabus follows a general course, the way a r
 | Wk | Dates | Theme | G | V/S | Check |
 |---|---|---|---|---|---|
 | 1 | 1–6 Dec | **Sounds of Spain and first phrases** · 📚 [lessons + flashcards](#10-lesson--flashcard-index) | The full alphabet and letter pairs; 3 stress rules and written accents; *ser* (yo/tú/usted); **subject pronouns** (all persons, formal vs informal) | Greetings, politeness, *me llamo…, soy de…*, rescue phrases | 🔁 |
-| 2 | 7–13 Dec | **Things and numbers** · 📚 [lessons + flashcards](#10-lesson--flashcard-index) | Nouns: masculine/feminine, *el/la/un/una*, plurals; *hay* (there is/are) | Numbers 0–100, everyday objects, *¿cuánto es?*, the full *ser* (*somos, sois, son*) | 🔁 |
-| 3 | 14–20 Dec | **All about me** | Present tense of regular -ar/-er/-ir verbs with every pronoun; *tener* (age, *tengo 30 años*) | Nationalities, jobs, languages, age | 🔁 |
+| 2 | 7–13 Dec | **Sentences, verbs and numbers** · 📚 [lessons + flashcards](#10-lesson--flashcard-index) | Sentence rules (word order, *no*, questions); verb endings for every pronoun (-ar, -er, -ir); full *ser*, *tener*, *querer*; *me, te, le, se* before the verb; noun gender, *el/la/un/una*, plurals; *hay* | Numbers 0–100, paying (*¿me cobras?*), everyday objects, shop phrases, phone numbers, spelling | 🔁 |
+| 3 | 14–20 Dec | **All about me** | More regular -ar/-er/-ir verbs in use (endings from Week 2); question words (*qué, quién, cuándo, cómo*); *tener* for age (*tengo 30 años*) | Nationalities, jobs, languages, age | 🔁 |
 | 4 | 21–27 Dec | **Light week 🎄 (≈ 5 h): family and people** | Adjective agreement; possessives (*mi, tu, su*); *ser* vs *estar*, introduction | Family, describing people, Christmas in Spain (*Nochebuena, Reyes*) | 🔁 |
 | 5 | 28 Dec – 3 Jan | **Light week, consolidation (≈ 5 h)** | Review everything so far | Recycle Weeks 1–4 | ✅ CP1, 📊 |
 
@@ -187,6 +187,7 @@ Tell me which ones you adopt and I'll save them to `resources/`:
     - Phase 3 extended to W26; Phase 4 reordered around the priorities.
     - Tentative Q2 2027 trip noted (not a target).
   - 2026-12-02: Week 1 lessons and flashcards built and linked in section 10.
+  - 2026-12-04: Week 2 rewritten after reviewing Lesson 5: sentence structure comes first. Lesson 5 now teaches the sentence rules and verb endings for every pronoun (why *tú* forms end in -s and *usted* drops it); Lesson 6 explains *me, te, le, se* before the verb (*¿me cobras? / ¿te cobro?*, *llamarse*); -er/-ir verbs join Lesson 8. Every new verb is listed with all six forms. Numbers, gender, plurals and *hay* kept, in a new order. Week 2 renamed *Sentences, verbs and numbers*; Week 3 grammar adjusted.
   - 2026-12-03: Week 2 lessons (5–10), flashcards and audio page built on the general track and linked in section 10.
   - 2026-12-03: v3 after Lesson 4 feedback: from Week 2 the syllabus is a general, textbook-style course (A1 → A2 → B1 in the usual order) instead of a travel-scenario track. Phase 2 renamed *Everyday life (A1 → A2)*, Phase 3 *Past, opinions and reading*. Travel situations stay as practice settings; milestones and dates unchanged.
   - 2026-12-02: After Lesson 1–3 feedback: the full alphabet in Lesson 1; formal/informal "you" first in Lesson 3; subject pronouns moved from Week 3 to Week 1 (Lesson 4); translations for new words, tap-to-show for words already met.
@@ -208,15 +209,15 @@ _Starts Wed 2 Dec (1 Dec was used for setup). Sunday 6 Dec is the rest day, or t
 | Fri 4 Dec | Role-play | [Lección 3: Introductions and ser](../lessons/2026-12-04_lesson-03_introductions-ser.md) | [introductions](../flashcards/2026-12-04_introductions.md) | Name and origin, *soy/eres/es*, *dos besos* | 5 phrases + *ser* |
 | Sat 5 Dec (taken Thu 3 Dec) | 🔁 Weekly review | [Lección 4: Rescue phrases and review](../lessons/2026-12-05_lesson-04_rescue-phrases-weekly-review.md) | [rescue-phrases](../flashcards/2026-12-05_rescue-phrases.md) | Rescue phrases, Week 1 quiz, big role-play | 5 phrases |
 
-### Week 2 (7–12 Dec): Things and numbers
+### Week 2 (7–12 Dec): Sentences, verbs and numbers
 _The first week on the general track. Sunday 13 Dec is the rest day, or the review day if you swap._
 **▶ Audio for the whole week:** [Week 2 audio cards](../flashcards/2026-12-07_week-02_audio.html)
 
 | Date | Day | Lesson | Flashcards | Focus | New items |
 |---|---|---|---|---|---|
-| Mon 7 Dec | New topic | [Lección 5: Numbers 0–20 and ¿cuánto es?](../lessons/2026-12-07_lesson-05_numbers-0-20.md) | [numbers-0-20](../flashcards/2026-12-07_numbers-0-20.md) | Counting to 20, prices, paying (*tú*/*usted*) | numbers + 4 phrases |
-| Tue 8 Dec | Grammar | [Lección 6: El or la? Gender and articles](../lessons/2026-12-08_lesson-06_gender-and-articles.md) | [gender-articles](../flashcards/2026-12-08_gender-articles.md) | Noun gender, *el/la* vs *un/una* | 2 concepts + 3 words |
-| Wed 9 Dec | Speaking | [Lección 7: Numbers 21–100 and your phone number](../lessons/2026-12-09_lesson-07_numbers-21-100.md) | [numbers-21-100](../flashcards/2026-12-09_numbers-21-100.md) | Tens, 21–99, accents on *veintidós*, phone numbers | numbers + 2 phrases |
-| Thu 10 Dec | Reading and listening | [Lección 8: Plurals and hay](../lessons/2026-12-10_lesson-08_plurals-and-hay.md) | [plurals-hay](../flashcards/2026-12-10_plurals-hay.md) | Plurals, *los/las/unos/unas*, *hay*; reading "Lucía's bag" | 2 concepts + 3 words |
-| Fri 11 Dec | Role-play | [Lección 9: Somos, sois, son and shopping](../lessons/2026-12-11_lesson-09_ser-plural-shopping.md) | [ser-shopping](../flashcards/2026-12-11_ser-shopping.md) | All of *ser*; *quería*, *¿algo más?*; stationery-shop role-play | 1 concept + 3 phrases |
-| Sat 12 Dec | 🔁 Weekly review | [Lección 10: Spelling and Week 2 review](../lessons/2026-12-12_lesson-10_spelling-weekly-review.md) | [spelling-review](../flashcards/2026-12-12_spelling-review.md) | Letter names, *¿cómo se escribe?*, Week 2 quiz, gym role-play | 1 concept + 2 phrases |
+| Mon 7 Dec (taken Fri 4 Dec) | New topic | [Lección 5: How a Spanish sentence works](../lessons/2026-12-07_lesson-05_sentences-and-verb-endings.md) | [sentences-verbs](../flashcards/2026-12-07_sentences-verbs.md) | Sentence rules, verb endings for each pronoun (why *tú* = -s), *hablar/trabajar/estudiar*, full *ser* | 2 concepts + 3 verbs |
+| Tue 8 Dec | Grammar | [Lección 6: Me, te, le, se and numbers 0–20](../lessons/2026-12-08_lesson-06_me-te-se-numbers-0-20.md) | [me-te-se-numbers](../flashcards/2026-12-08_me-te-se-numbers.md) | Small words before the verb, *llamarse*, *¿me cobras? / ¿te cobro?*, numbers 0–20, paying | 1 concept + numbers + 2 verbs |
+| Wed 9 Dec | Speaking | [Lección 7: El or la? Gender and tener](../lessons/2026-12-09_lesson-07_gender-articles-tener.md) | [gender-tener](../flashcards/2026-12-09_gender-tener.md) | Noun gender, *el/la* vs *un/una*, *tener* with every pronoun | 2 concepts + 3 words |
+| Thu 10 Dec | Reading and listening | [Lección 8: -er/-ir verbs and numbers 21–100](../lessons/2026-12-10_lesson-08_er-ir-verbs-numbers-21-100.md) | [er-ir-numbers](../flashcards/2026-12-10_er-ir-numbers.md) | *comer, vivir*; reading "Meet Javi"; tens, 21–99, phone numbers | 1 concept + numbers + 2 verbs |
+| Fri 11 Dec | Role-play | [Lección 9: Plurals, hay and shopping](../lessons/2026-12-11_lesson-09_plurals-hay-shopping.md) | [plurals-shopping](../flashcards/2026-12-11_plurals-shopping.md) | Plurals, *hay*, *querer* and polite *quería*; stationery-shop role-play | 2 concepts + 1 verb + 3 phrases |
+| Sat 12 Dec | 🔁 Weekly review | [Lección 10: Spelling and Week 2 review](../lessons/2026-12-12_lesson-10_spelling-weekly-review.md) | [spelling-review](../flashcards/2026-12-12_spelling-review.md) | Letter names, *¿cómo se escribe?*, *escribir*, Week 2 quiz, gym role-play | 1 concept + 1 verb + 2 phrases |

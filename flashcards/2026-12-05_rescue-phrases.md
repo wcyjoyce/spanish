@@ -4,7 +4,7 @@
 
 **How to use:** cover the right-hand columns and say the answer **out loud**. Mark each card ✅ 🟡 ❌.
 
-## Rescue phrases
+## Deck: Rescue phrases
 | # | Front (English) | Back (Spanish) | Sounds like | In context | ✅🟡❌ |
 |---|---|---|---|---|---|
 | 1 | I don't understand | **No entiendo** | noh en-TYEN-doh | *Perdone, no entiendo.* | |
@@ -15,7 +15,7 @@
 | 6 | Sorry, what? (quick) | **¿Cómo?** | KOH-moh | *¿Cómo? ¿Puedes repetir?* | |
 | 7 | I don't know | **No sé** | noh SEH | *Lo siento, no sé.* | |
 
-## Subject pronouns
+## Deck: Subject pronouns
 | # | Front (English) | Back (Spanish) | Sounds like | In context | ✅🟡❌ |
 |---|---|---|---|---|---|
 | 8 | I | **yo** | yoh | *Yo soy de Londres, ¿y tú?* | |
@@ -25,7 +25,7 @@
 | 12 | you all (informal, Spain) / you all (formal) | **vosotros / ustedes** | boh-SOH-trohs / oos-TEH-dehs | *¿Vosotros sois de Madrid?* | |
 | 13 | they | **ellos / ellas** | EH-yohs / EH-yahs | *Ellos son de Barcelona.* | |
 
-## 🔁 Week 1 mixed review
+## Deck: 🔁 Week 1 review
 | # | Front | Back | ✅🟡❌ |
 |---|---|---|---|
 | 14 | Read aloud: *Zaragoza* | thah-rah-GOH-thah | |

@@ -171,6 +171,9 @@ assessed = strip_md(m.group(1)) if m else "Not assessed"
 m = re.search(r"\*\*Language\*\*\s*\|\s*([^|]+)\|", profile)
 language = strip_md(m.group(1)) if m else "Spanish"
 
+m = re.search(r"~\s*(\d+(?:\.\d+)?)\s*(hr|hour|h|min)\w*\s+focused", profile)
+daily_goal = (round(float(m[1]) * 60) if m[2].startswith("h") else int(float(m[1]))) if m else 60
+
 # ---------- plan: phases + weeks ----------
 plan = read("learning/plan.md")
 weekly = section(plan, r"^## 5\.")
@@ -238,10 +241,22 @@ for f in sorted((ROOT / "lessons").glob("*_lesson-*.md")):
         deck_title = strip_md(ft.splitlines()[0].lstrip("# ").replace("Flashcards:", ""))
     body = "\n".join(l for l in t.splitlines()[1:] if not l.startswith("**Plan:**"))
     body = body.split("## Session notes")[0]
-    deck_cards = parse_deck((ROOT / fc[1]).read_text(encoding="utf-8")) if fc and (ROOT / fc[1]).exists() else []
+    deck_cards, decks = [], []
+    if fc and (ROOT / fc[1]).exists():
+        ftext = (ROOT / fc[1]).read_text(encoding="utf-8")
+        chunks = re.split(r"(?m)^## Deck:\s*", ftext)
+        if len(chunks) == 1:
+            deck_cards = parse_deck(ftext)
+        else:
+            for ch in chunks[1:]:
+                dtitle, _, rest = ch.partition("\n")
+                cards_ = parse_deck(rest)
+                if cards_:
+                    decks.append({"title": strip_md(dtitle), "start": len(deck_cards), "count": len(cards_)})
+                    deck_cards += cards_
     lessons.append({"html": render_md(body), "md": body, "deck": deck_cards, "n": int(lm[2]), "date": lm[1], "title": title, "week": int(wkm[1]) if wkm else None,
                     "done": done, "file": f"lessons/{f.name}", "load": strip_md(load[1]) if load else "", "outcomes": outcomes, "short": strip_md(short[1]) if short else "",
-                    "flashcards": fc[1] if fc else None, "deckTitle": deck_title, "cards": cards,
+                    "flashcards": fc[1] if fc else None, "deckTitle": deck_title, "decks": decks or [{"title": deck_title, "start": 0, "count": len(deck_cards)}], "cards": cards,
                     "audio": au[1] if au else None})
 lessons.sort(key=lambda x: x["n"])
 
@@ -283,7 +298,8 @@ for block in re.split(r"^## ", read("learning/vocabulary.md"), flags=re.M)[1:]:
         else:
             es = get("spanish")
             st = status_by.get(es.lower(), "") or next((status_by[k] for k in (x.strip().lower() for x in es.split("/")) if k in status_by), "")
-            items.append({"es": es, "en": get("english"), "say": es, "sounds": get("sounds"), "lesson": lesson,
+            forms = [f.strip() for f in get("forms").split("·") if f.strip()]
+            items.append({"es": es, "en": get("english"), "say": es, "sounds": get("sounds"), "lesson": lesson, **({"forms": forms} if forms else {}),
                           "status": "solid" if "solid" in st else "shaky" if "shaky" in st else ""})
     vocabulary.append({"cat": head, "note": strip_md(note[1]) if note and not note[1].startswith("Everything") else "", "items": items})
 
@@ -309,6 +325,7 @@ data = {
     "language": language,
     "assessed": assessed,
     "vocabulary": vocabulary,
+    "dailyGoal": daily_goal,
     "profiles": profiles,
     "phases": phases,
     "weeks": weeks,

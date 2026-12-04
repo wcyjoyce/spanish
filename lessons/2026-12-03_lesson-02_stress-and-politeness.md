@@ -14,7 +14,6 @@
 2. Greet people correctly for the time of day, the way it's done in Spain
 3. Say please, sorry/excuse me, and reply to thanks
 
-**Today's load:** 1 concept (stress rules) + **6 phrases**: *buenos días · buenas tardes · buenas noches · por favor · perdona / perdone · de nada*
 
 | Block | Time | What happens |
 |---|---|---|
@@ -99,7 +98,7 @@
 ---
 
 ## D) Flashcards
-Deck: [flashcards/2026-12-03_politeness.md](../flashcards/2026-12-03_politeness.md): 8 phrase cards + 3 stress-rule cards.
+Deck: [2026-12-03_politeness](../flashcards/2026-12-03_politeness.md)
 
 ---
 

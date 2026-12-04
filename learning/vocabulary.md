@@ -2,7 +2,7 @@
 
 _Everything taught so far, grouped by category. Castilian Spanish (Spain); sound-it-out spellings use Spain pronunciation with the stressed syllable in CAPS. Updated after every lesson. Learning status (new / shaky / solid) is tracked in `progress/tracker.md`._
 
-_Last updated: 2026-12-03 (Lessons 1–10; Lessons 5–10 are built but not yet taken) · ▶ Audio: [Week 1](../flashcards/2026-12-02_week-01_audio.html) · [Week 2](../flashcards/2026-12-07_week-02_audio.html)_
+_Last updated: 2026-12-04 (Lessons 1–10; Lesson 5 taken 4 Dec; Lessons 6–10 built but not yet taken) · ▶ Audio: [Week 1](../flashcards/2026-12-02_week-01_audio.html) · [Week 2](../flashcards/2026-12-07_week-02_audio.html)_
 
 ## 🔤 The alphabet
 _27 letters plus the letter pairs. Spanish spelling is phonetic: learn these and you can sound out any word._
@@ -94,27 +94,45 @@ _27 letters plus the letter pairs. Spanish spelling is phonetic: learn these and
 | ellos / ellas | EH-yohs / EH-yahs | they (mixed or male / all-female) | 4 |
 
 ## 🧩 Verbs
+_Each verb with all six forms, in this order: yo · tú · él/ella/usted · nosotros/as · vosotros/as · ellos/ellas/ustedes. The ending tells you who: -o, -s, (none), -mos, -is, -n._
+
+| Spanish | Sounds like | English | Forms | Lesson |
+|---|---|---|---|---|
+| ser | sehr | to be (identity, origin) | soy · eres · es · somos · sois · son | 3 |
+| hablar | ah-BLAR | to speak | hablo · hablas · habla · hablamos · habláis · hablan | 5 |
+| trabajar | trah-bah-HAR | to work | trabajo · trabajas · trabaja · trabajamos · trabajáis · trabajan | 5 |
+| estudiar | ehs-too-DYAR | to study | estudio · estudias · estudia · estudiamos · estudiáis · estudian | 5 |
+| llamarse | yah-MAR-seh | to be called (lit. to call oneself) | me llamo · te llamas · se llama · nos llamamos · os llamáis · se llaman | 6 |
+| cobrar | koh-BRAR | to charge | cobro · cobras · cobra · cobramos · cobráis · cobran | 6 |
+| tener | teh-NEHR | to have | tengo · tienes · tiene · tenemos · tenéis · tienen | 7 |
+| comer | koh-MEHR | to eat, to have lunch | como · comes · come · comemos · coméis · comen | 8 |
+| vivir | bee-BEER | to live | vivo · vives · vive · vivimos · vivís · viven | 8 |
+| querer | keh-REHR | to want (*quería* = I'd like, polite) | quiero · quieres · quiere · queremos · queréis · quieren | 9 |
+| escribir | ehs-kree-BEER | to write | escribo · escribes · escribe · escribimos · escribís · escriben | 10 |
+| hay / no hay | eye / noh eye | there is, there are / there isn't, there aren't (never changes) | | 9 |
+| me gusta / te gusta | meh GOOS-tah / teh GOOS-tah | I like / you like (preview: works differently, Week 9) | | 4 |
+| Estoy de vacaciones | ehs-TOY deh bah-kah-THYOH-nehs | I'm on holiday (*estar* comes in Week 4) | | 4 |
+
+## 🎯 Small words before the verb
+_Who receives the action. They go right before the verb: *¿Me cobras?* = Will you charge me?_
+
 | Spanish | Sounds like | English | Lesson |
 |---|---|---|---|
-| ser | sehr | to be (identity, origin) | 3 |
-| soy | soy | I am | 3 |
-| eres | EH-rehs | you are (informal) | 3 |
-| es | ehs | you are (formal) / he, she is | 3 |
-| me gusta / te gusta | meh GOOS-tah / teh GOOS-tah | I like / you like (preview) | 4 |
-| Estoy de vacaciones | ehs-TOY deh bah-kah-THYOH-nehs | I'm on holiday | 4 |
-| ¿Tienes…? / ¿Tiene…? | TYEH-nehs / TYEH-neh | Have you got…? (informal / formal) | 6 |
-| hay / no hay | eye / noh eye | there is, there are / there isn't, there aren't | 8 |
-| somos | SOH-mohs | we are | 9 |
-| sois | soys | you all are (informal, Spain) | 9 |
-| son | sohn | they are / you all are (formal) | 9 |
+| me | meh | me, to me | 6 |
+| te | teh | you, to you (informal) | 6 |
+| le | leh | him / her / you (*usted*), to him / her / you | 6 |
+| nos | nohs | us, to us | 6 |
+| os | ohs | you all, to you all (informal, Spain) | 6 |
+| les | lehs | them / you all (*ustedes*), to them | 6 |
+| se | seh | himself / herself / yourself (*usted*) / themselves; "one" in *¿cómo se dice?* | 6 |
 
 ## 🔗 Articles
 | Spanish | Sounds like | English | Lesson |
 |---|---|---|---|
-| el / la | ehl / lah | the (masculine / feminine) | 6 |
-| un / una | oon / OO-nah | a, an (masculine / feminine) | 6 |
-| los / las | lohs / lahs | the (plural) | 8 |
-| unos / unas | OO-nohs / OO-nahs | some (plural) | 8 |
+| el / la | ehl / lah | the (masculine / feminine) | 7 |
+| un / una | oon / OO-nah | a, an (masculine / feminine) | 7 |
+| los / las | lohs / lahs | the (plural) | 9 |
+| unos / unas | OO-nohs / OO-nahs | some (plural) | 9 |
 
 ## 🛟 Rescue phrases
 | Spanish | Sounds like | English | Lesson |
@@ -132,70 +150,84 @@ _27 letters plus the letter pairs. Spanish spelling is phonetic: learn these and
 ## 🔢 Numbers
 | Spanish | Sounds like | English | Lesson |
 |---|---|---|---|
-| cero | THEH-roh | 0 | 5 |
-| uno / un | OO-noh / oon | 1 (*un* before a noun) | 5 |
-| dos | dohs | 2 | 5 |
-| tres | trehs | 3 | 5 |
-| cuatro | KWAH-troh | 4 | 5 |
-| cinco | THEEN-koh | 5 | 5 |
-| seis | seys | 6 | 5 |
-| siete | SYEH-teh | 7 | 5 |
-| ocho | OH-choh | 8 | 5 |
-| nueve | NWEH-beh | 9 | 5 |
-| diez | dyeth | 10 | 5 |
-| once | OHN-theh | 11 | 5 |
-| doce | DOH-theh | 12 | 5 |
-| trece | TREH-theh | 13 | 5 |
-| catorce | kah-TOR-theh | 14 | 5 |
-| quince | KEEN-theh | 15 | 5 |
-| dieciséis | dyeh-thee-SEYS | 16 | 5 |
-| diecisiete | dyeh-thee-SYEH-teh | 17 | 5 |
-| dieciocho | dyeh-thee-OH-choh | 18 | 5 |
-| diecinueve | dyeh-thee-NWEH-beh | 19 | 5 |
-| veinte | BEYN-teh | 20 | 5 |
-| veintiuno | beyn-tee-OO-noh | 21 | 7 |
-| veintidós | beyn-tee-DOHS | 22 (accent) | 7 |
-| veintitrés | beyn-tee-TREHS | 23 (accent) | 7 |
-| veintiséis | beyn-tee-SEYS | 26 (accent) | 7 |
-| treinta | TREYN-tah | 30 | 7 |
-| treinta y cinco | TREYN-tah ee THEEN-koh | 35 (tens + y + units) | 7 |
-| cuarenta | kwah-REN-tah | 40 | 7 |
-| cincuenta | theen-KWEN-tah | 50 | 7 |
-| sesenta | seh-SEN-tah | 60 | 7 |
-| setenta | seh-TEN-tah | 70 | 7 |
-| ochenta | oh-CHEN-tah | 80 | 7 |
-| noventa | noh-BEN-tah | 90 | 7 |
-| cien | thyen | 100 | 7 |
+| cero | THEH-roh | 0 | 6 |
+| uno / un | OO-noh / oon | 1 (*un* before a noun) | 6 |
+| dos | dohs | 2 | 6 |
+| tres | trehs | 3 | 6 |
+| cuatro | KWAH-troh | 4 | 6 |
+| cinco | THEEN-koh | 5 | 6 |
+| seis | seys | 6 | 6 |
+| siete | SYEH-teh | 7 | 6 |
+| ocho | OH-choh | 8 | 6 |
+| nueve | NWEH-beh | 9 | 6 |
+| diez | dyeth | 10 | 6 |
+| once | OHN-theh | 11 | 6 |
+| doce | DOH-theh | 12 | 6 |
+| trece | TREH-theh | 13 | 6 |
+| catorce | kah-TOR-theh | 14 | 6 |
+| quince | KEEN-theh | 15 | 6 |
+| dieciséis | dyeh-thee-SEYS | 16 | 6 |
+| diecisiete | dyeh-thee-SYEH-teh | 17 | 6 |
+| dieciocho | dyeh-thee-OH-choh | 18 | 6 |
+| diecinueve | dyeh-thee-NWEH-beh | 19 | 6 |
+| veinte | BEYN-teh | 20 | 6 |
+| veintiuno | beyn-tee-OO-noh | 21 | 8 |
+| veintidós | beyn-tee-DOHS | 22 (accent) | 8 |
+| veintitrés | beyn-tee-TREHS | 23 (accent) | 8 |
+| veintiséis | beyn-tee-SEYS | 26 (accent) | 8 |
+| treinta | TREYN-tah | 30 | 8 |
+| treinta y cinco | TREYN-tah ee THEEN-koh | 35 (tens + y + units) | 8 |
+| cuarenta | kwah-REN-tah | 40 | 8 |
+| cincuenta | theen-KWEN-tah | 50 | 8 |
+| sesenta | seh-SEN-tah | 60 | 8 |
+| setenta | seh-TEN-tah | 70 | 8 |
+| ochenta | oh-CHEN-tah | 80 | 8 |
+| noventa | noh-BEN-tah | 90 | 8 |
+| cien | thyen | 100 | 8 |
 
 ## 🛍️ Shopping and paying
 | Spanish | Sounds like | English | Lesson |
 |---|---|---|---|
-| ¿Cuánto es? | KWAHN-toh EHS | How much is it? | 5 |
-| Es un euro / Son tres euros | ehs oon EH-oo-roh / sohn trehs EH-oo-rohs | It's one euro / It's three euros | 5 |
-| Aquí tienes | ah-KEE TYEH-nehs | Here you are (informal) | 5 |
-| Aquí tiene | ah-KEE TYEH-neh | Here you are (formal) | 5 |
-| ¿Me cobras? / ¿Me cobra? | meh KOH-brahs / KOH-brah | Can I pay? (informal / formal) | 5 |
+| ¿Cuánto es? | KWAHN-toh EHS | How much is it? | 6 |
+| Es un euro / Son tres euros | ehs oon EH-oo-roh / sohn trehs EH-oo-rohs | It's one euro / It's three euros | 6 |
+| Aquí tienes | ah-KEE TYEH-nehs | Here you are (informal) | 6 |
+| Aquí tiene | ah-KEE TYEH-neh | Here you are (formal) | 6 |
+| ¿Me cobras? / ¿Me cobra? | meh KOH-brahs / KOH-brah | Can I pay? (informal / formal) | 6 |
+| ¿Te cobro? / ¿Le cobro? | teh KOH-broh / leh KOH-broh | Shall I charge you? (informal / formal) | 6 |
 | Quería… | keh-REE-ah | I'd like… (polite) | 9 |
 | ¿Algo más? | AHL-goh MAHS | Anything else? | 9 |
 | Nada más, gracias | NAH-dah MAHS, GRAH-thyahs | Nothing else, thanks | 9 |
+| ¿Hay…? | eye | Have you got…? (lit. Is there…?) | 9 |
 | cuatro euros con cincuenta | KWAH-troh EH-oo-rohs kohn theen-KWEN-tah | €4.50 | 9 |
+
+## 💬 Small talk
+| Spanish | Sounds like | English | Lesson |
+|---|---|---|---|
+| Hablo un poco de español | AH-bloh oon POH-koh deh ehs-pah-NYOHL | I speak a little Spanish | 5 |
+| ¿Trabajas o estudias? | trah-BAH-hahs oh ehs-TOO-dyahs | Do you work or study? | 5 |
+| ¡Genial! | heh-NYAHL | Great! | 5 |
+| ¡Qué bien! | keh BYEHN | How nice! | 5 |
+| ¿Dónde trabajas? | DOHN-deh trah-BAH-hahs | Where do you work? | 5 |
+| los idiomas | lohs ee-DYOH-mahs | languages | 5 |
+| el / la estudiante | ehl / lah ehs-too-DYAHN-teh | student | 5 |
+| el intercambio | ehl een-tehr-KAHM-byoh | language exchange | 5 |
+| ¿Dónde vives? / ¿Dónde vive? | DOHN-deh BEE-behs / BEE-beh | Where do you live? (informal / formal) | 8 |
+| Vivo en… | BEE-boh ehn | I live in… | 8 |
 
 ## 🎒 Things
 | Spanish | Sounds like | English | Lesson |
 |---|---|---|---|
-| el móvil | ehl MOH-beel | mobile phone | 6 |
-| la llave | lah YAH-beh | key | 6 |
-| el boli | ehl BOH-lee | pen | 6 |
-| la mochila | lah moh-CHEE-lah | backpack | 8 |
-| el cuaderno | ehl kwah-DEHR-noh | notebook | 8 |
-| las gafas (de sol) | lahs GAH-fahs (deh sohl) | glasses (sunglasses) | 8 |
-| el libro | ehl LEE-broh | book | 8 |
+| el móvil | ehl MOH-beel | mobile phone | 7 |
+| la llave | lah YAH-beh | key | 7 |
+| el boli | ehl BOH-lee | pen | 7 |
+| el cuaderno | ehl kwah-DEHR-noh | notebook | 9 |
+| la mochila | lah moh-CHEE-lah | backpack | 9 |
 
 ## 📞 Phone numbers and spelling
 | Spanish | Sounds like | English | Lesson |
 |---|---|---|---|
-| ¿Cuál es tu número? | kwahl ehs too NOO-meh-roh | What's your number? (informal) | 7 |
-| Mi número es… | mee NOO-meh-roh ehs | My number is… | 7 |
+| ¿Cuál es tu número? | kwahl ehs too NOO-meh-roh | What's your number? (informal) | 8 |
+| Mi número es… | mee NOO-meh-roh ehs | My number is… | 8 |
 | ¿Cómo se escribe? | KOH-moh seh ehs-KREE-beh | How do you spell it? | 10 |
 | con hache / con be / con uve | kohn AH-cheh / beh / OO-beh | with an H / a B / a V | 10 |
 | ge / jota | heh / HOH-tah | the letters G / J | 10 |
@@ -228,8 +260,11 @@ _27 letters plus the letter pairs. Spanish spelling is phonetic: learn these and
 | español | ehs-pah-NYOHL | Spanish | 4 |
 | una caña | OO-nah KAH-nyah | a small draught beer | 4 |
 | el agua | ehl AH-gwah | water | 4 |
-| el día | ehl DEE-ah | day (masculine, despite the -a) | 6 |
+| inglés · francés · cantonés · chino | een-GLEHS · frahn-THEHS · kahn-toh-NEHS · CHEE-noh | English · French · Cantonese · Chinese (lowercase in Spanish) | 5 |
+| mis amigos · mi amiga | mees ah-MEE-gohs · mee ah-MEE-gah | my friends · my friend (female) | 5 |
+| el día | ehl DEE-ah | day (masculine, despite the -a) | 7 |
+| mi novia / mi novio | mee NOH-byah / NOH-byoh | my girlfriend / my boyfriend | 8 |
+| el piso | ehl PEE-soh | flat (Spain) | 8 |
+| tarde | TAR-deh | late | 8 |
+| lo siento | loh SYEHN-toh | sorry | 9 |
 | la botella de agua | lah boh-TEH-yah deh AH-gwah | bottle of water | 9 |
-| ¡Qué calor! / ¡Qué frío! | keh kah-LOR / keh FREE-oh | It's so hot! / It's so cold! | 8 |
-| también | tahm-BYEHN | also | 8 |
-| muchas cosas | MOO-chahs KOH-sahs | lots of things | 8 |

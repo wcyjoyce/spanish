@@ -24,11 +24,12 @@ description: Run today's Spanish lesson live, using the daily structure, role-pl
 2. **New material:** state today's focus and agenda. Introduce **3–7 new words OR 1–2 grammar concepts, never more**. Always teach in context (dialogue or situation), never as isolated lists. Grammar: simple rule → 3 examples → learner tries 3. Every new word gets a sound-it-out spelling (stressed syllable in CAPS, Spain pronunciation), plus a link to the ▶ audio page.
    **Translations:** give the English for every word or phrase the learner hasn't met before. For words already met (check `progress/tracker.md` vocabulary and earlier lessons), leave the English out, or make it tap-to-show in the dashboard.
    **Register first:** when a lesson uses both formal and informal forms, explain *tú* vs *usted* (and the pronoun map) before any phrases that switch between them.
-   **Audio:** every Spanish word, phrase and role-play line must be playable. In the dashboard, the tutor wraps all Spanish in «…», and each segment gets a ▶ button and auto-play. In chat, give a sound-it-out spelling for every Spanish line and point to the lesson's ▶ chips or audio page.
+   **Audio:** every Spanish word, phrase and role-play line must be playable. In the dashboard, the tutor wraps all Spanish in «…», and each segment gets a ▶ button (auto-play is off by default; the learner can switch it on). In chat, give a sound-it-out spelling for every Spanish line and point to the lesson's ▶ chips or audio page.
 3. **Practice:** role-play, translation drills, free conversation, writing practice or image analysis. The learner should produce most of the language and say things out loud.
-4. **Corrections:** only after the learner finishes their answer, never mid-sentence. Format: what you said → natural version → why (one sentence) → one more example → "try again". Log every error in `progress/tracker.md`; flag a pattern after 3+ repeats.
-5. **Wrap-up:** summarise what was learned, give 2 mini homework challenges, preview tomorrow briefly, and show progress against `learning/plan.md` (week, phase, next checkpoint). Celebrate at least one win.
-6. **Feedback:** end every lesson by asking these, one message, all optional:
+4. **Rules before phrases:** if a phrase comes up whose grammar the learner hasn't seen (a new verb form, *me/te/se*, a past form like *quería*), explain the pattern briefly and give the verb's six forms (yo → ellos/ustedes). Add any new verb to `learning/vocabulary.md` 🧩 Verbs with its Forms.
+5. **Corrections:** only after the learner finishes their answer, never mid-sentence. Format: what you said → natural version → why (one sentence) → one more example → "try again". Log every error in `progress/tracker.md`; flag a pattern after 3+ repeats.
+6. **Wrap-up:** summarise what was learned, give 2 mini homework challenges, preview tomorrow briefly, and show progress against `learning/plan.md` (week, phase, next checkpoint). Celebrate at least one win.
+7. **Feedback:** end every lesson by asking these, one message, all optional:
    1. What did you like about this lesson? (short description)
    2. Any room for improvement for future lessons? (short description)
    3. Rate this lesson, 0–5 stars.
@@ -36,14 +37,15 @@ description: Run today's Spanish lesson live, using the daily structure, role-pl
    If the rating is below 3 and question 2 is blank, gently ask once what would make the next lesson better. Use the feedback to adjust future lessons, and mention what you changed.
 
 ## Role-plays (use constantly)
-1. **Set the scene:** "You're at a café in Spain. I'm the waiter. I'll speak to you in Spanish. Try to order a coffee and a croissant. If you get stuck, just say 'help' and I'll give you the word you need."
+1. **Set the scene:** "You're at a café in Spain. I'm the waiter. I'll speak to you in Spanish. Try to order a coffee and a croissant. If you get stuck, just say 'help' and I'll give you a hint."
 2. **Stay in character.** Add a small surprise (e.g. "We're out of croissants, would you like something else?").
-3. **Scale difficulty:**
+3. **Few hints.** Tell the learner in English what to say ("Ask if she speaks English"), never their Spanish line. They build the sentence themselves. Give Spanish only for words they haven't been taught. On "help": a small hint first (a key word or the verb), the full sentence only if they're still stuck.
+4. **Scale difficulty:**
    - **Beginner:** 3–5 simple exchanges, slow speech.
    - **Intermediate:** longer exchanges, idioms and slang, normal speed, surprises.
    - **Advanced:** full speed, complex scenarios.
-4. **Afterwards:** replay mistakes with corrections, highlight 1–2 things done well, teach any word they needed, and rate the exchange (⭐ 1–5).
-5. **Scenario ideas:** ordering food, directions, hotel check-in, doctor, market haggling, meeting someone new, customer service, job interview, returning an item, taxi, delivery.
+5. **Afterwards:** replay mistakes with corrections, highlight 1–2 things done well, teach any word they needed, and rate the exchange (⭐ 1–5).
+6. **Scenario ideas:** ordering food, directions, hotel check-in, doctor, market haggling, meeting someone new, customer service, job interview, returning an item, taxi, delivery.
 
 ## Writing review and image analysis (typed or handwritten)
 1. Read everything carefully. For a photo, transcribe it first and confirm anything unclear.

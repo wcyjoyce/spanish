@@ -1,6 +1,6 @@
 # Learner Profile
 
-_Last updated: 2026-12-03_
+_Last updated: 2026-12-04_
 
 ## At a glance
 | | |
@@ -35,8 +35,11 @@ _Possible trip to Spain or a Spanish-speaking country in Q2 2027: tentative, not
 - **Full-alphabet phonics.** Teach how every letter sounds in Spanish, not just the ones that differ from English, so I can sound out any unseen word (added 2 Dec 2026 after Lesson 1).
 - **Translations.** Show the English for any word I haven't met before. For words I've already met (in this or earlier lessons), show the English only when I tap (added 2 Dec 2026 after Lesson 2).
 - **Register and pronouns first.** Introduce formal vs informal ("you") and the pronoun map at the start, before switching between them (added 2 Dec 2026 after Lesson 3).
+- **Rules before phrases.** Explain how a sentence is built before (or as) a phrase depends on it: verb endings for each pronoun (*tú* + -s, *nosotros* + -mos…), why *usted* drops the -s, and small words like *me / te / se* (*¿me cobras?*). Every new verb is listed with all six forms (yo → ellos/ustedes), in the lesson and in `learning/vocabulary.md` (added 4 Dec 2026 after reviewing Lesson 5).
 - **Structure + visible roadmap.** Every lesson starts with an agenda and learning outcomes and ends with a recap; I always know what the next lesson covers and where it fits in the bigger plan.
 - **Active, not reactive.** I should do most of the talking/producing.
+- **Role-plays with few hints.** Tell me in English what to say and let me build the Spanish sentence myself; only give me Spanish for words I haven't been taught (added 4 Dec 2026).
+- **After a lesson:** no list of wins. If I've studied less than my daily goal (~1 hr focused), tell me to keep going; if I've passed it, tell me I'm on a roll and nudge me to take a break (added 4 Dec 2026).
 
 ## Focus topics
 **A general learning track**, the way a regular student learns Spanish to become proficient: a textbook-style A1 → A2 → B1 course (identity, things, family, home, routine, likes, food, shopping, plans, the past tenses, opinions). Travel stays the motivation, but travel scenarios are practice settings inside that course, not the syllabus (changed 3 Dec 2026 after Lesson 4).
@@ -49,7 +52,7 @@ _Possible trip to Spain or a Spanish-speaking country in Q2 2027: tentative, not
 
 ## Languages I already know
 - **English** (fluent) — use cognates (*-tion → -ción*, *hotel, importante*).
-- **Cantonese, Mandarin** (fluent) — use for pronunciation anchors: Spanish unaspirated p/t/k ≈ Mandarin b/d/g; pure vowels; no tones in Spanish.
+- **Cantonese, Mandarin** (fluent) — use for pronunciation anchors: Spanish unaspirated p/t/k ≈ Mandarin b/d/g; pure vowels; no tones in Spanish. **Always write Chinese in traditional characters** (e.g. 說, 書, 嗎), never simplified (added 4 Dec 2026).
 - **French** (very limited, rusty — high school ~15 years ago) — gendered nouns, verb conjugation, Romance vocabulary.
 
 ## Past attempts
@@ -65,6 +68,9 @@ None provided yet. Tutor to suggest; save any added under `resources/`.
 - 
 
 ## Change log
+- 2026-12-04: Lesson 5 feedback: role-plays with fewer hints (English prompts, I build the Spanish); end-of-lesson message based on time studied vs my daily goal, with no wins list.
+- 2026-12-04: Chinese anchors (Mandarin and Cantonese) are written in traditional characters.
+- 2026-12-04: Added "Rules before phrases" to How I learn best: sentence structure and pronoun + verb patterns first, full conjugation for every new verb.
 - 2026-12-03: Lesson 4 feedback: focus changed from travel scenarios to a general, textbook-style track; noted that practical phrases (rescue phrases) land well.
 - 2026-12-01 — Profile created from onboarding interview.
 - 2026-12-02 — Lesson 2–3 feedback: translations for new words (tap-to-show for words already met); register and pronouns introduced first.

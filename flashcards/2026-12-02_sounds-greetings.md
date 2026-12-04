@@ -4,7 +4,7 @@
 
 **How to use:** cover the right-hand columns, then say the answer **out loud** before checking. Mark each card ✅ (got it), 🟡 (shaky) or ❌ (missed). Review ❌ cards again tomorrow, 🟡 in 3 days and ✅ next week.
 
-## Phrases
+## Deck: Greetings
 | # | Front (English) | Back (Spanish) | Sounds like | In context | ✅🟡❌ |
 |---|---|---|---|---|---|
 | 1 | Hi / hello | **¡Hola!** | OH-lah | *¡Hola! ¿Qué tal?* | |
@@ -13,7 +13,9 @@
 | 4 | OK / sure / got it | **Vale** | BAH-leh | *Tu habitación es la 12. ¿Vale? Vale.* | |
 | 5 | Bye | **¡Adiós!** | ah-DYOHS | *¡Adiós! ¡Hasta luego!* | |
 
-## The alphabet (say the sound and read the example aloud, then check)
+## Deck: The alphabet
+_Say the sound and read the example aloud, then check._
+
 _Revised 2 Dec 2026: covers every letter, not just the ones that differ from English._
 
 | # | Front (letter) | Back (Spain sound) | Example | Sounds like | ✅🟡❌ |

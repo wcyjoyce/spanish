@@ -4,7 +4,8 @@
 
 **How to use:** cover the right-hand columns and say the answer **out loud**, using your own name and city. Mark each card ✅ 🟡 ❌.
 
-## Phrases
+## Deck: Introductions and *ser*
+### Phrases
 | # | Front (English) | Back (Spanish) | Sounds like | In context | ✅🟡❌ |
 |---|---|---|---|---|---|
 | 1 | My name is… | **Me llamo…** | meh YAH-moh | *¡Hola! Me llamo Laura.* | |
@@ -14,14 +15,14 @@
 | 5 | Nice to meet you | **Encantado** (male speaker) / **Encantada** (female speaker) | en-kahn-TAH-doh / -dah | *¡Encantada! ¿De dónde eres?* | |
 | 6 | And you? | **¿Y tú?** | ee TOO | *Soy de Londres. ¿Y tú?* | |
 
-## *ser* (to be: identity, origin)
+### *ser* (to be: identity, origin)
 | # | Front | Back | ✅🟡❌ |
 |---|---|---|---|
 | 7 | I am (*ser*) | **soy**: *Soy de China.* | |
 | 8 | You are (informal, *ser*) | **eres**: *¿Eres de España?* | |
 | 9 | You are (formal, *ser*) | **es**: *¿Es usted de Madrid?* | |
 
-## Culture
+### Culture
 | # | Front | Back | ✅🟡❌ |
 |---|---|---|---|
 | 10 | How do friends of friends greet each other in Spain? | ***Dos besos***: two air kisses, right cheek first. Men usually shake hands with each other; business is a handshake | |

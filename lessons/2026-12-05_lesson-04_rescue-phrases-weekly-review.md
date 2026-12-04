@@ -15,7 +15,6 @@
 3. Hold a full beginner exchange using everything from Week 1 with no English
 4. See your Week 1 wins and weak spots, saved to the tracker
 
-**Today's load:** 1 concept (subject pronouns: who's who, formal vs informal; recognising them for now) + **5 phrases**: *no entiendo · ¿puedes repetir? · más despacio, por favor · ¿cómo se dice…? · ¿hablas inglés?*
 
 | Block | Time | What happens |
 |---|---|---|
@@ -112,7 +111,7 @@ On the street in Madrid, someone asks you something fast:
 ---
 
 ## D) Flashcards
-Deck: [flashcards/2026-12-05_rescue-phrases.md](../flashcards/2026-12-05_rescue-phrases.md): 7 phrase cards + 6 pronoun cards + a 10-card Week 1 mixed review.
+Deck: [2026-12-05_rescue-phrases](../flashcards/2026-12-05_rescue-phrases.md)
 
 ---
 

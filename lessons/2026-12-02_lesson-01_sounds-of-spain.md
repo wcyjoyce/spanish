@@ -14,7 +14,6 @@
 2. Pronounce **every letter of the alphabet** the Spain way, so you can sound out any word you've never seen
 3. Greet someone and say thanks and goodbye, out loud and from memory
 
-**Today's load:** 1 concept (the full alphabet: letter sounds) + **5 phrases**: *hola · ¿qué tal? · gracias · vale · adiós*
 
 | Block | Time | What happens |
 |---|---|---|
@@ -130,7 +129,7 @@ A mini dialogue at a hostel reception in Madrid:
 ---
 
 ## D) Flashcards
-Deck: [flashcards/2026-12-02_sounds-greetings.md](../flashcards/2026-12-02_sounds-greetings.md): 5 phrase cards + 31 alphabet cards.
+Deck: [2026-12-02_sounds-greetings](../flashcards/2026-12-02_sounds-greetings.md)
 
 ---
 
