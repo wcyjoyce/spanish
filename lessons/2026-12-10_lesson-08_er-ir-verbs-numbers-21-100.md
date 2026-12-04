@@ -1,6 +1,6 @@
 # Lección 8: *-er* and *-ir* Verbs, and Numbers 21–100
 
-**Date:** Thu 10 Dec 2026 · **Week 2** (Foundations: Sentences, verbs and numbers) · **Day type:** reading and listening
+**Week 2** (Foundations: Sentences, verbs and numbers)
 **Time:** ≈ 60 min focused + 30 min passive listening
 **In short:** -er and -ir verbs · numbers 21–100 · phone numbers
 **Plan:** [Week 2 in learning/plan.md](../learning/plan.md#10-lesson--flashcard-index) · **Flashcards:** [2026-12-10_er-ir-numbers](../flashcards/2026-12-10_er-ir-numbers.md) · **▶ Audio:** [Week 2 audio cards](../flashcards/2026-12-07_week-02_audio.html)
@@ -13,16 +13,6 @@
 1. Use -er verbs (*comer*) and -ir verbs (*vivir*) with every pronoun, using the same ending clues as -ar verbs
 2. Count in tens to 100, say any number from 21 to 99, and type *veintidós, veintitrés, veintiséis* with their accents
 3. Read a short profile, answer questions about it, and give your phone number out loud
-
-
-| Block | Time | What happens |
-|---|---|---|
-| 1. Warm-up | 5 min | *¿Tienes un boli?* Answer with *tengo / no tengo*. *¿El o la?* *casa, día, móvil, habitación* |
-| 2. New material | 20 min | Read and listen: Javi's profile → -er and -ir endings → tens → 21–99 → phone numbers |
-| 3. Practice | 25 min | Comprehension questions, number dictation, ending detective, phone-number swap role-play |
-| 4. Corrections | ongoing | Given after each answer |
-| 5. Wrap-up | 5 min | Recap, homework, preview, progress, then your feedback |
-| Flashcards | 5 min | Lesson 7 + 8 decks |
 
 ---
 
@@ -128,11 +118,6 @@ Spanish verbs come in three families: **-ar** (*hablar*), **-er** (*comer*) and 
 > *Surprise:* I read your number back wrong (*setenta* instead of *sesenta*). Correct me.
 
 **d) Writing.** Write a 4-line profile like Javi's, using *me llamo, vivo, trabajo* or *estudio*, and a made-up phone number in words.
-
-### 7. Wrap-up
-- **Recap:** -er/-ir endings (*como, comes, come, comemos, coméis, comen* · *vivo, vives, vive, vivimos, vivís, viven*); tens to 100; 21–99; accents on 22, 23, 26; *¿dónde vives?*, *¿cuál es tu número?*
-- **Tomorrow:** plurals (*los, las, unos, unas*), *hay* (there is / there are) and a shop role-play with *quería* ("I'd like").
-- **Progress:** Week 2 · all three verb families ✅ · numbers 0–100 ✅ (a Checkpoint 1 skill)
 
 ---
 

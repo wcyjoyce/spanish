@@ -1,6 +1,6 @@
 # Lección 5: How a Spanish Sentence Works: the Verb Ending Tells You Who
 
-**Date:** Mon 7 Dec 2026 · **Week 2** (Foundations: Sentences, verbs and numbers) · **Day type:** new topic
+**Week 2** (Foundations: Sentences, verbs and numbers)
 **Time:** ≈ 60 min focused + 30 min passive listening
 **In short:** Sentence rules · verb endings tell you who · hablar and ser with every pronoun
 **Plan:** [Week 2 in learning/plan.md](../learning/plan.md#10-lesson--flashcard-index) · **Flashcards:** [2026-12-07_sentences-verbs](../flashcards/2026-12-07_sentences-verbs.md) · **▶ Audio:** [Week 2 audio cards](../flashcards/2026-12-07_week-02_audio.html)
@@ -13,16 +13,6 @@
 1. Build a simple Spanish sentence, make it negative with *no* and turn it into a question
 2. Explain why *tú* forms end in **-s** and *usted* forms don't, and tell who a verb is about from its ending
 3. Use *hablar*, *trabajar* and *estudiar* with every pronoun, plus the whole of *ser* (*somos, sois, son*)
-
-
-| Block | Time | What happens |
-|---|---|---|
-| 1. Warm-up | 5 min | *¡Hola! ¿Qué tal? ¿De dónde eres?* Answer out loud, then type it with accents. Say the pronoun map from Lesson 4 from memory |
-| 2. New material | 20 min | A dialogue first → 5 sentence rules → the ending map (why *tú* = -s) → *hablar* and other -ar verbs → the whole of *ser* |
-| 3. Practice | 25 min | Ending detective, pronoun-swap drill, role-play at a language exchange |
-| 4. Corrections | ongoing | Given after each answer, never mid-sentence |
-| 5. Wrap-up | 5 min | Recap, homework, tomorrow's preview, progress, then your feedback |
-| Flashcards | 5 min | Today's deck, plus Lesson 4's rescue phrases |
 
 ---
 
@@ -119,11 +109,6 @@ You know *soy, eres, es*. Here are the plural forms. *Ser* is irregular, but loo
 > *Surprise:* my friend Pablo arrives: *Él es Pablo. Somos estudiantes.* Ask both of us a question with *vosotros*: ***¿Sois de Madrid?*** or ***¿Estudiáis inglés?***
 
 **d) Writing.** Write 5 sentences, each with a different person: *(yo) trabajo…, mi amiga habla…, nosotros somos…, ¿vosotros estudiáis…?, ellos no hablan…* Check the *vosotros* accent.
-
-### 7. Wrap-up
-- **Recap:** 5 sentence rules (drop the pronoun, *no* before the verb, questions by intonation); ending clues *-o, -s, —, -mos, -is, -n*; *usted* = the *él* form; *hablar, trabajar, estudiar*; *somos, sois, son*.
-- **Tomorrow:** small words before the verb (*me, te, le, se*), which explain *¿me cobras?* and *me llamo*, plus numbers 0–20 and paying.
-- **Progress:** Week 2 of 31 · the engine of every Spanish sentence ✅ · from today, every new verb comes with all six forms.
 
 ---
 

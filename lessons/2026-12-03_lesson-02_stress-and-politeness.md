@@ -1,6 +1,6 @@
 # Lección 2: Stress Rules and Polite Greetings
 
-**Date:** Thu 3 Dec 2026 · **Week 1** (Foundations) · **Day type:** grammar (phonics) + phrases
+**Week 1** (Foundations)
 **Time:** ≈ 60 min focused + 30 min passive listening
 **In short:** Word stress rules · time-of-day greetings · please, sorry and thanks
 **Plan:** [Week 1 in learning/plan.md](../learning/plan.md#10-lesson--flashcard-index) · **Flashcards:** [2026-12-03_politeness](../flashcards/2026-12-03_politeness.md) · **▶ Audio:** [Week 1 audio cards](../flashcards/2026-12-02_week-01_audio.html)
@@ -13,16 +13,6 @@
 1. Work out which syllable to stress in **any** Spanish word, using 3 rules
 2. Greet people correctly for the time of day, the way it's done in Spain
 3. Say please, sorry/excuse me, and reply to thanks
-
-
-| Block | Time | What happens |
-|---|---|---|
-| 1. Warm-up | 5 min | Answer: *"¡Hola! ¿Qué tal?"* Quick alphabet refresher (Lesson 1 now covers all 27 letters): read *guitarra, queso, zapato, gente, chocolate* aloud. Check your homework phonics hunt. Questions from Lesson 1? |
-| 2. New material | 15 min | 3 stress rules (3 examples, then you try 3) → time-of-day greetings → politeness phrases |
-| 3. Practice | 30 min | Stress spotting, register switch drill, role-play in a bakery |
-| 4. Corrections | ongoing | Given after each answer |
-| 5. Wrap-up | 5 min | Recap, homework, preview, progress, then your feedback |
-| Flashcards | 5 min | Lesson 1 + 2 decks |
 
 ---
 
@@ -83,11 +73,6 @@
 > *Surprise:* someone bumps into you on your way out. Apologise with the right register (they're elderly).
 
 **d) Writing.** Write a 4-line exchange: you go into a café at 6 pm, greet the staff, say please and thanks, and leave.
-
-### 5. Wrap-up
-- **Recap:** 3 stress rules, greetings for each time of day, *¡Buenas!*, please/sorry/you're welcome, *tú* vs *usted*.
-- **Tomorrow:** introducing yourself (*me llamo…, soy de…*) and your first verb, ***ser*** (to be).
-- **Progress:** Week 1 · 11 of 21 survival phrases ✅
 
 ---
 

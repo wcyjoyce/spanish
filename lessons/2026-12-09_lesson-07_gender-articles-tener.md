@@ -1,6 +1,6 @@
 # Lección 7: *El* or *la*? Noun Gender, and *tener* (to Have)
 
-**Date:** Wed 9 Dec 2026 · **Week 2** (Foundations: Sentences, verbs and numbers) · **Day type:** speaking
+**Week 2** (Foundations: Sentences, verbs and numbers)
 **Time:** ≈ 60 min focused + 30 min passive listening
 **In short:** Noun gender · el/la vs un/una · tener with every pronoun
 **Plan:** [Week 2 in learning/plan.md](../learning/plan.md#10-lesson--flashcard-index) · **Flashcards:** [2026-12-09_gender-tener](../flashcards/2026-12-09_gender-tener.md) · **▶ Audio:** [Week 2 audio cards](../flashcards/2026-12-07_week-02_audio.html)
@@ -13,16 +13,6 @@
 1. Tell whether a noun is masculine or feminine from its ending, and know the main exceptions
 2. Choose between "the" (*el / la*) and "a" (*un / una*)
 3. Use ***tener*** (to have) with every pronoun to ask for things and say what you've got: *¿Tienes un boli?*
-
-
-| Block | Time | What happens |
-|---|---|---|
-| 1. Warm-up | 5 min | I say a price, you write it: *Son quince euros*. Then swap: *¿Me cobras?* → … · *¿Cómo os llamáis?* → … |
-| 2. New material | 20 min | Dialogue → gender by ending (rule, examples, you try) → *el/la* vs *un/una* → *tener* with every pronoun |
-| 3. Practice | 25 min | Sorting game, *tener* swap drill, role-play: leaving the flat with a flatmate |
-| 4. Corrections | ongoing | Given after each answer |
-| 5. Wrap-up | 5 min | Recap, homework, preview, progress, then your feedback |
-| Flashcards | 5 min | Lesson 6 + 7 decks |
 
 ---
 
@@ -103,11 +93,6 @@ You've been using *aquí tienes* and *¿tienes…?* Here's the whole verb.
 > *Surprise:* our friend Pablo is with us. Ask us both whether we've got the key.
 
 **d) Writing.** Write 5 sentences with *tener* and *un/una*, each with a different person: *Tengo un móvil. Mi amiga tiene un perro…*
-
-### 6. Wrap-up
-- **Recap:** gender by ending, *-ción/-dad* = feminine, *el día*; *el/la* vs *un/una*; *tener*: *tengo, tienes, tiene, tenemos, tenéis, tienen*; *el móvil, la llave, el boli*.
-- **Tomorrow:** -er and -ir verbs (*comer, vivir*), numbers 21–100, and giving your phone number.
-- **Progress:** Week 2 · first noun grammar ✅ · your first irregular verb with all six forms ✅
 
 ---
 

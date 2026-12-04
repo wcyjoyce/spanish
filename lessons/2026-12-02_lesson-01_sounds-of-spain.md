@@ -1,6 +1,6 @@
 # Lección 1: Sounds of Spain 🇪🇸
 
-**Date:** Wed 2 Dec 2026 · **Week 1** (Foundations) · **Day type:** new topic + phonics
+**Week 1** (Foundations)
 **Time:** ≈ 60 min focused + 30 min passive listening
 **In short:** 5 Spanish vowels · Spanish alphabet pronunciation · greetings
 **Plan:** [Week 1 in learning/plan.md](../learning/plan.md#10-lesson--flashcard-index) · **Flashcards:** [2026-12-02_sounds-greetings](../flashcards/2026-12-02_sounds-greetings.md) · **▶ Audio:** [Week 1 audio cards](../flashcards/2026-12-02_week-01_audio.html)
@@ -13,16 +13,6 @@
 1. Pronounce the 5 Spanish vowels cleanly
 2. Pronounce **every letter of the alphabet** the Spain way, so you can sound out any word you've never seen
 3. Greet someone and say thanks and goodbye, out loud and from memory
-
-
-| Block | Time | What happens |
-|---|---|---|
-| 1. Warm-up | 5 min | *¡Hola!* Any Spanish you already know? A quick check of what you remember from French |
-| 2. New material | 15 min | The alphabet A–Z, letter by letter → letter pairs and rules → 5 phrases in a mini dialogue |
-| 3. Practice | 30 min | Sound drills, read unseen words aloud, role-play at a hostel |
-| 4. Corrections | ongoing | Given after each answer, never mid-sentence |
-| 5. Wrap-up | 5 min | Recap, 2 homework challenges, tomorrow's preview, progress check, then your feedback |
-| Flashcards | 5 min | First run through today's deck |
 
 ---
 
@@ -114,11 +104,6 @@ A mini dialogue at a hostel reception in Madrid:
 > *Surprise:* the receptionist says your room isn't ready (*"La habitación no está lista. ¿Vale?"*). Respond with *vale* and a thanks.
 
 **d) Writing.** Type out the hostel dialogue from memory, playing your part.
-
-### 5. Wrap-up
-- **Recap:** 5 vowels, 6 Spain sounds, 5 phrases.
-- **Tomorrow:** stress rules (how to know which syllable is stressed in any word) plus polite greetings for each time of day.
-- **Progress:** Week 1 of 31 · Phase 1 of 4 · 5 of 21 survival phrases ✅
 
 ---
 

@@ -1,6 +1,6 @@
 # Lección 3: Introductions and the Verb *ser*
 
-**Date:** Fri 4 Dec 2026 · **Week 1** (Foundations) · **Day type:** role-play day
+**Week 1** (Foundations)
 **Time:** ≈ 60 min focused + 30 min passive listening
 **In short:** Tú vs usted · introducing yourself · ser (soy, eres, es)
 **Plan:** [Week 1 in learning/plan.md](../learning/plan.md#10-lesson--flashcard-index) · **Flashcards:** [2026-12-04_introductions](../flashcards/2026-12-04_introductions.md) · **▶ Audio:** [Week 1 audio cards](../flashcards/2026-12-02_week-01_audio.html)
@@ -13,16 +13,6 @@
 1. Say your name and where you're from, and ask someone else
 2. Use ***ser*** (to be) for **I / you (informal) / you (formal)**
 3. Meet someone new in Spain: words **and** the *dos besos* greeting
-
-
-| Block | Time | What happens |
-|---|---|---|
-| 1. Warm-up | 5 min | It's evening: greet me correctly. Where's the stress in *Valladolid*? Homework check. Questions? |
-| 2. New material | 15 min | First: *tú* vs *usted* (two ways to say "you") → name and origin phrases in a dialogue → *ser* (rule, 3 examples, you try 3) |
-| 3. Practice | 30 min | Translation drill, *tú*/*usted* switch, role-play at a party |
-| 4. Corrections | ongoing | Given after each answer |
-| 5. Wrap-up | 5 min | Recap, homework, preview, progress, then your feedback |
-| Flashcards | 5 min | Lesson 1–3 decks |
 
 ---
 
@@ -92,11 +82,6 @@ At a friend's party in Barcelona:
 > *Surprise:* the flatmate's grandmother joins in, so you need to switch to *usted*.
 
 **d) Writing.** Write a 3-line self-introduction: greeting, name, where you're from, plus *encantado/a*.
-
-### 4. Wrap-up
-- **Recap:** introducing yourself, *ser* (soy/eres/es), *tú*/*usted*, *dos besos*.
-- **Tomorrow (Saturday):** 🔁 weekly review, plus 5 "rescue phrases" for when you don't understand.
-- **Progress:** Week 1 · 16 of 21 survival phrases ✅ · first verb ✅
 
 ---
 

@@ -1,6 +1,6 @@
 # Lección 6: *Me, te, le, se*: Small Words Before the Verb, plus Numbers 0–20
 
-**Date:** Tue 8 Dec 2026 · **Week 2** (Foundations: Sentences, verbs and numbers) · **Day type:** grammar
+**Week 2** (Foundations: Sentences, verbs and numbers)
 **Time:** ≈ 60 min focused + 30 min passive listening
 **In short:** me / te / le / se · numbers 0–20 · asking prices and paying
 **Plan:** [Week 2 in learning/plan.md](../learning/plan.md#10-lesson--flashcard-index) · **Flashcards:** [2026-12-08_me-te-se-numbers](../flashcards/2026-12-08_me-te-se-numbers.md) · **▶ Audio:** [Week 2 audio cards](../flashcards/2026-12-07_week-02_audio.html)
@@ -13,16 +13,6 @@
 1. Use *me, te, le, nos, os, les* to say who receives an action: *¿Me cobras?* and *¿Te cobro?*
 2. Understand *se* in phrases you already use (*se llama, ¿cómo se dice?*) and say *llamarse* with every pronoun
 3. Count from 0 to 20, ask a price and pay, choosing *tú* or *usted*
-
-
-| Block | Time | What happens |
-|---|---|---|
-| 1. Warm-up | 5 min | Pronoun swap: *Trabajo en Madrid* → (tú) → (usted) → (nosotros). Then: *¿Trabajas o estudias?* |
-| 2. New material | 20 min | Two dialogues → *me, te, le…* (rule, examples, you try) → *se* and *llamarse* → numbers 0–20 |
-| 3. Practice | 25 min | Swap-the-person drill, number ping-pong, price listening, café role-play |
-| 4. Corrections | ongoing | Given after each answer |
-| 5. Wrap-up | 5 min | Recap, homework, preview, progress, then your feedback |
-| Flashcards | 5 min | Lesson 5 + 6 decks |
 
 ---
 
@@ -160,11 +150,6 @@ A regular -ar verb, just like *hablar*.
 > *Surprise:* a friend is with you, and I ask whether to charge you together (new word: ***juntos*** = together). Say yes, or say no, separately (new phrase: ***por separado*** = separately).
 
 **e) Writing.** Write a 4-line dialogue buying something for under 20 euros. Use *¿me cobras?*, *¿cuánto es?* and *aquí tienes*.
-
-### 8. Wrap-up
-- **Recap:** *me, te, le, nos, os, les* before the verb; *se* = back to the same person (*llamarse*); *¿me cobras? / ¿te cobro?*; numbers 0–20; *¿cuánto es?*, *aquí tienes*.
-- **Tomorrow:** *el* or *la*? Noun gender, "the" vs "a", and *tener* (to have) with every pronoun.
-- **Progress:** Week 2 · you can now build who-does-what-to-whom sentences ✅ · Checkpoint 1 (2–3 Jan) needs numbers 0–100, and you're at 20.
 
 ---
 

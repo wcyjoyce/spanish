@@ -1,6 +1,6 @@
 # Lección 10: Spelling Your Name and 🔁 Week 2 Review
 
-**Date:** Sat 12 Dec 2026 (can move to Sun 13 Dec) · **Week 2** (Foundations: Sentences, verbs and numbers) · **Day type:** weekly review
+**Week 2** (Foundations: Sentences, verbs and numbers)
 **Time:** ≈ 60 min focused + 30 min passive listening
 **In short:** Spelling with letter names · Week 2 review
 **Plan:** [Week 2 in learning/plan.md](../learning/plan.md#10-lesson--flashcard-index) · **Flashcards:** [2026-12-12_spelling-review](../flashcards/2026-12-12_spelling-review.md) · **▶ Audio:** [Week 2 audio cards](../flashcards/2026-12-07_week-02_audio.html)
@@ -14,16 +14,6 @@
 2. Ask *¿Cómo se escribe?* and follow someone spelling a word to you
 3. Use everything from Week 2 together: verb endings, *me/te/se*, numbers, *el/la*, plurals, *hay*
 4. See your Week 2 wins and weak spots, saved to the tracker
-
-
-| Block | Time | What happens |
-|---|---|---|
-| 1. Warm-up | 5 min | *¿Dónde vivís? ¿Qué idiomas habláis?* Answer as "we". Then type: *veintitrés, ¿Algo más?, habláis* |
-| 2. New material | 15 min | Letter names A–Z (you know the sounds already) → spelling a name in a dialogue |
-| 3. Review quiz | 10 min | 🔁 Mixed recall: verb endings, *me/te/se*, numbers, gender, plurals, *hay* |
-| 4. Practice | 20 min | Big role-play: joining a gym (name, spelling, phone number) |
-| 5. Wrap-up | 5 min | Week 2 scorecard, homework, Week 3 preview, then your feedback |
-| Flashcards | 5 min | Full Week 2 decks |
 
 ---
 
@@ -92,12 +82,6 @@ Answer out loud first, then type:
 ### 4. 🎭 Big role-play: joining a gym (5 exchanges)
 > *Scene:* You're signing up at a gym in Madrid. I'm the receptionist (young, so *tú*). Give your name and spell it, say where you live and whether you work or study, give a (made-up) phone number, and ask how much it is per month (***¿Cuánto es al mes?***). Stuck? Say **"help"**, or use a rescue phrase from Lesson 4.
 > *Surprise:* the price is *treinta y nueve euros con noventa*. Check you heard the price right.
-
-### 5. Wrap-up: Week 2 scorecard
-- **Covered:** sentence rules; verb endings for every pronoun (-ar, -er, -ir); *ser, tener, querer* in full; *me, te, le, se*; numbers 0–100, prices, *el/la/un/una*, gender rules, plurals, *hay*, shop phrases, phone numbers, spelling.
-- **Your homework from this week** feeds the tracker. Tell me which phrases still feel shaky.
-- **Next week (Week 3, 14–20 Dec): All about me.** More everyday verbs using this week's endings, question words (*qué, quién, cuándo…*), and *tener* for your age, so you can talk about your job, languages and life.
-- **Progress:** Week 2 of 31 done · Checkpoint 1 (2–3 Jan): numbers 0–100 ✅, self-introduction ✅, reading 20 unseen words aloud (practise with any Spanish text).
 
 ---
 

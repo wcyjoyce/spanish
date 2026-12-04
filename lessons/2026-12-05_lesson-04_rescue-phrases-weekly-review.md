@@ -1,6 +1,6 @@
 # Lección 4: Rescue Phrases and 🔁 Week 1 Review
 
-**Date:** Sat 5 Dec 2026 (can move to Sun 6 Dec) · **Week 1** (Foundations) · **Day type:** weekly review
+**Week 1** (Foundations)
 **Time:** ≈ 60 min focused + 30 min passive listening
 **In short:** Subject pronouns · rescue phrases · Week 1 review
 **Plan:** [Week 1 in learning/plan.md](../learning/plan.md#10-lesson--flashcard-index) · **Flashcards:** [2026-12-05_rescue-phrases](../flashcards/2026-12-05_rescue-phrases.md) · **▶ Audio:** [Week 1 audio cards](../flashcards/2026-12-02_week-01_audio.html)
@@ -14,16 +14,6 @@
 2. Keep a conversation going when you don't understand (**5 rescue phrases**)
 3. Hold a full beginner exchange using everything from Week 1 with no English
 4. See your Week 1 wins and weak spots, saved to the tracker
-
-
-| Block | Time | What happens |
-|---|---|---|
-| 1. Warm-up | 5 min | Answer: *"¿Cómo te llamas? ¿De dónde eres?"* Homework check. Questions from the week? |
-| 2. New material | 15 min | Pronoun map (*tú* vs *usted* first) → 5 rescue phrases in context, each in its *tú* and *usted* version |
-| 3. Review quiz | 10 min | 🔁 Mixed recall: phonics, stress, greetings, *ser* |
-| 4. Practice | 20 min | Big role-play using all of Week 1, plus rescue phrases |
-| 5. Wrap-up | 5 min | Week 1 scorecard, homework, preview of Week 2, then your feedback |
-| Flashcards | 5 min | Full Week 1 deck |
 
 ---
 
@@ -90,7 +80,7 @@ On the street in Madrid, someone asks you something fast:
 
 **After the role-play:** I'll replay your mistakes with corrections, point out 1–2 things you did well, teach any word you needed, and rate the exchange (⭐ 1–5).
 
-### 4. Week 1 scorecard _(filled in during the wrap-up)_
+### 4. Week 1 scorecard
 | Skill | Target | Result |
 |---|---|---|
 | Read unseen words aloud | 8 / 10 correct | |
@@ -98,9 +88,6 @@ On the street in Madrid, someone asks you something fast:
 | Survival phrases | 21 recalled | |
 | *ser* (soy / eres / es) | 3 / 3 | |
 | Role-play with no English | ✅ | |
-
-- **Preview of Week 2 (7–13 Dec):** numbers 0–100, prices, masculine/feminine nouns and *el/la/un/una*, ordering at a bar (*un café con leche, una caña*).
-- **Progress:** Week 1 ✅ · 21 of 21 survival phrases · next checkpoint: ✅ Checkpoint 1 on 2–3 Jan.
 
 ---
 

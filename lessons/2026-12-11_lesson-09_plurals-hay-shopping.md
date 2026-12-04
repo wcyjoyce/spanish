@@ -1,6 +1,6 @@
 # Lección 9: Plurals, *hay* and Shopping with *quería*
 
-**Date:** Fri 11 Dec 2026 · **Week 2** (Foundations: Sentences, verbs and numbers) · **Day type:** role-play
+**Week 2** (Foundations: Sentences, verbs and numbers)
 **Time:** ≈ 60 min focused + 30 min passive listening
 **In short:** Plurals · hay (there is / there are) · shopping with quería
 **Plan:** [Week 2 in learning/plan.md](../learning/plan.md#10-lesson--flashcard-index) · **Flashcards:** [2026-12-11_plurals-shopping](../flashcards/2026-12-11_plurals-shopping.md) · **▶ Audio:** [Week 2 audio cards](../flashcards/2026-12-07_week-02_audio.html)
@@ -13,16 +13,6 @@
 1. Make nouns plural and use *los, las, unos, unas*
 2. Say what there is with ***hay***, and ask *¿Hay…?*
 3. Run a full shop exchange politely with *quería…*, *¿algo más?* and *nada más, gracias*
-
-
-| Block | Time | What happens |
-|---|---|---|
-| 1. Warm-up | 5 min | *¿Dónde vives? ¿Trabajas o estudias?* Then your (made-up) phone number in the 3-2-2-2 rhythm |
-| 2. New material | 20 min | Shop dialogue → plurals (rule, examples, you try) → *hay* (rule, examples, you try) → *querer* and *quería* |
-| 3. Practice | 25 min | Plural ping-pong, *hay* questions, the big stationery-shop role-play |
-| 4. Corrections | ongoing | Given after each answer |
-| 5. Wrap-up | 5 min | Recap, homework, preview, progress, then your feedback |
-| Flashcards | 5 min | Lesson 8 + 9 decks |
 
 ---
 
@@ -115,11 +105,6 @@ Also in the dialogue: *lo siento* (sorry), *con cincuenta* (and fifty cents).
 > *Surprise:* there are no notebooks left (*No hay cuadernos*). Ask for something else, or say that's fine and you don't need anything else.
 
 **d) Writing.** Write the shop dialogue from memory: 6 lines, with *quería*, *¿hay…?*, a plural, *¿algo más?*, a price with *con* and a goodbye. Check the accents on *¿cuánto?*, *más* and *aquí*.
-
-### 6. Wrap-up
-- **Recap:** plurals (-s / -es), *los/las/unos/unas*, *hay* and *no hay*, *querer* (*quiero… quieren*), *quería…*, *¿algo más?*, *nada más, gracias*, prices with *con*.
-- **Tomorrow (Saturday):** 🔁 Week 2 review, plus spelling your name in Spanish.
-- **Progress:** Week 2 · your first full shop exchange ✅
 
 ---
 
