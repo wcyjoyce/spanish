@@ -107,10 +107,23 @@ Deck: [2026-12-09_gender-tener](../flashcards/2026-12-09_gender-tener.md)
 
 ---
 
-## Session notes _(filled in after the lesson)_
-- **Done:** ☐
+## Session notes _(from the dashboard lesson, finished Mon 7 Dec 2026, ~45 min active, taken two days early)_
+- **Done:** ✅
 - **Wins 🎉:**
+  - Built full *tener* sentences on your own: *Tengo una llave.*, *Tenemos un perro.*
+  - Used *el/la* correctly with the -o/-a rule (*el perro, la mesa*)
+  - Knew that -ción and -dad nouns are always feminine and applied it (*la información, la ciudad*)
+  - Fixed *el tomate*, *una cerveza* and the spelling of *móvil* after feedback
+  - Used *siete euros* and *tenéis* correctly in your own writing
+  - Five correct *tener* sentences across different persons in the writing practice
 - **Mistakes and corrections:**
-- **Role-play rating:**
-- **Learner feedback:** Liked: · Improve: · Rating: _/5
-- **Carry-over to next lesson:**
+  - *la tomate* → **el tomate** (-e nouns have no rule: learn them with the article)
+  - *un cerverza* → **una cerveza** (-a = feminine, so *una*; no r after the v)
+  - *el móbil* → **el móvil** (spelt with v, said like b)
+  - *¿tienes el boli?* (any pen) → **¿Tienes un boli?** (*un* = any one; *el* = a specific one)
+  - *¿tienes una llave?* (task: say you have one) → **Tengo una llave.** (*yo* form, a statement)
+  - *tienen una llave?* (to *vosotros*) → **¿Tenéis la llave?** (*vosotros* = *tenéis*; *tienen* is for *ellos/ustedes*)
+- **Role-play rating:** ⭐⭐⭐⭐⭐ (5/5, tutor's rating)
+- **Learner feedback:** Liked: (none given) · Improve: (none given) · Rating: n/a
+- **Patterns flagged (3+ repeats):** gender and agreement (*la tomate, un cerveza*, and *muchos gracias* in Lesson 6) now 3, so it's flagged; opening ¿ now 5.
+- **Carry-over to next lesson:** homework: walk around your home saying *el/la* + each noun out loud and what you have (*Tengo un móvil.*); find 3 words ending in -ción or -dad that look like English and write them with *la*. Watch: *e → ie* in *tener* (*tengo, tienes… tenemos, tenéis*) and *un/una* vs *el/la*.

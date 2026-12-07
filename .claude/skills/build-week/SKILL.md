@@ -15,7 +15,7 @@ description: Build the next week's Spanish lesson files, flashcard decks and aud
    - Sat: 🔁 review (or Sun, if the learner swaps)
    - Sun: rest
 
-   Each lesson has **3–7 new words OR 1–2 grammar concepts, never more**. Recycle earlier material.
+   Each lesson has **3–7 new words OR 1–2 grammar concepts, never more**, and only **one main grammar topic**. Numbers get a lesson of their own (never added on top of new grammar), per the learner's "Smaller lessons" preference. Recycle earlier material.
    **Rules before phrases:** never teach a phrase whose grammar hasn't been explained without explaining it in the same lesson. Teach the sentence pattern behind it (verb ending for the person, *usted* = the *él* form, small words like *me/te/le/se* before the verb) and link back to the ending clues (-o, -s, —, -mos, -is, -n).
    **Every new verb:** list it under an **Other verbs** table (or its own table) with all six forms in order yo · tú · él/ella/usted · nosotros/as · vosotros/as · ellos/ellas/ustedes, with sound-it-out spellings. Fixed polite forms (e.g. *quería*) are explained as such, with the present tense of their verb.
    **General track:** follow the week's theme and grammar from the plan, which is a general, textbook-style course (A1 → B1). Use everyday settings (home, work, friends, shops, cafés). Travel scenarios are fine as role-play settings but must not drive the syllabus. Include a small "use it today" set of practical phrases in each lesson.
@@ -29,6 +29,6 @@ description: Build the next week's Spanish lesson files, flashcard decks and aud
    - **Session notes:** blank, filled in after the lesson, including a **Learner feedback** line (liked / improve / rating 0–5)
 4. **Flashcards:** `flashcards/YYYY-MM-DD_<topic>.md`: split into 2–3 small decks by topic, each starting with `## Deck: <Title>` (e.g. *ser* · Verb endings · Useful phrases), with optional `### ` sub-groups. Each deck is a table of # / front / back / sounds like / in context / ✅🟡❌, numbered continuously through the file, plus an "out loud" instruction. Never reorder cards in a deck that has been practised (results are stored by card position).
 5. **Audio page:** `flashcards/YYYY-MM-DD_week-NN_audio.html` (copy the Week 1 page and swap the `decks` data). It uses the browser's es-ES speech voice and has slow and hide-English toggles.
-6. **Vocabulary:** add every new word and phrase to `learning/vocabulary.md` under its category, with the lesson it comes from. New verbs go in **🧩 Verbs** with a **Forms** column: the six forms separated by ` · ` (the dashboard shows them with their pronouns).
+6. **Vocabulary:** add every new word and phrase to `learning/vocabulary.md` under its category, with the lesson it comes from. New verbs go in **🧩 Verbs**, under `### Regular verbs` or `### Irregular verbs` (present tense), with a **Forms** column: always all six forms separated by ` · ` (the dashboard shows the verb and meaning, and the forms with their pronouns when tapped). Keep the English meaning short.
 7. **Link:** add a Week NN table to `learning/plan.md` section 10, a 📚 link in that week's row in section 5, and a change-log line.
 8. **Show the learner** each file group (lessons, flashcards, plan links), walk them through it, and **ask before committing**.

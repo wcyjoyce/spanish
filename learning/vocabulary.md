@@ -66,6 +66,7 @@ _27 letters plus the letter pairs. Spanish spelling is phonetic: learn these and
 | De nada | deh NAH-dah | You're welcome | 2 |
 | Perdona | pehr-DOH-nah | Excuse me / sorry (informal, *tú*) | 2 |
 | Perdone | pehr-DOH-neh | Excuse me / sorry (formal, *usted*) | 2 |
+| Muchas gracias | MOO-chahs GRAH-thyahs | Thank you very much (*gracias* is feminine plural) | 6 |
 
 ## 🙋 Introductions
 | Spanish | Sounds like | English | Lesson |
@@ -96,22 +97,31 @@ _27 letters plus the letter pairs. Spanish spelling is phonetic: learn these and
 ## 🧩 Verbs
 _Each verb with all six forms, in this order: yo · tú · él/ella/usted · nosotros/as · vosotros/as · ellos/ellas/ustedes. The ending tells you who: -o, -s, (none), -mos, -is, -n._
 
+### Regular verbs
+_Follow the ending pattern exactly: drop -ar / -er / -ir and add the endings._
+
 | Spanish | Sounds like | English | Forms | Lesson |
 |---|---|---|---|---|
-| ser | sehr | to be (identity, origin) | soy · eres · es · somos · sois · son | 3 |
 | hablar | ah-BLAR | to speak | hablo · hablas · habla · hablamos · habláis · hablan | 5 |
 | trabajar | trah-bah-HAR | to work | trabajo · trabajas · trabaja · trabajamos · trabajáis · trabajan | 5 |
 | estudiar | ehs-too-DYAR | to study | estudio · estudias · estudia · estudiamos · estudiáis · estudian | 5 |
 | llamarse | yah-MAR-seh | to be called (lit. to call oneself) | me llamo · te llamas · se llama · nos llamamos · os llamáis · se llaman | 6 |
 | cobrar | koh-BRAR | to charge | cobro · cobras · cobra · cobramos · cobráis · cobran | 6 |
-| tener | teh-NEHR | to have | tengo · tienes · tiene · tenemos · tenéis · tienen | 7 |
 | comer | koh-MEHR | to eat, to have lunch | como · comes · come · comemos · coméis · comen | 8 |
 | vivir | bee-BEER | to live | vivo · vives · vive · vivimos · vivís · viven | 8 |
-| querer | keh-REHR | to want (*quería* = I'd like, polite) | quiero · quieres · quiere · queremos · queréis · quieren | 9 |
 | escribir | ehs-kree-BEER | to write | escribo · escribes · escribe · escribimos · escribís · escriben | 10 |
+| gustar | goos-TAR | to like (lit. to please; Week 9) | me gusta · te gusta · le gusta · nos gusta · os gusta · les gusta | 4 |
+
+### Irregular verbs
+_The stem or the whole form changes, so learn these ones by heart. *Hay* (from *haber*) never changes._
+
+| Spanish | Sounds like | English | Forms | Lesson |
+|---|---|---|---|---|
+| ser | sehr | to be (identity, origin) | soy · eres · es · somos · sois · son | 3 |
+| tener | teh-NEHR | to have | tengo · tienes · tiene · tenemos · tenéis · tienen | 7 |
+| querer | keh-REHR | to want (*quería* = I'd like, polite) | quiero · quieres · quiere · queremos · queréis · quieren | 9 |
+| estar | ehs-TAR | to be (location, how you are; Week 4) | estoy · estás · está · estamos · estáis · están | 4 |
 | hay / no hay | eye / noh eye | there is, there are / there isn't, there aren't (never changes) | | 9 |
-| me gusta / te gusta | meh GOOS-tah / teh GOOS-tah | I like / you like (preview: works differently, Week 9) | | 4 |
-| Estoy de vacaciones | ehs-TOY deh bah-kah-THYOH-nehs | I'm on holiday (*estar* comes in Week 4) | | 4 |
 
 ## 🎯 Small words before the verb
 _Who receives the action. They go right before the verb: *¿Me cobras?* = Will you charge me?_
@@ -199,6 +209,10 @@ _Who receives the action. They go right before the verb: *¿Me cobras?* = Will y
 | Nada más, gracias | NAH-dah MAHS, GRAH-thyahs | Nothing else, thanks | 9 |
 | ¿Hay…? | eye | Have you got…? (lit. Is there…?) | 9 |
 | cuatro euros con cincuenta | KWAH-troh EH-oo-rohs kohn theen-KWEN-tah | €4.50 | 9 |
+| Juntos, por favor / Por separado | HOON-tohs / por seh-pah-RAH-doh | Together, please / Separately (paying) | 6 |
+| en total | ehn toh-TAHL | in total | 6 |
+| ¡Marchando! | mar-CHAHN-doh | Coming right up! (waiters say it) | 6 |
+| la oferta | lah oh-FEHR-tah | special offer, deal | 6 |
 
 ## 💬 Small talk
 | Spanish | Sounds like | English | Lesson |
@@ -213,6 +227,8 @@ _Who receives the action. They go right before the verb: *¿Me cobras?* = Will y
 | el intercambio | ehl een-tehr-KAHM-byoh | language exchange | 5 |
 | ¿Dónde vives? / ¿Dónde vive? | DOHN-deh BEE-behs / BEE-beh | Where do you live? (informal / formal) | 8 |
 | Vivo en… | BEE-boh ehn | I live in… | 8 |
+| oye | OH-yeh | hey (informal, to get attention) | 7 |
+| ¿verdad? | behr-DAHD | right? / isn't it? (tag at the end) | 7 |
 
 ## 🎒 Things
 | Spanish | Sounds like | English | Lesson |
@@ -220,6 +236,7 @@ _Who receives the action. They go right before the verb: *¿Me cobras?* = Will y
 | el móvil | ehl MOH-beel | mobile phone | 7 |
 | la llave | lah YAH-beh | key | 7 |
 | el boli | ehl BOH-lee | pen | 7 |
+| la puerta | lah PWEHR-tah | door | 7 |
 | el cuaderno | ehl kwah-DEHR-noh | notebook | 9 |
 | la mochila | lah moh-CHEE-lah | backpack | 9 |
 
@@ -259,6 +276,9 @@ _Who receives the action. They go right before the verb: *¿Me cobras?* = Will y
 | ¿Qué te pongo? | keh teh POHN-goh | What can I get you? | 2 |
 | español | ehs-pah-NYOHL | Spanish | 4 |
 | una caña | OO-nah KAH-nyah | a small draught beer | 4 |
+| la información | lah een-for-mah-THYOHN | information (-ción = feminine) | 7 |
+| la leche | lah LEH-cheh | milk | 7 |
+| el chico / la chica | ehl CHEE-koh / lah CHEE-kah | boy, guy / girl | 7 |
 | el agua | ehl AH-gwah | water | 4 |
 | inglés · francés · cantonés · chino | een-GLEHS · frahn-THEHS · kahn-toh-NEHS · CHEE-noh | English · French · Cantonese · Chinese (lowercase in Spanish) | 5 |
 | mis amigos · mi amiga | mees ah-MEE-gohs · mee ah-MEE-gah | my friends · my friend (female) | 5 |

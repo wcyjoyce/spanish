@@ -283,24 +283,31 @@ vocabulary = []
 for block in re.split(r"^## ", read("learning/vocabulary.md"), flags=re.M)[1:]:
     head = block.splitlines()[0].strip()
     note = re.search(r"^_(.+)_\s*$", block, re.M)
-    rows = [l for l in block.splitlines() if l.startswith("|") and not re.match(r"^\|\s*:?-", l)]
-    if not rows:
-        continue
-    hdr = [c.strip().lower() for c in rows[0].strip("|").split("|")]
     items = []
-    for l in rows[1:]:
-        c = [strip_md(x) for x in l.strip().strip("|").split("|")]
-        get = lambda k: next((c[j] for j, h in enumerate(hdr) if h.startswith(k) and j < len(c)), "")
-        lesson = int(re.sub(r"\D", "", get("lesson")) or 0)
-        if "letter" in hdr:
-            items.append({"es": get("letter"), "en": get("spain sound"), "say": get("example"), "example": get("example"),
-                          "sounds": get("sounds"), "lesson": lesson, "status": ""})
-        else:
-            es = get("spanish")
-            st = status_by.get(es.lower(), "") or next((status_by[k] for k in (x.strip().lower() for x in es.split("/")) if k in status_by), "")
-            forms = [f.strip() for f in get("forms").split("·") if f.strip()]
-            items.append({"es": es, "en": get("english"), "say": es, "sounds": get("sounds"), "lesson": lesson, **({"forms": forms} if forms else {}),
-                          "status": "solid" if "solid" in st else "shaky" if "shaky" in st else ""})
+    # optional "### Sub-group" headings split a category (e.g. regular / irregular verbs)
+    parts = re.split(r"^### ", block, flags=re.M)
+    chunks = [("", parts[0])] + [(x.splitlines()[0].strip(), x) for x in parts[1:]]
+    for group, chunk in chunks:
+        rows = [l for l in chunk.splitlines() if l.startswith("|") and not re.match(r"^\|\s*:?-", l)]
+        if not rows:
+            continue
+        hdr = [c.strip().lower() for c in rows[0].strip("|").split("|")]
+        for l in rows[1:]:
+            c = [strip_md(x) for x in l.strip().strip("|").split("|")]
+            get = lambda k: next((c[j] for j, h in enumerate(hdr) if h.startswith(k) and j < len(c)), "")
+            lesson = int(re.sub(r"\D", "", get("lesson")) or 0)
+            if "letter" in hdr:
+                items.append({"es": get("letter"), "en": get("spain sound"), "say": get("example"), "example": get("example"),
+                              "sounds": get("sounds"), "lesson": lesson, "status": ""})
+            else:
+                es = get("spanish")
+                st = status_by.get(es.lower(), "") or next((status_by[k] for k in (x.strip().lower() for x in es.split("/")) if k in status_by), "")
+                forms = [f.strip() for f in get("forms").split("·") if f.strip()]
+                items.append({"es": es, "en": get("english"), "say": es, "sounds": get("sounds"), "lesson": lesson, **({"forms": forms} if forms else {}),
+                              **({"group": strip_md(group)} if group else {}),
+                              "status": "solid" if "solid" in st else "shaky" if "shaky" in st else ""})
+    if not items:
+        continue
     vocabulary.append({"cat": head, "note": strip_md(note[1]) if note and not note[1].startswith("Everything") else "", "items": items})
 
 # language profiles (one per learner-profile file; more can be added later)

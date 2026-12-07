@@ -9,7 +9,8 @@ _One row per day practised. Feeds the dashboard heatmap._
 |---|---|---|
 | 2026-12-02 | 52 | 3 |
 | 2026-12-03 | 27 | 1 |
-| 2026-12-04 | 82 | 1 |
+| 2026-12-04 | 144 | 2 |
+| 2026-12-07 | 45 | 1 |
 
 ## Topics covered
 | Date | Lesson | Topics | Notes |
@@ -19,6 +20,8 @@ _One row per day practised. Feeds the dashboard heatmap._
 | 2026-12-03 | Lección 4: Rescue phrases and Week 1 review | subject pronouns (all persons, formal/informal, *vosotros*), 5 rescue phrases, Week 1 quiz (phonics, stress, greetings, register), tapas-bar role-play | Dashboard lesson, 27 min, 5/5 |
 | 2026-12-04 | Lección 5: How a Spanish sentence works | 5 sentence rules, verb endings for every pronoun, *usted* = the *él* form, *hablar/trabajar/estudiar*, full *ser* (*somos, sois, son*), *intercambio* role-play | Dashboard lesson, 82 min, 4/5 |
 | 2026-12-02 | Lección 3: Introductions and *ser* | *tú* vs *usted*, *me llamo / soy de / encantado/a*, *ser* (soy/eres/es), *dos besos*, party role-play | Dashboard lesson, 22 min, 5/5 |
+| 2026-12-04 | Lección 6: *Me, te, le, se* and numbers 0–20 | *me/te/le/nos/os/les* before the verb, *cobrar*, *llamarse* in full, *se* in *¿cómo se dice?*, numbers 0–20, prices, café role-play | Dashboard lesson, 62 min, 5/5 |
+| 2026-12-07 | Lección 7: Gender, articles and *tener* | *el/la/un/una*, gender rules (-o/-a, -ción/-dad feminine, -e to learn), *tener* in full (*e → ie*), things you have | Dashboard lesson, ~45 min active (timer was left running; corrected), 5/5 |
 
 ## Vocabulary
 | Word / phrase | Sounds like | Meaning | First seen | Status (new / shaky / solid) |
@@ -84,20 +87,53 @@ _One row per day practised. Feeds the dashboard heatmap._
 | ¡Genial! | heh-NYAHL | Great! | 2026-12-04 | new |
 | los idiomas | lohs ee-DYOH-mahs | languages | 2026-12-04 | new |
 | el / la estudiante | ehs-too-DYAHN-teh | student | 2026-12-04 | new |
+| me · te · le · nos · os · les | meh · teh · leh · nohs · ohs · lehs | (to/for) me · you · him/her/you formal · us · you all · them | 2026-12-04 | shaky |
+| llamarse: me llamo · te llamas · se llama · nos llamamos · os llamáis · se llaman | YAH-moh… | to be called | 2026-12-04 | shaky |
+| cobrar: cobro · cobras · cobra · cobramos · cobráis · cobran | KOH-broh… | to charge | 2026-12-04 | shaky |
+| ¿Me cobras? / ¿Te cobro? | meh KOH-brahs / teh KOH-broh | Can I pay? / Shall I charge you? | 2026-12-04 | shaky |
+| cero … veinte | THEH-roh … BEYN-teh | 0 to 20 | 2026-12-04 | solid |
+| ¿Cuánto es? | KWAHN-toh EHS | How much is it? | 2026-12-04 | solid |
+| Es un euro / Son … euros | ehs oon EH-oo-roh / sohn … EH-oo-rohs | It's one euro / It's … euros | 2026-12-04 | new |
+| Aquí tienes / Aquí tiene | ah-KEE TYEH-nehs / TYEH-neh | Here you are (inf. / formal) | 2026-12-04 | solid |
+| Juntos / Por separado | HOON-tohs / por seh-pah-RAH-doh | Together / Separately (paying) | 2026-12-04 | new |
+| ¡Hasta luego! | AHS-tah LWEH-goh | See you later | 2026-12-04 | solid |
+| Muchas gracias | MOO-chahs GRAH-thyahs | Thank you very much | 2026-12-04 | shaky |
+| ¡Marchando! | mar-CHAHN-doh | Coming right up! (waiter) | 2026-12-04 | new |
+| tener: tengo · tienes · tiene · tenemos · tenéis · tienen | TEN-goh… | to have | 2026-12-07 | shaky |
+| el / la · un / una | ehl / lah · oon / OO-nah | the · a (masc. / fem.) | 2026-12-07 | shaky |
+| el móvil | ehl MOH-beel | mobile phone | 2026-12-07 | shaky |
+| la llave / las llaves | lah YAH-beh / lahs YAH-behs | the key / the keys | 2026-12-07 | new |
+| el boli | ehl BOH-lee | pen | 2026-12-07 | new |
+| la información | lah een-for-mah-THYOHN | information | 2026-12-07 | solid |
+| la ciudad | lah thyoo-DAHD | city | 2026-12-07 | solid |
+| el día | ehl DEE-ah | day (masculine despite -a) | 2026-12-07 | new |
+| la leche | lah LEH-cheh | milk | 2026-12-07 | new |
+| la puerta | lah PWEHR-tah | door | 2026-12-07 | new |
+| el chico | ehl CHEE-koh | boy / guy | 2026-12-07 | new |
+| ¿verdad? | behr-DAHD | right? / isn't it? | 2026-12-07 | new |
+| oye | OH-yeh | hey (informal) | 2026-12-07 | new |
 
 ## Recurring errors
 | Error | Natural version | Why | Times seen | Last seen | Status |
 |---|---|---|---|---|---|
-| ⚠️ **PATTERN: missing accents / ñ** (*si → sí*, *Como → Cómo*, *Espana → España*, *que → qué*, *dias → días*, *espanol → español*) | *Sí · ¿Cómo…? · España · ¿qué? · días · español* | accents and ñ change the word (*sí* = yes vs *si* = if; *cómo* = how vs *como* = like) | 7 | 2026-12-04 | **flagged (3+)**: practise typing them (*francés*) |
-| ⚠️ **PATTERN: missing opening ¿** (*Qué tal?*, *y tú?*, *Hablas español?*) | *¿Qué tal? · ¿y tú? · ¿Hablas español?* | questions open with ¿ | 3 | 2026-12-04 | **flagged (3+)** |
+| ⚠️ **PATTERN: missing accents / ñ** (*si → sí*, *Como → Cómo*, *Espana → España*, *que → qué*, *dias → días*, *espanol → español*) | *Sí · ¿Cómo…? · España · ¿qué? · días · español* | accents and ñ change the word (*sí* = yes vs *si* = if; *cómo* = how vs *como* = like) | 11 | 2026-12-04 | **flagged (3+)**: practise typing them (*francés, café, aquí*) |
+| ⚠️ **PATTERN: missing opening ¿** (*Qué tal?*, *y tú?*, *Hablas español?*, *Cómo se llama?*, *tienen una llave?*) | *¿Qué tal? · ¿y tú? · ¿Hablas español?* | questions open with ¿ | 5 | 2026-12-07 | **flagged (3+)** |
+| ⚠️ **PATTERN: who charges whom** (*¿Te cobro?* for "can I pay?", *¿Les cobras?*, *¿Nos cobro?* to a shopkeeper) | *¿Me cobras? · ¿Te cobro? · ¿Nos cobra?* | the ending says who does it (-o I, -as you, -a usted); *me/te/nos* says who receives it | 3 | 2026-12-04 | **flagged (3+)** |
+| ⚠️ **PATTERN: gender and agreement** (*la tomate*, *un cerverza*, *muchos gracias*) | *el tomate · una cerveza · muchas gracias* | learn each noun with *el/la*; words around it match its gender | 3 | 2026-12-07 | **flagged (3+)** |
+| Wrong person of *tener* (*¿tienes…?* for "I have", *tienen* to *vosotros*) | *Tengo… · ¿Tenéis…?* | yo = *tengo*; *vosotros* = *tenéis* | 2 | 2026-12-07 | watch |
+| *vos* for *os* (*Vos llamáis*) | *Os llamáis* | Spain uses *os* with *vosotros*; *vos* is Latin American | 1 | 2026-12-04 | self-corrected |
+| *el* where *un* is meant (*¿tienes el boli?* for any pen) | *¿Tienes un boli?* | *un* = any one; *el* = a specific one | 1 | 2026-12-07 | watch |
+| French interference (*seize* for *seis*) | *seis* | *seize* is French 16 | 1 | 2026-12-04 | self-corrected |
 | *tú*/*usted* verb swapped (*¿Es de Madrid?*, *¿Habla inglés?* to a friend) | *¿Eres de Madrid? · ¿Hablas inglés?* (tú) | the *tú* form ends in -s; *usted* uses the *él* form | 2 | 2026-12-04 | watch |
 | Sound-it-out: v said as English v (*jueves*), g before i as hard g (*Gibraltar*) | HWEH-behs · hee-bral-TAR | v = b; g before e/i = throaty h | 2 | 2026-12-03 | watch |
-| Spelling from English (*tomato*, *questo*, *zapata*) | *tomate · queso · zapato* | Spanish spelling follows the sound | 2 | 2026-12-02 | watch |
+| Spelling from English or sound (*tomato*, *questo*, *zapata*, *móbil*, *cerverza*) | *tomate · queso · zapato · móvil · cerveza* | Spanish spelling follows the sound; b and v sound the same, so learn which one a word uses | 4 | 2026-12-07 | **3+**: watch |
 | Answering *¿qué tal?* with *vale* | *Bien, gracias.* | *vale* confirms something; *bien* answers how you are | 1 | 2026-12-02 | self-corrected |
 | Letters swapped in a verb (*trajaba* for *trabaja*); *ello* for *ellos* | *trabaja · ellos* | stem *trabaj-* + ending; *ellos* keeps its -s | 1 | 2026-12-04 | watch |
 | *No problemo* | *Vale.* / *No pasa nada.* | *problemo* isn't Spanish | 1 | 2026-12-02 | self-corrected |
 
 ## Small wins 🎉
+- 2026-12-07: Lesson 7 done with another 5/5! *Tengo una llave, Tenemos un perro*, built on your own, and the -ción/-dad rule used straight away 🎉
+- 2026-12-04: 144 minutes in one day, two lessons! Lesson 6: all six forms of *llamarse*, 0–20 with no mistakes, and a 5/5 café role-play 🎉
 - 2026-12-04: 82 minutes on Lesson 5! All six persons for four verbs, 6/6 on the ending detective, and every *vosotros* accent right 🎉
 - 2026-12-03: Week 1 finished two days early! Whole pronoun map right first time, all five rescue phrases used, another 5/5 role-play 🎉
 - 2026-12-02: 3 lessons in one day (52 min)! Two 5/5 role-plays, and *usted* used unprompted with an older person 🎉

@@ -1,6 +1,6 @@
 # Learner Profile
 
-_Last updated: 2026-12-04_
+_Last updated: 2026-12-07_
 
 ## At a glance
 | | |
@@ -40,6 +40,7 @@ _Possible trip to Spain or a Spanish-speaking country in Q2 2027: tentative, not
 - **Active, not reactive.** I should do most of the talking/producing.
 - **Role-plays with few hints.** Tell me in English what to say and let me build the Spanish sentence myself; only give me Spanish for words I haven't been taught (added 4 Dec 2026).
 - **After a lesson:** no list of wins. If I've studied less than my daily goal (~1 hr focused), tell me to keep going; if I've passed it, tell me I'm on a roll and nudge me to take a break (added 4 Dec 2026).
+- **Smaller lessons.** One main grammar topic per lesson. Numbers get a lesson of their own rather than being added on top of grammar (added 7 Dec, from Lesson 6 feedback).
 
 ## Focus topics
 **A general learning track**, the way a regular student learns Spanish to become proficient: a textbook-style A1 → A2 → B1 course (identity, things, family, home, routine, likes, food, shopping, plans, the past tenses, opinions). Travel stays the motivation, but travel scenarios are practice settings inside that course, not the syllabus (changed 3 Dec 2026 after Lesson 4).
@@ -68,6 +69,7 @@ None provided yet. Tutor to suggest; save any added under `resources/`.
 - 
 
 ## Change log
+- 2026-12-07: Lesson 6 feedback: smaller lessons, with numbers taught in a separate lesson from new grammar. Lesson timer now counts active minutes only (pauses after 5 idle minutes).
 - 2026-12-04: Lesson 5 feedback: role-plays with fewer hints (English prompts, I build the Spanish); end-of-lesson message based on time studied vs my daily goal, with no wins list.
 - 2026-12-04: Chinese anchors (Mandarin and Cantonese) are written in traditional characters.
 - 2026-12-04: Added "Rules before phrases" to How I learn best: sentence structure and pronoun + verb patterns first, full conjugation for every new verb.

@@ -164,10 +164,25 @@ Deck: [2026-12-08_me-te-se-numbers](../flashcards/2026-12-08_me-te-se-numbers.md
 
 ---
 
-## Session notes _(filled in after the lesson)_
-- **Done:** ☐
+## Session notes _(from the dashboard lesson, Fri 4 Dec 2026, 62 min, taken four days early)_
+- **Done:** ✅
 - **Wins 🎉:**
+  - Built sentences on your own: *Me llamo…*, *¿Cómo te llamas?*, *Nos llamamos… y Ana*, *¿Me cobras?*
+  - All six forms of *llamarse* (*me, te, se, nos, os, se*); fixed *Vos llamáis* → *Os llamáis* after one hint
+  - Counted 0–20 with no mistakes in the drills, and fixed *seize* → *seis* straight away
+  - Used *un* before a masculine noun (*Es un euro*, *Un café*) and asked good "why" questions
+  - Finished the café role-play with *¿Cuánto es?*, *Juntos, por favor*, *Aquí tienes* and *¡Hasta luego!*
+  - Fixed all five errors in the dialogue on the second try, accents included (*días, café, aquí, adiós*)
 - **Mistakes and corrections:**
-- **Role-play rating:**
-- **Learner feedback:** Liked: · Improve: · Rating: _/5
-- **Carry-over to next lesson:**
+  - *Cómo se llama?* → **¿Cómo se llama?** (opening ¿)
+  - *Vos llamáis Ana y Lucía* → **Os llamáis Ana y Lucía** (*os* in Spain; *vos* is Latin American)
+  - *¿Te cobro?* (asking a friend to charge you) → **¿Me cobras?** (they charge, -as; you receive, *me*)
+  - *¿Les cobras?* (as the waiter) → **¿Te cobro?** (you charge, -o; your friend receives, *te*)
+  - *¿Nos cobro?* (to the shopkeeper) → **¿Nos cobra?** (the shopkeeper charges: *usted* form -a)
+  - *Muchos gracias* → **Muchas gracias** (*gracias* is feminine plural)
+  - *dos euro · acquí · Adios · dias · cafe* → **dos euros · aquí · Adiós · días · café** (plural -s; accents)
+  - *Cómo nos llamamos?* → **Nos llamamos… y Ana.** (the task asked for a statement)
+- **Role-play rating:** ⭐⭐⭐⭐⭐ (5/5, tutor's rating)
+- **Learner feedback:** Liked: (none given) · Improve: "There is a lot to unpack this lesson. Would suggest to break it into 2 lessons instead: one without the numbers, and one with the numbers. You should know how much study time I've done for the day. For your advice after completing the lesson (as to whether I continue or take a break), this should be dynamic instead of listing both options out." · Rating: n/a. Actioned: the end-of-lesson message already uses today's total minutes and shows one message; future lessons keep numbers in a lesson of their own (saved in the learner profile and build-week skill).
+- **Patterns flagged (3+ repeats):** who charges whom with *cobrar* (*me/te/nos* + the right ending) seen 3 times in this lesson, so it's flagged; accents now 11; opening ¿ now 4.
+- **Carry-over to next lesson:** homework: the swap drill (*¿Me cobras? / ¿Te cobro?*, *¿Cómo te llamas? / Me llamo…*, *¿Cómo se llama? / Se llama…*) and five price tags with *¿Cuánto es? Son … euros.* Watch: *me/te/nos* + ending, accents, opening ¿.
