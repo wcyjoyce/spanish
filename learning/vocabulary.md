@@ -109,7 +109,7 @@ _Follow the ending pattern exactly: drop -ar / -er / -ir and add the endings._
 | cobrar | koh-BRAR | to charge | cobro · cobras · cobra · cobramos · cobráis · cobran | 6 |
 | comer | koh-MEHR | to eat, to have lunch | como · comes · come · comemos · coméis · comen | 8 |
 | vivir | bee-BEER | to live | vivo · vives · vive · vivimos · vivís · viven | 8 |
-| escribir | ehs-kree-BEER | to write | escribo · escribes · escribe · escribimos · escribís · escriben | 10 |
+| escribir | ehs-kree-BEER | to write | escribo · escribes · escribe · escribimos · escribís · escriben | 8 |
 | gustar | goos-TAR | to like (lit. to please; Week 9) | me gusta · te gusta · le gusta · nos gusta · os gusta · les gusta | 4 |
 
 ### Irregular verbs
@@ -119,9 +119,9 @@ _The stem or the whole form changes, so learn these ones by heart. *Hay* (from *
 |---|---|---|---|---|
 | ser | sehr | to be (identity, origin) | soy · eres · es · somos · sois · son | 3 |
 | tener | teh-NEHR | to have | tengo · tienes · tiene · tenemos · tenéis · tienen | 7 |
-| querer | keh-REHR | to want (*quería* = I'd like, polite) | quiero · quieres · quiere · queremos · queréis · quieren | 9 |
+| querer | keh-REHR | to want (*quería* = I'd like, polite) | quiero · quieres · quiere · queremos · queréis · quieren | 11 |
 | estar | ehs-TAR | to be (location, how you are; Week 4) | estoy · estás · está · estamos · estáis · están | 4 |
-| hay / no hay | eye / noh eye | there is, there are / there isn't, there aren't (never changes) | | 9 |
+| hay / no hay | eye / noh eye | there is, there are / there isn't, there aren't (never changes) | | 10 |
 
 ## 🎯 Small words before the verb
 _Who receives the action. They go right before the verb: *¿Me cobras?* = Will you charge me?_
@@ -141,8 +141,8 @@ _Who receives the action. They go right before the verb: *¿Me cobras?* = Will y
 |---|---|---|---|
 | el / la | ehl / lah | the (masculine / feminine) | 7 |
 | un / una | oon / OO-nah | a, an (masculine / feminine) | 7 |
-| los / las | lohs / lahs | the (plural) | 9 |
-| unos / unas | OO-nohs / OO-nahs | some (plural) | 9 |
+| los / las | lohs / lahs | the (plural) | 10 |
+| unos / unas | OO-nohs / OO-nahs | some (plural) | 10 |
 
 ## 🛟 Rescue phrases
 | Spanish | Sounds like | English | Lesson |
@@ -181,19 +181,19 @@ _Who receives the action. They go right before the verb: *¿Me cobras?* = Will y
 | dieciocho | dyeh-thee-OH-choh | 18 | 6 |
 | diecinueve | dyeh-thee-NWEH-beh | 19 | 6 |
 | veinte | BEYN-teh | 20 | 6 |
-| veintiuno | beyn-tee-OO-noh | 21 | 8 |
-| veintidós | beyn-tee-DOHS | 22 (accent) | 8 |
-| veintitrés | beyn-tee-TREHS | 23 (accent) | 8 |
-| veintiséis | beyn-tee-SEYS | 26 (accent) | 8 |
-| treinta | TREYN-tah | 30 | 8 |
-| treinta y cinco | TREYN-tah ee THEEN-koh | 35 (tens + y + units) | 8 |
-| cuarenta | kwah-REN-tah | 40 | 8 |
-| cincuenta | theen-KWEN-tah | 50 | 8 |
-| sesenta | seh-SEN-tah | 60 | 8 |
-| setenta | seh-TEN-tah | 70 | 8 |
-| ochenta | oh-CHEN-tah | 80 | 8 |
-| noventa | noh-BEN-tah | 90 | 8 |
-| cien | thyen | 100 | 8 |
+| veintiuno | beyn-tee-OO-noh | 21 | 9 |
+| veintidós | beyn-tee-DOHS | 22 (accent) | 9 |
+| veintitrés | beyn-tee-TREHS | 23 (accent) | 9 |
+| veintiséis | beyn-tee-SEYS | 26 (accent) | 9 |
+| treinta | TREYN-tah | 30 | 9 |
+| treinta y cinco | TREYN-tah ee THEEN-koh | 35 (tens + y + units) | 9 |
+| cuarenta | kwah-REN-tah | 40 | 9 |
+| cincuenta | theen-KWEN-tah | 50 | 9 |
+| sesenta | seh-SEN-tah | 60 | 9 |
+| setenta | seh-TEN-tah | 70 | 9 |
+| ochenta | oh-CHEN-tah | 80 | 9 |
+| noventa | noh-BEN-tah | 90 | 9 |
+| cien | thyen | 100 | 9 |
 
 ## 🛍️ Shopping and paying
 | Spanish | Sounds like | English | Lesson |
@@ -204,11 +204,12 @@ _Who receives the action. They go right before the verb: *¿Me cobras?* = Will y
 | Aquí tiene | ah-KEE TYEH-neh | Here you are (formal) | 6 |
 | ¿Me cobras? / ¿Me cobra? | meh KOH-brahs / KOH-brah | Can I pay? (informal / formal) | 6 |
 | ¿Te cobro? / ¿Le cobro? | teh KOH-broh / leh KOH-broh | Shall I charge you? (informal / formal) | 6 |
-| Quería… | keh-REE-ah | I'd like… (polite) | 9 |
-| ¿Algo más? | AHL-goh MAHS | Anything else? | 9 |
-| Nada más, gracias | NAH-dah MAHS, GRAH-thyahs | Nothing else, thanks | 9 |
-| ¿Hay…? | eye | Have you got…? (lit. Is there…?) | 9 |
+| Quería… | keh-REE-ah | I'd like… (polite) | 11 |
+| ¿Algo más? | AHL-goh MAHS | Anything else? | 11 |
+| Nada más, gracias | NAH-dah MAHS, GRAH-thyahs | Nothing else, thanks | 11 |
+| ¿Hay…? | eye | Have you got…? (lit. Is there…?) | 11 |
 | cuatro euros con cincuenta | KWAH-troh EH-oo-rohs kohn theen-KWEN-tah | €4.50 | 9 |
+| un euro con veinte | oon EH-oo-roh kohn BEYN-teh | €1.20 (euros + *con* + cents) | 9 |
 | Juntos, por favor / Por separado | HOON-tohs / por seh-pah-RAH-doh | Together, please / Separately (paying) | 6 |
 | en total | ehn toh-TAHL | in total | 6 |
 | ¡Marchando! | mar-CHAHN-doh | Coming right up! (waiters say it) | 6 |
@@ -237,20 +238,25 @@ _Who receives the action. They go right before the verb: *¿Me cobras?* = Will y
 | la llave | lah YAH-beh | key | 7 |
 | el boli | ehl BOH-lee | pen | 7 |
 | la puerta | lah PWEHR-tah | door | 7 |
-| el cuaderno | ehl kwah-DEHR-noh | notebook | 9 |
-| la mochila | lah moh-CHEE-lah | backpack | 9 |
+| el baño | ehl BAH-nyoh | bathroom | 10 |
+| la silla | lah SEE-yah | chair | 10 |
+| el wifi | ehl WEE-fee | wifi (said "wee-fee") | 10 |
+| la tele | lah TEH-leh | TV (short for *la televisión*) | 10 |
+| el cuaderno | ehl kwah-DEHR-noh | notebook | 11 |
+| la mochila | lah moh-CHEE-lah | backpack | 11 |
 
 ## 📞 Phone numbers and spelling
 | Spanish | Sounds like | English | Lesson |
 |---|---|---|---|
-| ¿Cuál es tu número? | kwahl ehs too NOO-meh-roh | What's your number? (informal) | 8 |
-| Mi número es… | mee NOO-meh-roh ehs | My number is… | 8 |
-| ¿Cómo se escribe? | KOH-moh seh ehs-KREE-beh | How do you spell it? | 10 |
-| con hache / con be / con uve | kohn AH-cheh / beh / OO-beh | with an H / a B / a V | 10 |
-| ge / jota | heh / HOH-tah | the letters G / J | 10 |
-| hache | AH-cheh | the letter H | 10 |
-| uve | OO-beh | the letter V | 10 |
-| arroba / punto | ah-RROH-bah / POON-toh | @ / dot (in emails) | 10 |
+| ¿Cuál es tu número? | kwahl ehs too NOO-meh-roh | What's your number? (informal) | 9 |
+| Mi número es… | mee NOO-meh-roh ehs | My number is… | 9 |
+| ¿Me das tu número? | meh dahs too NOO-meh-roh | Will you give me your number? | 9 |
+| ¿Cómo se escribe? | KOH-moh seh ehs-KREE-beh | How do you spell it? | 12 |
+| con hache / con be / con uve | kohn AH-cheh / beh / OO-beh | with an H / a B / a V | 12 |
+| ge / jota | heh / HOH-tah | the letters G / J | 12 |
+| hache | AH-cheh | the letter H | 12 |
+| uve | OO-beh | the letter V | 12 |
+| arroba / punto | ah-RROH-bah / POON-toh | @ / dot (in emails) | 12 |
 
 ## 📦 Other words met
 | Spanish | Sounds like | English | Lesson |
@@ -286,5 +292,5 @@ _Who receives the action. They go right before the verb: *¿Me cobras?* = Will y
 | mi novia / mi novio | mee NOH-byah / NOH-byoh | my girlfriend / my boyfriend | 8 |
 | el piso | ehl PEE-soh | flat (Spain) | 8 |
 | tarde | TAR-deh | late | 8 |
-| lo siento | loh SYEHN-toh | sorry | 9 |
-| la botella de agua | lah boh-TEH-yah deh AH-gwah | bottle of water | 9 |
+| lo siento | loh SYEHN-toh | sorry | 11 |
+| la botella de agua | lah boh-TEH-yah deh AH-gwah | bottle of water | 11 |

@@ -1,9 +1,9 @@
-# Lección 10: Spelling Your Name and 🔁 Week 2 Review
+# Lección 12: Spelling Your Name and 🔁 Week 2 Review
 
 **Week 2** (Foundations: Sentences, verbs and numbers)
 **Time:** ≈ 60 min focused + 30 min passive listening
 **In short:** Spelling with letter names · Week 2 review
-**Plan:** [Week 2 in learning/plan.md](../learning/plan.md#10-lesson--flashcard-index) · **Flashcards:** [2026-12-12_spelling-review](../flashcards/2026-12-12_spelling-review.md) · **▶ Audio:** [Week 2 audio cards](../flashcards/2026-12-07_week-02_audio.html)
+**Plan:** [Week 2 in learning/plan.md](../learning/plan.md#10-lesson--flashcard-index) · **Flashcards:** [2026-12-13_spelling-review](../flashcards/2026-12-13_spelling-review.md) · **▶ Audio:** [Week 2 audio cards](../flashcards/2026-12-07_week-02_audio.html)
 
 ---
 
@@ -12,7 +12,7 @@
 **By the end of today you can:**
 1. Spell your name and email out loud using Spanish letter names
 2. Ask *¿Cómo se escribe?* and follow someone spelling a word to you
-3. Use everything from Week 2 together: verb endings, *me/te/se*, numbers, *el/la*, plurals, *hay*
+3. Use everything from Week 2 together: verb endings (-ar, -er, -ir), *me/te/se*, numbers, *el/la*, plurals, *hay*, *querer*
 4. See your Week 2 wins and weak spots, saved to the tracker
 
 ---
@@ -57,27 +57,16 @@ _Use your own name in practice. Helen is just the example._
 | **¿Cómo se escribe?** | KOH-moh seh ehs-KREE-beh | How do you spell it? (lit. "How is it written?") | Works for any word |
 | **con hache / con be / con uve** | kohn AH-cheh / beh / OO-beh | with an H / a B / a V | Because b and v sound the same, Spaniards say *be* or *uve* to tell them apart |
 
-> 💡 **Why *se*?** It's Tuesday's "*se* with no person = one": *¿Cómo **se** escribe?* = "How does one write it?" Same as *¿Cómo se dice…?*
-
-**Other verbs:**
-| Who | ***escribir*** (ehs-kree-BEER) = to write |
-|---|---|
-| yo | escribo (ehs-KREE-boh) |
-| tú | escribes (ehs-KREE-behs) |
-| él / ella / usted | escribe (ehs-KREE-beh) |
-| nosotros / nosotras | escribimos (ehs-kree-BEE-mohs) |
-| vosotros / vosotras | escribís (ehs-kree-BEES) |
-| ellos / ellas / ustedes | escriben (ehs-KREE-behn) |
-
-A regular -ir verb, exactly like *vivir* (Lesson 8). Try it: *¿Escribes en español?* · *Escribo un email.*
+> 💡 **Why *se*?** It's Lesson 6's "*se* with no person = one": *¿Cómo **se** escribe?* = "How does one write it?" Same as *¿Cómo se dice…?*
+> 💡 ***Escribe*** is *escribir* from Lesson 8 (*escribo, escribes, escribe…*), in the *él* form because the subject is "one".
 
 > 🗣️ **Real Spain:** for b and v, people also say ***be de Barcelona*** and ***uve de Valencia*** to be clear. You'll hear that on the phone.
 > ✍️ **Email tip:** @ = ***arroba*** (ah-RROH-bah), "dot" = ***punto*** (POON-toh).
 
 ### 3. 🔁 Week 2 review quiz
 Answer out loud first, then type:
-1. Say: 15, 47, 70, 100. 2. *¿El o la?* *ciudad, día, llave, móvil.* 3. Plural: *el hotel, una mochila.* 4. "There are three pens." 5. "We live in Madrid and we work in a hotel." 6. A young waiter asks *¿Te cobro?* Say yes and ask how much. 7. Ask two friends: "Have you got the key?" 8. "Her name is Ana and she speaks English." 9. Ask for two coffees politely. 10. Type with accents: *twenty-three · you all speak (vosotros) · how much?*
-<details><summary>Answers</summary>1. quince, cuarenta y siete, setenta, cien 2. la ciudad, el día, la llave, el móvil 3. los hoteles, unas mochilas 4. Hay tres bolis. 5. Vivimos en Madrid y trabajamos en un hotel. 6. Sí, gracias. ¿Cuánto es? 7. ¿Tenéis la llave? 8. Se llama Ana y habla inglés. 9. Quería dos cafés, por favor. 10. veintitrés · habláis · ¿cuánto?</details>
+1. Say: 15, 47, 70, 100. 2. *¿El o la?* *ciudad, día, llave, móvil.* 3. Plural: *el hotel, una mochila.* 4. "There are three pens." 5. "We live in Madrid and we work in a hotel." 6. A young waiter asks *¿Te cobro?* Say yes and ask how much. 7. Ask two friends: "Have you got the key?" 8. "Her name is Ana and she writes in English." 9. Ask for two coffees politely. 10. Type with accents: *twenty-three · you all speak (vosotros) · how much?*
+<details><summary>Answers</summary>1. quince, cuarenta y siete, setenta, cien 2. la ciudad, el día, la llave, el móvil 3. los hoteles, unas mochilas 4. Hay tres bolis. 5. Vivimos en Madrid y trabajamos en un hotel. 6. Sí, gracias. ¿Cuánto es? 7. ¿Tenéis la llave? 8. Se llama Ana y escribe en inglés. 9. Quería dos cafés, por favor. 10. veintitrés · habláis · ¿cuánto?</details>
 
 ### 4. 🎭 Big role-play: joining a gym (5 exchanges)
 > *Scene:* You're signing up at a gym in Madrid. I'm the receptionist (young, so *tú*). Give your name and spell it, say where you live and whether you work or study, give a (made-up) phone number, and ask how much it is per month (***¿Cuánto es al mes?***). Stuck? Say **"help"**, or use a rescue phrase from Lesson 4.
@@ -92,7 +81,7 @@ Answer out loud first, then type:
 ---
 
 ## D) Flashcards
-Deck: [2026-12-12_spelling-review](../flashcards/2026-12-12_spelling-review.md)
+Deck: [2026-12-13_spelling-review](../flashcards/2026-12-13_spelling-review.md)
 
 ---
 
