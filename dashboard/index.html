@@ -12,6 +12,7 @@
   --line:#e6e6e2; --accent:#18181b; --accent-ink:#ffffff; --ok:#15803d; --ok-bg:#e8f5ec; --warn:#b45309; --bad:#b91c1c; --bad-bg:#fdecec; --mid-bg:#fdf4e3; --prog:#1d4ed8; --prog-bg:#e6eeff;
   --h0:#ebebe7; --h1:#cdeed9; --h2:#7fcf9f; --h3:#2f9a5f; --h4:#0f5a33;
   --l1:#e2dcff; --l2:#ab9bf6; --l3:#7356e6; --l4:#3d23a8;
+  --vb-bg:#f5f3f8; --vb-line:#dedae8; --vb-ink:#5f5677; --vb-on:#ffffff;
   --future-line:#e0e0db; --shadow:0 1px 2px rgba(0,0,0,.04),0 1px 1px rgba(0,0,0,.02); --r:16px;
   --cta-bg:#3a3a40; --cta-ink:#ffffff;
 }
@@ -19,11 +20,13 @@
   --bg:#0f0f10; --surface:#18181a; --surface-2:#202023; --ink:#f4f4f5; --ink-2:#b4b4bb; --ink-3:#7c7c85;
   --line:#2a2a2e; --accent:#f4f4f5; --accent-ink:#18181b; --ok:#4ade80; --ok-bg:#16301f; --warn:#fbbf24; --bad:#f87171; --bad-bg:#3a1a1a; --mid-bg:#3a2e14; --prog:#93b4ff; --prog-bg:#17233f;
   --h0:#232326; --h1:#b9efcc; --h2:#5fd08f; --h3:#25995a; --h4:#0e5e34;
+  --vb-bg:#1f1d25; --vb-line:#39354a; --vb-ink:#b4abc9; --vb-on:#18161e;
   --l1:#d9d1ff; --l2:#a08ef7; --l3:#6a4fe0; --l4:#3e249f; --future-line:#2a2a2e; --shadow:none; --cta-bg:#2e2e34; --cta-ink:#f4f4f5; } }
 :root[data-theme="dark"]{
   --bg:#0f0f10; --surface:#18181a; --surface-2:#202023; --ink:#f4f4f5; --ink-2:#b4b4bb; --ink-3:#7c7c85;
   --line:#2a2a2e; --accent:#f4f4f5; --accent-ink:#18181b; --ok:#4ade80; --ok-bg:#16301f; --warn:#fbbf24; --bad:#f87171; --bad-bg:#3a1a1a; --mid-bg:#3a2e14; --prog:#93b4ff; --prog-bg:#17233f;
   --h0:#232326; --h1:#b9efcc; --h2:#5fd08f; --h3:#25995a; --h4:#0e5e34;
+  --vb-bg:#1f1d25; --vb-line:#39354a; --vb-ink:#b4abc9; --vb-on:#18161e;
   --l1:#d9d1ff; --l2:#a08ef7; --l3:#6a4fe0; --l4:#3e249f; --future-line:#2a2a2e; --shadow:none; --cta-bg:#2e2e34; --cta-ink:#f4f4f5; }
 *{box-sizing:border-box}
 html,body{margin:0}
@@ -60,6 +63,11 @@ section > h2 .sub{font-size:.85rem;font-weight:400;color:var(--ink-3)}
 .cta p{margin:0;opacity:.75;font-size:.88rem}
 .cta .row{display:flex;gap:8px;flex-wrap:wrap;margin-top:auto;padding-top:12px}
 .cta .btn{background:var(--cta-ink);color:var(--cta-bg);border-color:var(--cta-ink)}
+.cta-inline{flex-direction:row;align-items:center;gap:16px;padding-top:16px;padding-bottom:16px}
+.cta-inline .cta-txt{flex:1;min-width:0;display:flex;flex-direction:column;gap:4px}
+.cta-inline .cta-txt .label{margin:0}
+.cta-inline>.btn{flex:none;white-space:nowrap}
+@media (max-width:600px){.cta-inline h3{font-size:1.12rem}}
 .cta .btn.ghost{background:transparent;color:var(--cta-ink);border-color:currentColor;opacity:.85}
 .help{width:24px;height:24px;border-radius:50%;border:1px solid var(--line);background:var(--surface-2);color:var(--ink-2);font-size:.8rem;font-weight:700;cursor:pointer;margin-left:10px;padding:0;vertical-align:super}
 .help[aria-expanded="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
@@ -351,6 +359,17 @@ footer{margin-top:40px;color:var(--ink-3);font-size:.8rem;text-align:center}
 .saved-bar .star{color:var(--warn);font-size:1.2rem}
 .saved-bar .btn{margin-left:auto}
 .verb-bar .star{color:inherit}
+.mix-bars{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:14px;margin-bottom:14px}
+.mix-bars .saved-bar{margin-bottom:0}
+.mix-v{--mx-bg:var(--vb-bg);--mx-line:var(--vb-line);--mx-ink:var(--vb-ink);--mx-on:var(--vb-on)}
+.mix-n{--mx-bg:var(--vb-bg);--mx-line:var(--vb-line);--mx-ink:var(--vb-ink);--mx-on:var(--vb-on)}
+.saved-bar.mix-v,.saved-bar.mix-n{background:var(--mx-bg);border-color:var(--mx-line)}
+.saved-bar.mix-v:hover,.saved-bar.mix-n:hover{border-color:var(--mx-ink)}
+.saved-bar.mix-v b,.saved-bar.mix-n b{color:var(--mx-ink)}
+.saved-bar.mix-v .btn,.saved-bar.mix-n .btn{background:var(--mx-ink);border-color:var(--mx-ink);color:var(--mx-on)}
+.fc-wrap.mix-v .fc,.fc-wrap.mix-n .fc{background:var(--mx-bg);border-color:var(--mx-line)}
+.fc-wrap.mix-v .fc .q,.fc-wrap.mix-n .fc .q,.fc-wrap.mix-v .fc .a,.fc-wrap.mix-n .fc .a{color:var(--mx-ink)}
+.fc-wrap.mix-v .dots i.cur,.fc-wrap.mix-n .dots i.cur{border-color:var(--mx-ink)}
 .verb-bar .vb-txt{min-width:0}
 .verb-bar .vb-desc::before{content:" · "}
 .saved-bar .btn{flex:none;white-space:nowrap}
@@ -411,6 +430,15 @@ footer{margin-top:40px;color:var(--ink-3);font-size:.8rem;text-align:center}
 @media (max-width:600px){
   .verb-bar .vb-txt{display:flex;flex-direction:column;gap:2px}
   .verb-bar .vb-desc::before{content:none}
+}
+@media (max-width:600px){
+  .item.deck-item{display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"top top" "t f" "d f";column-gap:12px;row-gap:4px;min-height:0;padding:14px 16px}
+  .item.deck-item>.top{grid-area:top;margin-bottom:2px}
+  .item.deck-item>h3{grid-area:t}
+  .item.deck-item>p{grid-area:d}
+  .item.deck-item>.foot{grid-area:f;margin:0;align-self:center;justify-content:flex-end}
+  .item.deck-item.locked{grid-template-areas:"top top" "t t" "d d" "f f"}
+  .item.deck-item.locked>.foot{justify-content:flex-start;margin-top:4px}
 }
 </style>
 </head>
@@ -582,6 +610,7 @@ function route(){
   if (location.hash === "#/bookmarks") return renderBookmarks();
   if (location.hash === "#/deck/saved") return renderDeck("saved");
   if (location.hash === "#/deck/verbs") return renderDeck("verbs");
+  if (location.hash === "#/deck/nouns") return renderDeck("nouns");
   const m = location.hash.match(/^#\/(lesson|deck)\/(\d+)(?:\/s\/([\w-]+)|\/(\d+))?/);
   $("app").classList.toggle("wide", !!(m && m[1] === "lesson"));
   if (m && m[1] === "lesson") return renderLesson(+m[2], m[3]);
@@ -674,10 +703,11 @@ function renderDashboard(){
 
   app.append(h("section",{}, h("h2",{},"Lessons"),
     h("div",{class:"grid", id:"lessons"})));
-  const saved = savedCards(), verbs = verbsMet();
+  const saved = savedCards(), verbs = verbsMet(), nouns = nounsMet();
+  const mixBar = (route, icon, name) => h("button",{class:"card saved-bar verb-bar " + (route.endsWith("nouns") ? "mix-n" : "mix-v"), onclick: () => go(route)},
+      h("span",{class:"star"}, icon), h("span",{class:"vb-txt"}, h("b",{}, name), h("span",{class:"small muted vb-desc"}, "a new random mix every time")), h("span",{class:"btn sm"}, "Practise ▸"));
   app.append(h("section",{}, h("h2",{},"Flashcards"),
-    verbs.length ? h("button",{class:"card saved-bar verb-bar", onclick: () => go("#/deck/verbs")},
-      h("span",{class:"star"}, "🧩"), h("span",{class:"vb-txt"}, h("b",{}, "All verbs"), h("span",{class:"small muted vb-desc"}, "a new random mix every time")), h("span",{class:"btn sm"}, "Practise ▸")) : null,
+    (verbs.length || nouns.length) ? h("div",{class:"mix-bars"}, verbs.length ? mixBar("#/deck/verbs", "🧩", "All verbs") : null, nouns.length ? mixBar("#/deck/nouns", "🎒", "All nouns") : null) : null,
     saved.length ? h("button",{class:"card saved-bar", onclick: () => go("#/deck/saved")},
       h("span",{class:"star"}, "★"), h("span",{}, h("b",{}, "Bookmarked cards"), h("span",{class:"small muted"}, ` · ${saved.length} card${saved.length === 1 ? "" : "s"}`)), h("span",{class:"btn sm"}, "Practise ▸")) : null,
     h("div",{class:"grid", id:"decks"})));
@@ -694,19 +724,19 @@ function nextLessonCard(S){
   const nextIdx = S.lessons.findIndex(l => !l.done);
   const nl = nextIdx >= 0 ? S.lessons[nextIdx] : null;
   const toLessons = () => { const el = $("lessons"); if (el) el.parentElement.scrollIntoView({behavior:"smooth", block:"start"}); };
-  if (nl) return h("div",{class:"card cta"},
-    h("p",{class:"label"}, `Up next · Lección ${nl.n}`),
-    h("h3",{}, nl.title.replace(/^Lección \d+:\s*/, "")),
-    h("p",{}, fmt(nl.date,{weekday:"long",day:"numeric",month:"short"})),
-    h("div",{class:"row"}, h("button",{class:"btn", onclick: () => go(`#/lesson/${nl.n}`)}, "▶ Start lesson")));
+  if (nl) return h("div",{class:"card cta cta-inline"},
+    h("div",{class:"cta-txt"}, h("p",{class:"label"}, `Up next · Lección ${nl.n}`),
+      h("h3",{}, nl.title.replace(/^Lección \d+:\s*/, "")),
+      h("p",{}, fmt(nl.date,{weekday:"long",day:"numeric",month:"short"}))),
+    h("button",{class:"btn", onclick: () => go(`#/lesson/${nl.n}`)}, "▶ Start lesson"));
   const lastN = Math.max(0, ...S.lessons.map(l => l.n));
   const lastWeek = Math.max(0, ...S.lessons.map(l => l.week || 0));
   const w = D.weeks.find(x => x.n === lastWeek + 1);
-  return h("div",{class:"card cta"},
-    h("p",{class:"label"}, `Up next · Lección ${lastN + 1}`),
-    h("h3",{}, w ? w.theme : "More lessons coming soon"),
-    w ? h("p",{}, fmt(w.start,{weekday:"long",day:"numeric",month:"short"})) : null,
-    h("div",{class:"row"}, h("button",{class:"btn", onclick: toLessons}, "Go to lessons ▸")));
+  return h("div",{class:"card cta cta-inline"},
+    h("div",{class:"cta-txt"}, h("p",{class:"label"}, `Up next · Lección ${lastN + 1}`),
+      h("h3",{}, w ? w.theme : "More lessons coming soon"),
+      w ? h("p",{}, fmt(w.start,{weekday:"long",day:"numeric",month:"short"})) : null),
+    h("button",{class:"btn", onclick: toLessons}, "Go to lessons ▸"));
 }
 function deckStatus(l, d){
   const res = (live.cards["d"+l.n] || {}).results || {};
@@ -979,8 +1009,67 @@ function verbsMet(){
   }));
   return out;
 }
+// ---- always-on noun deck: every noun met so far (bare noun on the front, so you recall el/la) ----
+const EL_FEM = new Set(["agua"]); // feminine nouns that take el / un in the singular
+const NO_PLURAL = new Set(["gente","leche","información","agua","wifi"]);
+const unaccent = x => x.normalize("NFD").replace(/[\u0300-\u036f]/g, "").normalize("NFC");
+function nounPlural(w){
+  const [first, ...rest] = w.split(" "), tail = rest.length ? " " + rest.join(" ") : "";
+  let p;
+  if (/[aeiouáéó]$/i.test(first)) p = first + "s";
+  else if (/z$/.test(first)) p = first.slice(0, -1) + "ces";
+  else p = first.replace(/([áéíóú])([^aeiouáéíóú]+)$/, (m, v, c) => unaccent(v) + c) + "es";
+  return p + tail;
+}
+function nounSingular(w){ const [first, ...rest] = w.split(" "); const s = /[^aeiou]es$/.test(first) ? first.slice(0, -2) : first.replace(/s$/, ""); return [s, ...rest].join(" "); }
+function nounInfo(es){
+  if (/ con |…/.test(es)) return null;
+  let parts = es.split(" / ");
+  const shared = es.match(/^(el|la) \/ (el|la) (.+)$/);
+  if (shared) parts = [`${shared[1]} ${shared[3]}`, `${shared[2]} ${shared[3]}`];
+  const out = [];
+  for (const part of parts) {
+    const m = part.match(/^(el|la|los|las|un|una) (.+)$/); if (!m) return null;
+    const pl = /^(los|las)$/.test(m[1]), sing = pl ? nounSingular(m[2]) : m[2], head = sing.split(" ")[0];
+    const fem = /^(la|las|una)$/.test(m[1]) || EL_FEM.has(head), elf = EL_FEM.has(head);
+    out.push({bare: sing, count: !NO_PLURAL.has(head), pl,
+      f: [(elf ? "el" : fem ? "la" : "el") + " " + sing, (elf ? "un" : fem ? "una" : "un") + " " + sing, (fem ? "las" : "los") + " " + nounPlural(sing), (fem ? "unas" : "unos") + " " + nounPlural(sing)]});
+  }
+  const join = j => [...new Set(out.map(o => o.f[j]))].join(" / ");
+  return {bare: [...new Set(out.map(o => o.bare))].join(" / "), count: out.every(o => o.count), fromPlural: out.some(o => o.pl), forms: [0,1,2,3].map(join)};
+}
+function nounsMet(){
+  const ls = lessonsState(), open = new Set(ls.filter(deckOpen).map(l => l.n));
+  const seen = new Set(), out = [];
+  (D.vocabulary || []).forEach(c => { if (/Articles|Numbers/.test(c.cat)) return; c.items.forEach(it => {
+    if (it.lesson && !open.has(it.lesson)) return;
+    const ni = nounInfo(it.es); if (!ni || seen.has(ni.bare)) return;
+    seen.add(ni.bare); out.push({...it, ...ni});
+  }); });
+  return out;
+}
+function pluralsOpen(){ // plural forms only once the plurals lesson has started
+  const it = (D.vocabulary || []).flatMap(c => c.items).find(x => x.es === "los / las");
+  const l = it && lessonsState().find(x => x.n === it.lesson);
+  return !it || (l && deckOpen(l));
+}
 const VERB_ROUND = 12;
-function verbStats(){ try { return JSON.parse(store.get("es-verb-stats") || "{}") || {}; } catch(e) { return {}; } }
+const STAT_KEY = {verbs: "es-verb-stats", nouns: "es-noun-stats"};
+function verbStats(kind = "verbs"){ try { return JSON.parse(store.get(STAT_KEY[kind]) || "{}") || {}; } catch(e) { return {}; } }
+function nounRound(){
+  const plOk = pluralsOpen();
+  return weightedPick("nouns", nounsMet(), v => v.bare).map(v => { const forms = !v.count ? [v.forms[0]] : plOk ? v.forms : v.forms.slice(0, 2);
+    return {front: v.bare, back: (v.fromPlural ? v.en.replace(/s$/, "") : v.en).replace(/^an? (?=\w)/, "") + (EL_FEM.has(v.bare) ? " · feminine, but el in the singular" : ""), forms, say: v.forms[0], key: v.bare, _noun: true, lesson: v.lesson}; });
+}
+function weightedPick(kind, all, keyOf){
+  const st = verbStats(kind), now = Date.now();
+  const w = v => { const x = st[keyOf(v)]; if (!x) return 16;
+    const days = Math.min(14, (now - (x.t || 0)) / 86400000);
+    return 1 + days + (x.r === "bad" ? 6 : x.r === "mid" ? 3 : 0); };
+  const pool = all.map(v => ({v, k: Math.pow(Math.random(), 1 / w(v))}));
+  pool.sort((a, b) => b.k - a.k);
+  return pool.slice(0, Math.min(VERB_ROUND, pool.length)).map(({v}) => v);
+}
 function verbRound(){
   const st = verbStats(), now = Date.now(), all = verbsMet();
   // weight: never practised or long ago = high; missed / shaky = higher; just got right = low
@@ -991,7 +1080,7 @@ function verbRound(){
   pool.sort((a, b) => b.k - a.k);
   return pool.slice(0, Math.min(VERB_ROUND, pool.length)).map(({v}) => ({front: v.es, back: v.en, sounds: v.sounds, forms: v.forms, say: v.es, _verb: true, lesson: v.lesson}));
 }
-function rateVerb(es, r){ const st = verbStats(); st[es] = {t: Date.now(), r}; store.set("es-verb-stats", JSON.stringify(st)); }
+function rateVerb(es, r, kind = "verbs"){ const st = verbStats(kind); st[es] = {t: Date.now(), r}; store.set(STAT_KEY[kind], JSON.stringify(st)); }
 function savedCards(){ // bookmarked cards from unlocked decks, in deck order
   const out = [];
   lessonsState().filter(deckOpen).forEach(l => l.deck.forEach(c => { if (cardMarks.has(cardKey(l.n, c))) out.push({...c, _n: l.n}); }));
@@ -1430,11 +1519,12 @@ ${talk.map(m => (m.role === "user" ? "LEARNER: " : "TUTOR: ") + m.content).join(
 let deckKeys = null;
 function renderDeck(n, k){
   const S = stateNow();
-  const isVerbs = n === "verbs", isSaved = n === "saved" || isVerbs;
+  const isNouns = n === "nouns", isVerbs = n === "verbs" || isNouns, isSaved = n === "saved" || isVerbs;
+  const mixRound = () => isNouns ? nounRound() : verbRound();
   const lesson = isSaved ? null : S.lessons.find(x => x.n === n);
   if (!isSaved && (!lesson || !deckOpen(lesson) || !lesson.deck.length)) { go("#/"); return; }
   const sd = isSaved ? null : (subDecks(lesson)[(k || 1) - 1] || subDecks(lesson)[0]), off = sd ? sd.start : 0;
-  const l = isVerbs ? {n: "verbs", deck: verbRound(), deckTitle: "🧩 All verbs", done: true}
+  const l = isVerbs ? {n, deck: mixRound(), deckTitle: isNouns ? "🎒 All nouns" : "🧩 All verbs", done: true}
     : isSaved ? {n: "saved", deck: savedCards(), deckTitle: "★ Bookmarked cards", done: true}
     : {n, deck: lesson.deck.slice(off, off + sd.count), deckTitle: deckName(lesson, sd)};
   if (!l.deck.length) { go("#/"); return; }
@@ -1479,9 +1569,9 @@ Reply with JSON only: {"cards":[{"front":"","back":"","sounds":"","context":""}]
       flash("Couldn't make new cards just now. Please try again in a moment.");
     }
   }
-  const wrap = h("div",{class:"fc-wrap"}); app.append(wrap);
+  const wrap = h("div",{class:"fc-wrap" + (isNouns ? " mix-n" : isVerbs && n === "verbs" ? " mix-v" : "")}); app.append(wrap);
   const rate = k => {
-    if (isVerbs) rateVerb(l.deck[i].front, k);
+    if (isVerbs) rateVerb(isNouns ? l.deck[i].key : l.deck[i].front, k, isNouns ? "nouns" : "verbs");
     results[i] = k; if (!gen) allRes[off + i] = k; i++; flipped = false; draw();
     if (db && !isSaved && !gen) { clearTimeout(saveT); saveT = setTimeout(() => db.doc("cards/d" + n).set({n, results: allRes, reviewedAt: new Date().toISOString()}).catch(()=>{}), 600); }
   };
@@ -1491,11 +1581,11 @@ Reply with JSON only: {"cards":[{"front":"","back":"","sounds":"","context":""}]
     if (i >= l.deck.length) {
       const v = Object.values(results), ok = v.filter(x => x === "ok").length, mid = v.filter(x => x === "mid").length, bad = v.filter(x => x === "bad").length;
       if (isVerbs) { // never "done": offer a fresh mix
-        wrap.append(dots, h("div",{class:"card fc", style:"cursor:default"}, h("div",{style:"font-size:2rem"},"🧩"), h("div",{class:"q"}, "¡Muy bien! Round finished"),
+        wrap.append(dots, h("div",{class:"card fc", style:"cursor:default"}, h("div",{style:"font-size:2rem"}, isNouns ? "🎒" : "🧩"), h("div",{class:"q"}, "¡Muy bien! Round finished"),
           h("div",{class:"s"}, `✅ ${ok} known · 🟡 ${mid} shaky · ❌ ${bad} missed`),
-          h("div",{class:"small muted"}, "Missed and shaky verbs, and ones you haven't seen for a while, come up more often."),
+          h("div",{class:"small muted"}, `Missed and shaky ${isNouns ? "nouns" : "verbs"}, and ones you haven't seen for a while, come up more often.`),
           h("div",{style:"display:flex;gap:8px;margin-top:8px;flex-wrap:wrap;justify-content:center"},
-            h("button",{class:"btn", onclick: () => setDeck(verbRound(), 0)}, "🔀 New mix"))));
+            h("button",{class:"btn", onclick: () => setDeck(mixRound(), 0)}, "🔀 New mix"))));
         return;
       }
       wrap.append(dots, h("div",{class:"card fc", style:"cursor:default"}, h("div",{style:"font-size:2rem"},"🎉"), h("div",{class:"q"}, gen ? "¡Muy bien! New cards finished" : isSaved ? "¡Muy bien! Bookmarked cards done" : "¡Muy bien! Deck finished"),
@@ -1509,9 +1599,17 @@ Reply with JSON only: {"cards":[{"front":"","back":"","sounds":"","context":""}]
     }
     const c = l.deck[i];
     const key = cardKey(isSaved ? c._n : l.n, c), on = cardMarks.has(key);
-    const star = (c._gen || c._verb) ? null : h("button",{class:"fc-mark" + (on ? " on" : ""), "aria-pressed": String(on), title: on ? "Remove bookmark" : "Bookmark this card", "aria-label": on ? "Remove bookmark" : "Bookmark this card",
+    const star = (c._gen || c._verb || c._noun) ? null : h("button",{class:"fc-mark" + (on ? " on" : ""), "aria-pressed": String(on), title: on ? "Remove bookmark" : "Bookmark this card", "aria-label": on ? "Remove bookmark" : "Bookmark this card",
       onclick: e => { e.stopPropagation(); toggleCardMark(key); draw(); }}, on ? "★" : "☆");
-    const face = c._verb
+    const NF_WHO = ["the", "a / an", "the (plural)", "some"];
+    const face = c._noun
+      ? (flipped
+        ? [h("div",{class:"a"}, c.forms[0]), h("div",{class:"small muted"}, c.back + (c.lesson ? ` · Lección ${c.lesson}` : "")),
+           c.forms.length > 1 ? h("div",{class:"fc-forms", style:`grid-template-rows:repeat(${Math.ceil(c.forms.length / 2)},auto)`}, c.forms.map((f, j) => h("button",{class:"vf", title:"Play " + f, onclick: e => { e.stopPropagation(); say(f); }}, h("i",{}, NF_WHO[j]), f))) : null,
+           h("span",{class:"btn ghost", role:"button", onclick: e => { e.stopPropagation(); c.forms.length > 1 ? sayAll(c.forms) : say(c.forms[0]); }}, c.forms.length > 1 ? "▶ Hear all" : "▶ Listen")]
+        : [h("div",{class:"small muted"}, `Noun ${i+1} of ${l.deck.length}`), h("div",{class:"q fc-inf"}, c.front),
+           h("div",{class:"small muted"}, c.forms.length > 2 ? "Say it with el or la, what it means and its plural, then tap to check" : "Say it with el or la and what it means, then tap to check")])
+      : c._verb
       ? (flipped
         ? [h("div",{class:"a"}, c.front), h("div",{class:"small muted"}, c.back + (c.lesson ? ` · Lección ${c.lesson}` : "")),
            h("div",{class:"fc-forms"}, c.forms.map((f, j) => h("button",{class:"vf", title:"Play " + f, onclick: e => { e.stopPropagation(); say(f); }}, h("i",{}, VF_WHO[j]), f))),
