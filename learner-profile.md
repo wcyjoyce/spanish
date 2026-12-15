@@ -1,6 +1,6 @@
 # Learner Profile
 
-_Last updated: 2026-12-07_
+_Last updated: 2026-12-15_
 
 ## At a glance
 | | |
@@ -33,7 +33,10 @@ _Possible trip to Spain or a Spanish-speaking country in Q2 2027: tentative, not
   - native recordings (e.g. Forvo) for tricky words.
 - **Audio for everything Spanish.** Every Spanish word, phrase and role-play line the tutor says should be playable, so I pick up phrases and pronunciation by ear (added 2 Dec 2026 after Lesson 1).
 - **Full-alphabet phonics.** Teach how every letter sounds in Spanish, not just the ones that differ from English, so I can sound out any unseen word (added 2 Dec 2026 after Lesson 1).
-- **Translations.** Show the English for any word I haven't met before. For words I've already met (in this or earlier lessons), show the English only when I tap (added 2 Dec 2026 after Lesson 2).
+- **Translations.** "New" means new to the whole course, not just this lesson. Show the English only for brand-new words; don't translate or mention words I've met in any earlier lesson (in the dashboard, their English is tap-to-show at most) (added 2 Dec 2026 after Lesson 2; tightened 15 Dec).
+- **Exercise prompts: recall, don't copy.** In exercises, prompts are in English for anything I've already learned, so I recall the Spanish myself. Give the Spanish only for words that are brand-new to the course (added 15 Dec 2026).
+- **Break down new phrases.** When a brand-new multi-word phrase appears, break it down word by word: *word* - meaning, *word* - meaning, so the phrase means "natural English" (literal and conversational). Don't break down phrases I already know (added 15 Dec 2026).
+- **Feedback on what's new.** Don't comment on known words in feedback (e.g. don't point out that I already know *hay* or *no*) (added 15 Dec 2026).
 - **Register and pronouns first.** Introduce formal vs informal ("you") and the pronoun map at the start, before switching between them (added 2 Dec 2026 after Lesson 3).
 - **Rules before phrases.** Explain how a sentence is built before (or as) a phrase depends on it: verb endings for each pronoun (*tú* + -s, *nosotros* + -mos…), why *usted* drops the -s, and small words like *me / te / se* (*¿me cobras?*). Every new verb is listed with all six forms (yo → ellos/ustedes), in the lesson and in `learning/vocabulary.md` (added 4 Dec 2026 after reviewing Lesson 5).
 - **Structure + visible roadmap.** Every lesson starts with an agenda and learning outcomes and ends with a recap; I always know what the next lesson covers and where it fits in the bigger plan.
@@ -69,6 +72,7 @@ None provided yet. Tutor to suggest; save any added under `resources/`.
 - 
 
 ## Change log
+- 2026-12-15: Translation and breakdown rules: "new" means new to the course; English prompts for known words in exercises; word-by-word breakdown of brand-new phrases; no comments on known words in feedback.
 - 2026-12-07: Lesson 6 feedback: smaller lessons, with numbers taught in a separate lesson from new grammar. Lesson timer now counts active minutes only (pauses after 5 idle minutes).
 - 2026-12-04: Lesson 5 feedback: role-plays with fewer hints (English prompts, I build the Spanish); end-of-lesson message based on time studied vs my daily goal, with no wins list.
 - 2026-12-04: Chinese anchors (Mandarin and Cantonese) are written in traditional characters.

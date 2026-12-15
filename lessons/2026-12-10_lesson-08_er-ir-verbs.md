@@ -26,7 +26,9 @@ Tap ▶ on each line, listen once without reading, then read along.
 > **Javi:** Ana escribe en inglés y en español. {Ana writes in English and in Spanish.}
 > **Javi:** Comemos tarde, como todos los españoles. {We have lunch late, like all Spaniards.}
 
-Also in the text: *mi novia* (my girlfriend), *el piso* (flat: Spain only), *el centro* (the centre), *tarde* (late), *como* (like / as), *todos los españoles* (all Spaniards). Use the EN buttons if you need them.
+New in the text: *mi novia* (my girlfriend), *el piso* (flat: Spain only), *el centro* (the centre), *tarde* (late), *como* (like / as).
+
+**New phrase:** *como todos los españoles*: *como* - like, *todos* - all, *los* - the (plural), *españoles* - Spaniards, so it means "like all the Spaniards" = "like everyone in Spain".
 
 **Comprehension questions** (answer in Spanish, out loud):
 1. ¿Dónde vive Javi? 2. ¿Trabaja en un hotel? 3. ¿De dónde es Ana? 4. ¿Escribe Ana en inglés? 5. ¿Comen tarde?
@@ -65,25 +67,26 @@ Spanish verbs come in three families: **-ar** (*hablar*), **-er** (*comer*) and 
 
 | Phrase | Sounds like | Meaning | Notes |
 |---|---|---|---|
-| **¿Dónde vives? / ¿Dónde vive?** | DOHN-deh BEE-behs / BEE-beh | Where do you live? (informal / formal) | Answer: ***Vivo en…*** |
+| **¿Dónde vives? / ¿Dónde vive?** | DOHN-deh BEE-behs / BEE-beh | Where do you live? (informal / formal) | *dónde* - where, *vives* - you live, so "where you live?" = "Where do you live?" |
+| **Vivo en…** | BEE-boh ehn | I live in… | *vivo* - I live, *en* - in, so "I live in…" |
 
 ### 3. Practice set
 **a) Ending detective.** Who is it? *vivimos · comes · vive · coméis · escriben · como · escribís*
 <details><summary>Answers</summary>nosotros/as · tú · él/ella/usted · vosotros/as · ellos/ellas/ustedes · yo · vosotros/as</details>
 
-**b) Swap the person.** Change the verb for each new person, out loud: *Vivo en Madrid* → (nosotros) → (vosotros) → (ellos). *Como tarde* → (tú) → (usted). *Escribo en español* → (nosotras) → (ellas).
+**b) Swap the person.** Say each sentence in Spanish, then change it for each new person, out loud: "I live in Madrid" → we → you all (*vosotros*) → they. "I have lunch late" → you (a friend) → you (formal). "I write in Spanish" → we (women) → they (women).
 
 **c) 🎭 Role-play: a language exchange** (3–5 exchanges)
 > *Scene:* You meet Javi (me) at a language exchange. Ask where he lives and say where you live. Ask whether he writes in English, and say whether you eat late, like the Spanish. Stuck? Say **"help"**.
 > *Surprise:* I ask where two of your friends live. Answer with the *ellos* form.
 
-**d) Writing.** Write a 5-line profile like Javi's: *me llamo, vivo, trabajo* or *estudio, como, escribo*.
+**d) Writing.** Write a 5-line profile like Javi's: your name, where you live, where you work or what you study, when you have lunch, and which languages you write in.
 
 ---
 
 ## C) Homework challenges
 1. 🗣️ **Three verbs, six people:** say *comer, vivir* and *escribir* through all six persons, 3 times each, until there's no pause.
-2. ✍️ **People I know:** write 4 sentences about where people you know live and what they write or eat, with a different person in each: *Mi amiga vive en…, Mis padres comen…, Vivimos en…*
+2. ✍️ **People I know:** write 4 sentences about where people you know live and what they write or eat, with a different person in each: a friend, two friends, you and someone else (we), and yourself.
 
 ---
 

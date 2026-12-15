@@ -34,8 +34,6 @@ You're viewing a room in a shared flat in Valencia. Marta, who lives there, is y
 | **el wifi** | ehl WEE-fee | wifi | Spaniards say "wee-fee" |
 | **la tele** | lah TEH-leh | TV | Short for *la televisión* (-ión = feminine) |
 
-You know *el piso* (flat) and *la habitación* (room) from earlier lessons.
-
 ### 2. Grammar 1: plurals
 **Rule:** ends in a vowel → add **-s**. Ends in a consonant → add **-es**. Like English *book → books, bus → buses*.
 
@@ -56,7 +54,7 @@ You know *el piso* (flat) and *la habitación* (room) from earlier lessons.
 > ✍️ **Accent watch:** *la habitación → las habitaciones*. The accent disappears because the stress now falls naturally on "-o-" (stress rule 1).
 > 💡 **Cantonese and Mandarin anchor:** Chinese nouns don't change for plural (一支筆, 三支筆). In Spanish the noun **and** its article change: *el boli → los bolis*.
 
-**Your turn: make it plural.** 1. *el baño* 2. *una cerveza* 3. *el hotel* 4. *la habitación*
+**Your turn: say it in Spanish, then make it plural.** 1. the bathroom 2. a beer 3. the hotel 4. the room
 <details><summary>Answers</summary>1. los baños 2. unas cervezas 3. los hoteles 4. las habitaciones</details>
 
 ### 3. Grammar 2: *hay* = there is / there are
@@ -75,20 +73,20 @@ You know *el piso* (flat) and *la habitación* (room) from earlier lessons.
 <details><summary>Answers</summary>1. Hay tres bolis. 2. ¿Hay una llave? 3. No hay sillas.</details>
 
 ### 4. Practice set
-**a) Plural ping-pong.** I say a singular noun; you say the plural with its article: *el boli, la llave, el móvil, una silla, un baño, la ciudad*.
+**a) Plural ping-pong.** I say a singular noun; you say the plural with its article. I'll give them in English, so you recall the Spanish first: the pen, the key, the mobile, a chair, a bathroom, the city.
 
-**b) *Hay* questions.** Ask whether there's each thing, then answer: *agua · sillas · wifi · un hotel*. (*¿Hay agua? Sí, hay agua. / No, no hay agua.*)
+**b) *Hay* questions.** Ask whether there's each thing, then answer yes or no in a full sentence: water · chairs · wifi · a hotel. (E.g. "Is there water? Yes, there's water. / No, there's no water.")
 
 **c) 🎭 Role-play: viewing a room** (4–6 exchanges)
 > *Scene:* You're viewing a room in a shared flat. I'm the flatmate, your age, so use *tú*. Ask what there is in the room and in the flat (a table, chairs, wifi, bathrooms), say where you work or study, and say whether you want the room. Stuck? Say **"help"**.
 > *Surprise:* there's no table in the room. Ask what there is instead, or say that's fine.
 
-**d) Writing.** Describe your own room in 4 lines with *hay*, *no hay* and at least two plurals: *En mi habitación hay…*
+**d) Writing.** Describe your own room in 4 lines with *hay*, *no hay* and at least two plurals. Start with "In my room there is…".
 
 ---
 
 ## C) Homework challenges
-1. 🗣️ **Room tour:** walk around one room and say what there is, out loud: *Hay una mesa, dos sillas…* (look up 2 new words if you need them).
+1. 🗣️ **Room tour:** walk around one room and say what there is, out loud (look up 2 new words if you need them).
 2. ✍️ **Fridge list:** write 4 lines about what's in your fridge or kitchen with *hay* and *no hay*.
 
 ---

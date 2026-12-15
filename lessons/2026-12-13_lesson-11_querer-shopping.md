@@ -32,12 +32,12 @@ At a *papelería* (stationery shop) in Granada. The shop assistant is older, so 
 | Phrase / word | Sounds like | Meaning | Notes |
 |---|---|---|---|
 | **Quería…** | keh-REE-ah | I'd like… | The polite way to ask in Spanish shops. More below |
-| **¿Algo más?** | AHL-goh MAHS | Anything else? | You'll hear it at every till |
-| **Nada más, gracias** | NAH-dah MAHS, GRAH-thyahs | Nothing else, thanks | *Nada* = nothing, as in *de nada* |
+| **¿Algo más?** | AHL-goh MAHS | Anything else? | *algo* - something, *más* - more, so "something more?" = "Anything else?". You'll hear it at every till |
+| **Nada más, gracias** | NAH-dah MAHS, GRAH-thyahs | Nothing else, thanks | *nada* - nothing, *más* - more, *gracias* - thanks, so "nothing more, thanks" = "That's all, thanks" |
 | **el cuaderno** | ehl kwah-DEHR-noh | notebook | |
 | **la mochila** | lah moh-CHEE-lah | backpack | |
 
-Also in the dialogue: *lo siento* (sorry). You know *¿Hay…?* and plurals from Lesson 10, and prices with *con* from Lesson 9.
+**New phrase:** *lo siento*: *lo* - it, *siento* - I feel, so "I feel it" = "I'm sorry".
 
 ### 2. Grammar: *querer* (to want)
 **Rule:** *querer* uses the usual -er endings, but the stem changes **e → ie** in every form except *nosotros* and *vosotros*, exactly like *tener* (*tengo* aside).
@@ -60,25 +60,25 @@ Also in the dialogue: *lo siento* (sorry). You know *¿Hay…?* and plurals from
 
 ### 3. Polite *quería* in shops
 > 💡 ***Quería*** is a past form of *querer* (literally "I wanted"). Spanish uses it to soften a request, like English "I was wanting…". Learn it as a fixed polite phrase for now; you'll meet the full past tense in Week 20.
-> 🗣️ **Real Spain vs textbook:** textbooks teach *Quiero…* ("I want…"), which can sound blunt to a shop assistant. Spaniards say ***Quería…*** in shops, and ***¿Me pones…?*** ("Will you give me…?") in bars. Spot the *me* from Lesson 6. You'll learn *¿me pones?* in Week 10.
+> 🗣️ **Real Spain vs textbook:** textbooks teach *Quiero…* ("I want…"), which can sound blunt to a shop assistant. Spaniards say ***Quería…*** in shops, and ***¿Me pones…?*** in bars: *me* - me, *pones* - you put, so "you put me…?" = "Can I have…?". You'll learn it properly in Week 10.
 > 💡 Use ***quiero*** with friends and family (*Quiero un café*), and ***quería*** with shop staff.
 
 ### 4. Practice set
-**a) Want ping-pong.** I ask *¿Quieres…?*; you answer *Sí, quiero…* or *No, no quiero…*: *agua · un café · una cerveza · dos bolis*.
+**a) Want ping-pong.** I ask if you want something; you answer yes or no in a full sentence: water · a coffee · a beer · two pens.
 
-**b) Swap the person.** *Quiero un café* → (nosotros) → (ella) → (vosotros) → (ellos).
+**b) Swap the person.** Say "I want a coffee", then change it for: we → she → you all (*vosotros*) → they.
 
 **c) 🎭 Role-play: the stationery shop** (5–6 exchanges)
-> *Scene:* You need 3 pens, 2 notebooks and a bottle of water (*una botella de agua*). I'm the shop assistant, an older lady, so use *usted*. Ask for the things politely, ask if there are any backpacks, answer when I ask if you want anything else, ask the price and pay. Stuck? Say **"help"**.
-> *Surprise:* there are no notebooks left (*No hay cuadernos*). Ask for something else, or say that's fine and you don't need anything else.
+> *Scene:* You need 3 pens, 2 notebooks and a bottle of water (new: *una botella de agua*: *una* - a, *botella* - bottle, *de* - of, *agua* - water, so "a bottle of water"). I'm the shop assistant, an older lady, so use *usted*. Ask for the things politely, ask if there are any backpacks, answer when I ask if you want anything else, ask the price and pay. Stuck? Say **"help"**.
+> *Surprise:* there are no notebooks left. Ask for something else, or say that's fine and you don't need anything else.
 
-**d) Writing.** Write the shop dialogue from memory: 6 lines, with *quería*, *¿hay…?*, a plural, *¿algo más?*, a price with *con* and a goodbye. Check the accents on *¿cuánto?*, *más* and *aquí*.
+**d) Writing.** Write the shop dialogue from memory: 6 lines: ask politely for what you'd like, ask if they have something, use a plural, answer "anything else?", say a price with cents and say goodbye. Check the accents on *¿cuánto?*, *más* and *aquí*.
 
 ---
 
 ## C) Homework challenges
-1. 🗣️ **Wish list:** say 5 things you want today with *quiero*, and ask someone *¿Quieres…?* (a person, a pet or your mirror counts).
-2. ✍️ **Shopping list:** write a 5-item shopping list, then write how you'd ask for 2 of the items in a shop with *quería*.
+1. 🗣️ **Wish list:** say 5 things you want today, and ask someone if they want something (a person, a pet or your mirror counts).
+2. ✍️ **Shopping list:** write a 5-item shopping list, then write how you'd ask for 2 of the items politely in a shop.
 
 ---
 
