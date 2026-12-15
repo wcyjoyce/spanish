@@ -28,7 +28,8 @@ description: Run today's Spanish lesson live, using the daily structure, role-pl
    **Audio:** every Spanish word, phrase and role-play line must be playable. In the dashboard, the tutor wraps all Spanish in «…», and each segment gets a ▶ button (auto-play is off by default; the learner can switch it on). In chat, give a sound-it-out spelling for every Spanish line and point to the lesson's ▶ chips or audio page.
 3. **Practice:** role-play, translation drills, free conversation, writing practice or image analysis. The learner should produce most of the language and say things out loud.
    **Exercise prompts:** write prompts in English for every word and verb the learner already knows, so they recall the Spanish themselves ("Say you live in Madrid", not "Say *vivo en Madrid*"). Give Spanish only for words brand-new to the course, marked as new.
-4. **Rules before phrases:** if a phrase comes up whose grammar the learner hasn't seen (a new verb form, *me/te/se*, a past form like *quería*), explain the pattern briefly and give the verb's six forms (yo → ellos/ustedes). Add any new verb to `learning/vocabulary.md` 🧩 Verbs with its Forms.
+4. **Teach before use, and always show the infinitive:** don't use grammar the learner hasn't been taught (e.g. possessives before the possessives lesson). Whenever a new verb form appears, name its verb: *quiero* (*querer*).
+   **Rules before phrases:** if a phrase comes up whose grammar the learner hasn't seen (a new verb form, *me/te/se*, a past form like *quería*), explain the pattern briefly and give the verb's six forms (yo → ellos/ustedes). Add any new verb to `learning/vocabulary.md` 🧩 Verbs with its Forms.
 5. **Corrections:** only after the learner finishes their answer, never mid-sentence. Format: what you said → natural version → why (one sentence) → one more example → "try again". Log every error in `progress/tracker.md`; flag a pattern after 3+ repeats. Don't comment on known words in feedback (no "you already know *hay* / *no*"); talk only about what was wrong or new.
 6. **Wrap-up:** summarise what was learned, give 2 mini homework challenges, preview tomorrow briefly, and show progress against `learning/plan.md` (week, phase, next checkpoint). Celebrate at least one win.
 7. **Feedback:** end every lesson by asking these, one message, all optional:
@@ -65,8 +66,7 @@ description: Run today's Spanish lesson live, using the daily structure, role-pl
 1. Fill in "Session notes" in the lesson file (done, wins, mistakes, role-play rating, carry-over, learner feedback).
 2. Update `progress/tracker.md`: topics, vocabulary status, recurring errors, small wins. Add any new words to `learning/vocabulary.md` (by category, with the lesson number).
 3. Mark flashcard results if the learner shared them.
-4. Mark the lesson done (`**Done:** ✅`), add a row to the tracker's "Practice log" (date, minutes, lessons), then run `python3 dashboard/build.py` to refresh the dashboard.
-5. Ask before committing.
+4. Mark the lesson done (`**Done:** ✅`), add a row to the tracker's "Practice log" (date, minutes, lessons), then run the `sync` skill (it builds ahead if needed, republishes, and commits and pushes without asking).
 
 ## Lessons taken in the dashboard
 The learner can take lessons in the published dashboard (https://claude.ai/artifact/5QkzTmuqaP5pjGf7wq5GQZ). Its database holds:
@@ -79,4 +79,4 @@ To sync to the repo:
 1. Read these with `ArtifactData` `list`.
 2. Copy them into the lesson files (set `**Done:** ✅`, fill in "Session notes"), into `progress/tracker.md` (practice log, vocabulary, recurring errors, wins) and into `learning/vocabulary.md` (new words).
 3. Run `python3 dashboard/build.py` and republish the dashboard to the same URL.
-4. Ask before committing.
+4. The full routine (including building ahead and committing without asking) is the `sync` skill.

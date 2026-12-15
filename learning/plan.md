@@ -90,8 +90,8 @@ _v3 (3 Dec 2026): from Week 2 the syllabus follows a general course, the way a r
 |---|---|---|---|---|---|
 | 1 | 1–6 Dec | **Sounds of Spain and first phrases** · 📚 [lessons + flashcards](#10-lesson--flashcard-index) | The full alphabet and letter pairs; 3 stress rules and written accents; *ser* (yo/tú/usted); **subject pronouns** (all persons, formal vs informal) | Greetings, politeness, *me llamo…, soy de…*, rescue phrases | 🔁 |
 | 2 | 7–13 Dec | **Sentences, verbs and numbers** · 📚 [lessons + flashcards](#10-lesson--flashcard-index) | Sentence rules (word order, *no*, questions); verb endings for every pronoun (-ar, -er, -ir); full *ser*, *tener*, *querer*; *me, te, le, se* before the verb; noun gender, *el/la/un/una*, plurals; *hay* | Numbers 0–100, paying (*¿me cobras?*), everyday objects, shop phrases, phone numbers, spelling | 🔁 |
-| 3 | 14–20 Dec | **All about me** | More regular -ar/-er/-ir verbs in use (endings from Week 2); question words (*qué, quién, cuándo, cómo*); *tener* for age (*tengo 30 años*) | Nationalities, jobs, languages, age | 🔁 |
-| 4 | 21–27 Dec | **Light week 🎄 (≈ 5 h): family and people** | Adjective agreement; possessives (*mi, tu, su*); *ser* vs *estar*, introduction | Family, describing people, Christmas in Spain (*Nochebuena, Reyes*) | 🔁 |
+| 3 | 14–20 Dec | **All about me** · 📚 [lessons + flashcards](#10-lesson--flashcard-index) | Possessives (*mi, tu, su, nuestro, vuestro*); pronouns after *para* / *con* (*para mí, conmigo*); question words (*quién, cuándo, por qué*); *tener* for age, *ser* + job; more regular verbs (*escuchar, leer, aprender, beber*) | Name and address, ordering for a group, jobs, age, how you learn, a 1-minute self-introduction | 🔁 |
+| 4 | 21–27 Dec | **Light week 🎄 (≈ 5 h): family and people** | Adjective agreement; possessives with family (*mi madre, nuestros padres*); *ser* vs *estar*, introduction | Family, describing people, Christmas in Spain (*Nochebuena, Reyes*) | 🔁 |
 | 5 | 28 Dec – 3 Jan | **Light week, consolidation (≈ 5 h)** | Review everything so far | Recycle Weeks 1–4 | ✅ CP1, 📊 |
 
 ### Phase 2: Everyday life, A1 → A2 (W6–W18)
@@ -100,7 +100,7 @@ _v3 (3 Dec 2026): from Week 2 the syllabus follows a general course, the way a r
 | 6 | 4–10 Jan | **Where I live** | *estar* for location; *hay* vs *está*; prepositions of place | Home, rooms, the town (shops, places), *¿dónde está…?* | 🔁 |
 | 7 | 11–17 Jan | **My day** | Reflexive verbs (*me levanto*); telling the time | Daily routine, days of the week, how often | 🔁 |
 | 8 | 18–24 Jan | **What I want and can do** | Stem-changing verbs (e→ie, o→ue, e→i): *querer, poder, preferir* | Free time, abilities, saying what you'd like | 🔁 |
-| 9 | 25–31 Jan | **Likes and dislikes** | *gustar, encantar*; *también / tampoco* | Hobbies, music, food opinions, agreeing | 📊 30 Jan |
+| 9 | 25–31 Jan | **Likes and dislikes** | *gustar, encantar, parecer* (*me parece…*); *también / tampoco* | Hobbies, music, food opinions, agreeing | 📊 30 Jan |
 | 10 | 1–7 Feb | **Food and eating** | Irregular *yo* forms (*hago, pongo, salgo*); quantities | Meals and Spain's meal times; a café or restaurant as the practice setting | 🔁 |
 | 11 | 8–14 Feb | **Shopping and clothes** | *este/ese* (this/that); adjective agreement and position | Colours, sizes, prices, *¿cuánto cuesta?* | 🔁 |
 | 12 | 15–21 Feb | **Plans and the weather** | *ir a* + infinitive (going to); weather with *hace / hay / está* | Invitations, *quedar*, accepting and declining, months and seasons | 🔁 |
@@ -187,6 +187,7 @@ Tell me which ones you adopt and I'll save them to `resources/`:
     - Phase 3 extended to W26; Phase 4 reordered around the priorities.
     - Tentative Q2 2027 trip noted (not a target).
   - 2026-12-02: Week 1 lessons and flashcards built and linked in section 10.
+  - 2026-12-15: Week 3 built (Lessons 13–18) with Lessons 8–12 feedback: possessives moved up from Week 4 and taught first, before lessons use them; pronouns after *para* / *con* (*mí, ti, conmigo, contigo*) added; the infinitive is shown next to every new verb form. *parecer* joins *gustar* in Week 9. Lessons are now kept at least 2 ahead by the `sync` skill.
   - 2026-12-10: Lessons 8–10 split into five smaller lessons, one main topic each, from Lesson 6 feedback: 8 *-er/-ir* verbs (*comer, vivir, escribir*), 9 numbers 21–100, phone numbers and prices, 10 plurals and *hay*, 11 *querer* and shopping, 12 spelling and Week 2 review.
   - 2026-12-04: Week 2 rewritten after reviewing Lesson 5: sentence structure comes first. Lesson 5 now teaches the sentence rules and verb endings for every pronoun (why *tú* forms end in -s and *usted* drops it); Lesson 6 explains *me, te, le, se* before the verb (*¿me cobras? / ¿te cobro?*, *llamarse*); -er/-ir verbs join Lesson 8. Every new verb is listed with all six forms. Numbers, gender, plurals and *hay* kept, in a new order. Week 2 renamed *Sentences, verbs and numbers*; Week 3 grammar adjusted.
   - 2026-12-03: Week 2 lessons (5–10), flashcards and audio page built on the general track and linked in section 10.
@@ -224,3 +225,16 @@ _The first week on the general track. Lessons 8–10 were split into five smalle
 | Sat 12 Dec | Grammar | [Lección 10: Plurals and hay](../lessons/2026-12-12_lesson-10_plurals-hay.md) | [plurals-hay](../flashcards/2026-12-12_plurals-hay.md) | Plurals, *los/las/unos/unas*, *hay*; viewing a room in a flat | 2 small concepts + 4 words |
 | Sun 13 Dec | Role-play | [Lección 11: Querer and shopping with quería](../lessons/2026-12-13_lesson-11_querer-shopping.md) | [querer-shopping](../flashcards/2026-12-13_querer-shopping.md) | *querer* (e → ie), polite *quería*; stationery-shop role-play | 1 verb + 3 phrases |
 | Sun 13 Dec (or Mon 14) | 🔁 Weekly review | [Lección 12: Spelling and Week 2 review](../lessons/2026-12-13_lesson-12_spelling-weekly-review.md) | [spelling-review](../flashcards/2026-12-13_spelling-review.md) | Letter names, *¿cómo se escribe?*, Week 2 quiz, gym role-play | 1 concept + 2 phrases |
+
+### Week 3 (14–20 Dec): All about me
+_Starts Tue 15 Dec (Mon 14 finished Week 2). Possessives come first, from Lesson 8 feedback. Sunday 20 Dec is the review; take it Mon 21 if you'd rather rest._
+**▶ Audio for the whole week:** [Week 3 audio cards](../flashcards/2026-12-14_week-03_audio.html)
+
+| Date | Day | Lesson | Flashcards | Focus | New items |
+|---|---|---|---|---|---|
+| Tue 15 Dec | Grammar | [Lección 13: Mi, tu, su: saying whose it is](../lessons/2026-12-15_lesson-13_possessives.md) | [possessives](../flashcards/2026-12-15_possessives.md) | Possessives and their plurals, *su* = his/her/your/their, *de* + person; signing up at a language school | 1 concept + 5 words |
+| Wed 16 Dec | Speaking | [Lección 14: Para mí, para ti](../lessons/2026-12-16_lesson-14_para-mi-para-ti.md) | [para-mi](../flashcards/2026-12-16_para-mi.md) | Pronouns after *para* / *con*, *conmigo, contigo*; ordering for the table | 1 concept + 4 words |
+| Thu 17 Dec | Reading and listening | [Lección 15: Who, when, why? Question words](../lessons/2026-12-17_lesson-15_question-words.md) | [question-words](../flashcards/2026-12-17_question-words.md) | *quién, cuándo, por qué / porque*, word order, question accents; interviewing a language partner | 1 concept + 4 words |
+| Fri 18 Dec | Role-play | [Lección 16: Tengo 30 años: age and jobs](../lessons/2026-12-18_lesson-16_age-and-jobs.md) | [age-jobs](../flashcards/2026-12-18_age-jobs.md) | Age with *tener*, *ser* + job (no *un/una*), *¿A qué te dedicas?*, 5 jobs | 1 concept + 5 jobs |
+| Sat 19 Dec | New verbs | [Lección 17: Leer, aprender, beber, escuchar](../lessons/2026-12-19_lesson-17_more-regular-verbs.md) | [more-verbs](../flashcards/2026-12-19_more-verbs.md) | 4 regular verbs, reading "How Ana learns" | 4 verbs + 4 words |
+| Sun 20 Dec (or Mon 21) | 🔁 Weekly review | [Lección 18: All about me in one minute](../lessons/2026-12-20_lesson-18_all-about-me-review.md) | [all-about-me-review](../flashcards/2026-12-20_all-about-me-review.md) | 1-minute self-introduction, Week 3 quiz, first-class role-play, *pues / bueno* | 3 words |

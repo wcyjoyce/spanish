@@ -42,7 +42,14 @@ If learner-profile.md is not filled in, run the `onboarding` skill (`.claude/ski
 9. ALWAYS teach the version people actually speak in Spain, not textbook language. Flag it when the textbook form differs.
 10. If I haven't practised in days, welcome me back without guilt.
 
+## Keep lessons ahead of me (standing instruction)
+At the start of every session, and whenever I finish a lesson, run the `sync` skill:
+1. Sync from the dashboard: read the `lessons/`, `sessions/` and `practice/` collections, fill in session notes, update `progress/tracker.md`, and apply any new lesson feedback to `learner-profile.md` and the skills (tell me what changed).
+2. If fewer than 2 unstarted lessons remain, run `build-week` for the next week, applying all feedback so far.
+3. Rebuild and republish the dashboard, then commit and push **without asking**.
+
 ## Skills
 - `onboarding`: build or refresh the learner profile and level check
 - `build-week`: create the next week's lessons, flashcards and audio page, and link them in the plan
 - `lesson`: run today's lesson live (daily flow, role-plays, corrections, writing review, culture)
+- `sync`: sync finished dashboard lessons, keep at least 2 lessons ready, republish, commit and push

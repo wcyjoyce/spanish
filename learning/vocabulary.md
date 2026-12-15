@@ -2,7 +2,7 @@
 
 _Everything taught so far, grouped by category. Castilian Spanish (Spain); sound-it-out spellings use Spain pronunciation with the stressed syllable in CAPS. Updated after every lesson. Learning status (new / shaky / solid) is tracked in `progress/tracker.md`._
 
-_Last updated: 2026-12-04 (Lessons 1–10; Lesson 5 taken 4 Dec; Lessons 6–10 built but not yet taken) · ▶ Audio: [Week 1](../flashcards/2026-12-02_week-01_audio.html) · [Week 2](../flashcards/2026-12-07_week-02_audio.html)_
+_Last updated: 2026-12-15 (Lessons 1–18; Lessons 1–12 taken; Week 3 built) · ▶ Audio: [Week 1](../flashcards/2026-12-02_week-01_audio.html) · [Week 2](../flashcards/2026-12-07_week-02_audio.html) · [Week 3](../flashcards/2026-12-14_week-03_audio.html)_
 
 ## 🔤 The alphabet
 _27 letters plus the letter pairs. Spanish spelling is phonetic: learn these and you can sound out any word._
@@ -93,6 +93,20 @@ _27 letters plus the letter pairs. Spanish spelling is phonetic: learn these and
 | vosotros / vosotras | boh-SOH-trohs / -trahs | you all (informal, Spain only) | 4 |
 | ustedes | oos-TEH-dehs | you all (formal) | 4 |
 | ellos / ellas | EH-yohs / EH-yahs | they (mixed or male / all-female) | 4 |
+| para mí · para ti | PAH-rah mee · tee | for me · for you (after *para*, *de*…: only *yo* and *tú* change) | 14 |
+| conmigo · contigo | kohn-MEE-goh · kohn-TEE-goh | with me · with you | 14 |
+
+## 🏷️ Possessives
+_The possessive matches the thing owned, not the owner: one thing → *mi*, more than one → *mis*. Only *nuestro* and *vuestro* change for gender._
+
+| Spanish | Sounds like | English | Lesson |
+|---|---|---|---|
+| mi / mis | mee / mees | my | 13 |
+| tu / tus | too / toos | your (*tú*; no accent, unlike *tú* = you) | 13 |
+| su / sus | soo / soos | his, her, your (*usted*), their | 13 |
+| nuestro / nuestra / nuestros / nuestras | NWEHS-troh… | our | 13 |
+| vuestro / vuestra / vuestros / vuestras | BWEHS-troh… | your (*vosotros*) | 13 |
+| el número de ella | ehl NOO-meh-roh deh EH-yah | her number (*de* + person makes *su* clear) | 13 |
 
 ## 🧩 Verbs
 _Each verb with all six forms, in this order: yo · tú · él/ella/usted · nosotros/as · vosotros/as · ellos/ellas/ustedes. The ending tells you who: -o, -s, (none), -mos, -is, -n._
@@ -111,6 +125,11 @@ _Follow the ending pattern exactly: drop -ar / -er / -ir and add the endings._
 | vivir | bee-BEER | to live | vivo · vives · vive · vivimos · vivís · viven | 8 |
 | escribir | ehs-kree-BEER | to write | escribo · escribes · escribe · escribimos · escribís · escriben | 8 |
 | gustar | goos-TAR | to like (lit. to please; Week 9) | me gusta · te gusta · le gusta · nos gusta · os gusta · les gusta | 4 |
+| dedicarse | deh-dee-KAR-seh | to do for a living | me dedico · te dedicas · se dedica · nos dedicamos · os dedicáis · se dedican | 16 |
+| escuchar | ehs-koo-CHAR | to listen (to) | escucho · escuchas · escucha · escuchamos · escucháis · escuchan | 17 |
+| leer | leh-EHR | to read | leo · lees · lee · leemos · leéis · leen | 17 |
+| aprender | ah-pren-DEHR | to learn | aprendo · aprendes · aprende · aprendemos · aprendéis · aprenden | 17 |
+| beber | beh-BEHR | to drink | bebo · bebes · bebe · bebemos · bebéis · beben | 17 |
 
 ### Irregular verbs
 _The stem or the whole form changes, so learn these ones by heart. *Hay* (from *haber*) never changes._
@@ -120,6 +139,7 @@ _The stem or the whole form changes, so learn these ones by heart. *Hay* (from *
 | ser | sehr | to be (identity, origin) | soy · eres · es · somos · sois · son | 3 |
 | tener | teh-NEHR | to have | tengo · tienes · tiene · tenemos · tenéis · tienen | 7 |
 | querer | keh-REHR | to want (*quería* = I'd like, polite) | quiero · quieres · quiere · queremos · queréis · quieren | 11 |
+| dar | dar | to give (*¿Me das…?* = can I have…?) | doy · das · da · damos · dais · dan | 9 |
 | estar | ehs-TAR | to be (location, how you are; Week 4) | estoy · estás · está · estamos · estáis · están | 4 |
 | hay / no hay | eye / noh eye | there is, there are / there isn't, there aren't (never changes) | | 10 |
 
@@ -214,6 +234,8 @@ _Who receives the action. They go right before the verb: *¿Me cobras?* = Will y
 | en total | ehn toh-TAHL | in total | 6 |
 | ¡Marchando! | mar-CHAHN-doh | Coming right up! (waiters say it) | 6 |
 | la oferta | lah oh-FEHR-tah | special offer, deal | 6 |
+| Para mí, un café con leche | PAH-rah mee, oon kah-FEH kohn LEH-cheh | For me, a white coffee | 14 |
+| el café con leche | ehl kah-FEH kohn LEH-cheh | white coffee | 14 |
 
 ## 💬 Small talk
 | Spanish | Sounds like | English | Lesson |
@@ -230,6 +252,9 @@ _Who receives the action. They go right before the verb: *¿Me cobras?* = Will y
 | Vivo en… | BEE-boh ehn | I live in… | 8 |
 | oye | OH-yeh | hey (informal, to get attention) | 7 |
 | ¿verdad? | behr-DAHD | right? / isn't it? (tag at the end) | 7 |
+| pues… | pwehs | well… / so… (filler) | 18 |
+| bueno… | BWEH-noh | right… / OK then… (filler) | 18 |
+| ¿Cómo aprendes español? | KOH-moh ah-PREN-dehs ehs-pah-NYOL | How do you learn Spanish? | 17 |
 
 ## 🎒 Things
 | Spanish | Sounds like | English | Lesson |
@@ -257,6 +282,31 @@ _Who receives the action. They go right before the verb: *¿Me cobras?* = Will y
 | hache | AH-cheh | the letter H | 12 |
 | uve | OO-beh | the letter V | 12 |
 | arroba / punto | ah-RROH-bah / POON-toh | @ / dot (in emails) | 12 |
+
+## ❓ Question words
+_Every question word has an accent and goes first, with the verb straight after it._
+
+| Spanish | Sounds like | English | Lesson |
+|---|---|---|---|
+| ¿quién? / ¿quiénes? | kyen / KYEH-nehs | who? (one / more than one) | 15 |
+| ¿cuándo? | KWAHN-doh | when? | 15 |
+| ¿por qué? | por KEH | why? | 15 |
+| porque | POR-keh | because | 15 |
+
+## 💼 Jobs and age
+| Spanish | Sounds like | English | Lesson |
+|---|---|---|---|
+| ¿A qué te dedicas? / ¿A qué se dedica? | ah keh teh deh-DEE-kahs / seh deh-DEE-kah | What do you do? (informal / formal) | 16 |
+| ¿Cuántos años tienes? | KWAHN-tohs AH-nyohs TYEH-nehs | How old are you? | 16 |
+| Tengo… años | TEN-goh… AH-nyohs | I'm… (years old) | 16 |
+| el año | ehl AH-nyoh | year | 16 |
+| Es un secreto | ehs oon seh-KREH-toh | It's a secret | 16 |
+| el profesor / la profesora | ehl proh-feh-SOR / lah proh-feh-SOH-rah | teacher | 16 |
+| el médico / la médica | ehl MEH-dee-koh / lah MEH-dee-kah | doctor | 16 |
+| el enfermero / la enfermera | ehl ehn-fehr-MEH-roh / lah ehn-fehr-MEH-rah | nurse | 16 |
+| el camarero / la camarera | ehl kah-mah-REH-roh / lah kah-mah-REH-rah | waiter / waitress | 16 |
+| el ingeniero / la ingeniera | ehl een-heh-NYEH-roh / lah een-heh-NYEH-rah | engineer | 16 |
+| el hospital | ehl ohs-pee-TAHL | hospital | 16 |
 
 ## 📦 Other words met
 | Spanish | Sounds like | English | Lesson |
@@ -294,3 +344,16 @@ _Who receives the action. They go right before the verb: *¿Me cobras?* = Will y
 | tarde | TAR-deh | late | 8 |
 | lo siento | loh SYEHN-toh | sorry | 11 |
 | la botella de agua | lah boh-TEH-yah deh AH-gwah | bottle of water | 11 |
+| el nombre | ehl NOHM-breh | first name | 13 |
+| el apellido | ehl ah-peh-YEE-doh | surname | 13 |
+| la dirección | lah dee-rek-THYOHN | address | 13 |
+| la calle | lah KAH-yeh | street | 13 |
+| el correo | ehl koh-RREH-oh | email | 13 |
+| para | PAH-rah | for | 14 |
+| mañana | mah-NYAH-nah | tomorrow | 14 |
+| el sábado | ehl SAH-bah-doh | Saturday | 15 |
+| la música | lah MOO-see-kah | music | 17 |
+| el libro | ehl LEE-broh | book | 17 |
+| el metro | ehl MEH-troh | metro, underground | 17 |
+| mucho / mucha | MOO-choh / MOO-chah | a lot of, lots of | 17 |
+| el / la turista | ehl / lah too-REES-tah | tourist | 18 |

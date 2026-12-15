@@ -87,10 +87,19 @@ Deck: [2026-12-13_querer-shopping](../flashcards/2026-12-13_querer-shopping.md)
 
 ---
 
-## Session notes _(filled in after the lesson)_
-- **Done:** ☐
+## Session notes _(from the dashboard lesson, Tue 15 Dec 2026, 28 min)_
+- **Done:** ✅
 - **Wins 🎉:**
+  - *querer* right across all six persons, keeping *quer-* for *nosotros/vosotros*
+  - Polite *quería* and the *usted* form *tiene* used consistently
+  - A complete shop exchange from greeting to paying, calmly handling the missing items
+  - Natural extras: *vale, bueno, muchas gracias*
+  - Wrote the whole dialogue from memory with accents on *más, aquí, cuánto, adiós*
 - **Mistakes and corrections:**
-- **Role-play rating:**
-- **Learner feedback:** Liked: · Improve: · Rating: _/5
-- **Carry-over to next lesson:**
+  - *acqui tienes (to an older assistant)* → **Aquí tiene.** (*qu* + accent on í; *usted* = *tiene*)
+  - *¿Quiere una botella de agua? (asking for it)* → **Quería una botella de agua, por favor.** (*quiere* asks if she wants it; for yourself use *quería*)
+  - *Querías un café* → **Quería un café.** (*querías* = you wanted)
+  - *Adios* → **¡Adiós!** (stress on the last syllable needs the accent)
+- **Role-play rating:** 4/5 (tutor's rating)
+- **Learner feedback:** Liked: (none given) · Improve: (given in chat) the translation and breakdown rules: new = new to the course; English prompts for known words; word-by-word breakdowns; no comments on known words · Rating: (none given)
+- **Carry-over to next lesson:** *quería* vs *querías* vs *quiere*; accents on *adiós* and *aquí*.

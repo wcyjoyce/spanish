@@ -95,10 +95,21 @@ Deck: [2026-12-10_er-ir-verbs](../flashcards/2026-12-10_er-ir-verbs.md)
 
 ---
 
-## Session notes _(filled in after the lesson)_
-- **Done:** ☐
+## Session notes _(from the dashboard lesson, Thu 10 Dec 2026, 40 min)_
+- **Done:** ✅
 - **Wins 🎉:**
+  - Built *Vivo y trabajo en…* about your own city, with the yo -o ending on both verbs
+  - Used *vivimos* correctly
+  - Dropped the pronoun naturally: *Como tarde*, *Mi amigo come también*
+  - Spotted the 36 vs 63 trap in the role-play and asked to check
+  - Typed *veintidós, veintitrés, veintiséis* with their accents
 - **Mistakes and corrections:**
-- **Role-play rating:**
-- **Learner feedback:** Liked: · Improve: · Rating: _/5
-- **Carry-over to next lesson:**
+  - *tú comes tarde (for 'I have lunch late')* → **Como tarde.** ('I' needs the yo form -o)
+  - *¿dondé vives? / ¿Comó…? / ¿Cual…? / Mi numero* → **¿Dónde vives? · ¿Cómo…? · ¿Cuál…? · Mi número** (question words and *número* carry the accent on the stressed vowel)
+  - *¿De dónde vives? / ¿De dónde trabajas?* → **¿Dónde vives? · ¿Dónde trabajas?** (*de dónde* = from where (origin, with *ser*); *dónde* alone for where you live or work)
+  - *¿Dónde vive? (to Javi)* → **¿Dónde vives?** (talking to a friend = tú form -s)
+  - *zero* → **cero** (*zero* is English)
+  - *siete, dos, cinco (for 724)* → **siete, dos, cuatro** (*cuatro* (kw) vs *cinco* (th))
+- **Role-play rating:** 4/5 (tutor's rating)
+- **Learner feedback:** Liked: (none given) · Improve: Learn *my / your / his* (possessives) before lessons that use them · Rating: (none given)
+- **Carry-over to next lesson:** Possessives (*mi, tu, su, nuestro, vuestro*) before they're used. Keep drilling *cuatro* vs *cinco*, *dónde* vs *de dónde*, and question-word accents.

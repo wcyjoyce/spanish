@@ -1,0 +1,698 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Week 3 Audio Cards</title>
+<style>
+  :root { --bg:#faf7f2; --card:#ffffff; --ink:#1f1b16; --muted:#6b6259; --accent:#c2410c; --line:#e7e0d6; }
+  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --bg:#171411; --card:#221e1a; --ink:#f3ede6; --muted:#a89f95; --accent:#fb923c; --line:#3a332c; } }
+  :root[data-theme="dark"] { --bg:#171411; --card:#221e1a; --ink:#f3ede6; --muted:#a89f95; --accent:#fb923c; --line:#3a332c; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  main { max-width:760px; margin:0 auto; padding:24px 16px 48px; }
+  h1 { font-size:1.6rem; margin:0 0 4px; }
+  h2 { font-size:1.05rem; margin:28px 0 10px; color:var(--accent); }
+  .sub { color:var(--muted); margin:0 0 16px; }
+  .bar { display:flex; flex-wrap:wrap; gap:12px; align-items:center; padding:12px; border:1px solid var(--line); border-radius:12px; background:var(--card); }
+  .bar label { display:flex; gap:6px; align-items:center; cursor:pointer; }
+  .warn { color:var(--accent); font-size:.9rem; }
+  .card { display:grid; grid-template-columns:auto 1fr; gap:4px 14px; align-items:center; padding:12px 14px; margin:8px 0; border:1px solid var(--line); border-radius:12px; background:var(--card); }
+  button.play { width:44px; height:44px; border-radius:50%; border:none; background:var(--accent); color:#fff; font-size:1rem; cursor:pointer; grid-row:span 2; }
+  .es { font-weight:600; font-size:1.1rem; }
+  .meta { color:var(--muted); font-size:.92rem; }
+  .hide-en .en { filter:blur(5px); }
+  .hide-en .card:hover .en, .hide-en .card:focus-within .en { filter:none; }
+  .playall { padding:8px 14px; border-radius:8px; border:1px solid var(--accent); background:transparent; color:var(--accent); cursor:pointer; font:inherit; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Semana 3: Audio Cards 🇪🇸</h1>
+  <p class="sub">Press ▶, listen, then say it out loud 3×. The voice is your browser's Spain Spanish (es-ES) voice.</p>
+  <div class="bar">
+    <label><input type="checkbox" id="slow"> Slow</label>
+    <label><input type="checkbox" id="hide"> Hide English (test yourself)</label>
+    <button class="playall" id="all">▶ Play all</button>
+    <span class="warn" id="warn"></span>
+  </div>
+  <div id="decks"></div>
+</main>
+<script>
+const decks = [
+ [
+  "Lección 13: Mi, tu, su",
+  [
+   [
+    "mis llaves",
+    "mees YAH-behs",
+    "my keys"
+   ],
+   [
+    "tu móvil",
+    "too MOH-beel",
+    "your phone (tú)"
+   ],
+   [
+    "su perro",
+    "soo PEH-rroh",
+    "his / her / your (usted) dog"
+   ],
+   [
+    "nuestro piso",
+    "NWEHS-troh PEE-soh",
+    "our flat"
+   ],
+   [
+    "nuestra casa",
+    "NWEHS-trah KAH-sah",
+    "our house"
+   ],
+   [
+    "vuestros cuadernos",
+    "BWEHS-trohs kwah-DEHR-nohs",
+    "your notebooks (vosotros)"
+   ],
+   [
+    "sus sillas",
+    "soos SEE-yahs",
+    "their chairs"
+   ],
+   [
+    "el número de ella",
+    "ehl NOO-meh-roh deh EH-yah",
+    "her number (making su clear)"
+   ],
+   [
+    "el nombre",
+    "ehl NOHM-breh",
+    "first name"
+   ],
+   [
+    "el apellido",
+    "ehl ah-peh-YEE-doh",
+    "surname"
+   ],
+   [
+    "la dirección",
+    "lah dee-rek-THYOHN",
+    "address"
+   ],
+   [
+    "la calle",
+    "lah KAH-yeh",
+    "street"
+   ],
+   [
+    "el correo",
+    "ehl koh-RREH-oh",
+    "email"
+   ]
+  ]
+ ],
+ [
+  "Lección 13: dialogue",
+  [
+   [
+    "¡Hola! Tu nombre y tu apellido, por favor.",
+    "Recepcionista",
+    "Hi! Your first name and surname, please."
+   ],
+   [
+    "Mi nombre es Helen y mi apellido es Chan.",
+    "Tú",
+    "My first name is Helen and my surname is Chan."
+   ],
+   [
+    "¿Y tu dirección?",
+    "Recepcionista",
+    "And your address?"
+   ],
+   [
+    "Calle Mayor, veintiocho.",
+    "Tú",
+    "28 Calle Mayor."
+   ],
+   [
+    "Vale. ¿Y tu correo?",
+    "Recepcionista",
+    "OK. And your email?"
+   ],
+   [
+    "helenchan arroba gmail punto com.",
+    "Tú",
+    "helenchan@gmail.com"
+   ],
+   [
+    "¿Tu amiga también estudia aquí?",
+    "Recepcionista",
+    "Is your friend studying here too?"
+   ],
+   [
+    "Sí. Su nombre es Mei y su apellido es Wong.",
+    "Tú",
+    "Yes. Her first name is Mei and her surname is Wong."
+   ],
+   [
+    "Perfecto. Aquí tenéis vuestros cuadernos.",
+    "Recepcionista",
+    "Perfect. Here are your notebooks."
+   ]
+  ]
+ ],
+ [
+  "Lección 14: Para mí, para ti",
+  [
+   [
+    "para mí",
+    "PAH-rah mee",
+    "for me"
+   ],
+   [
+    "para ti",
+    "PAH-rah tee",
+    "for you (tú)"
+   ],
+   [
+    "para ella",
+    "PAH-rah EH-yah",
+    "for her"
+   ],
+   [
+    "para nosotros",
+    "PAH-rah noh-SOH-trohs",
+    "for us"
+   ],
+   [
+    "conmigo",
+    "kohn-MEE-goh",
+    "with me"
+   ],
+   [
+    "contigo",
+    "kohn-TEE-goh",
+    "with you (tú)"
+   ],
+   [
+    "con ellos",
+    "kohn EH-yohs",
+    "with them"
+   ],
+   [
+    "Para mí, un café con leche, por favor.",
+    "PAH-rah mee, oon kah-FEH kohn LEH-cheh",
+    "For me, a white coffee, please."
+   ],
+   [
+    "¿Y para ti?",
+    "ee PAH-rah tee",
+    "And for you? (tú)"
+   ],
+   [
+    "mañana",
+    "mah-NYAH-nah",
+    "tomorrow"
+   ],
+   [
+    "¿Comes conmigo mañana?",
+    "KOH-mehs kohn-MEE-goh mah-NYAH-nah",
+    "Are you having lunch with me tomorrow? (tú)"
+   ]
+  ]
+ ],
+ [
+  "Lección 14: dialogue",
+  [
+   [
+    "¡Buenas! ¿Qué os pongo?",
+    "Camarero",
+    "Hi! What can I get you?"
+   ],
+   [
+    "Para mí, un café con leche, por favor.",
+    "Tú",
+    "For me, a white coffee, please."
+   ],
+   [
+    "Y para ella, una caña.",
+    "Javi",
+    "And for her, a small beer."
+   ],
+   [
+    "No, no. Para mí, agua, por favor.",
+    "Ana",
+    "No, no. Water for me, please."
+   ],
+   [
+    "Vale. ¿Y para ti?",
+    "Camarero",
+    "OK. And for you?"
+   ],
+   [
+    "Una caña para mí.",
+    "Javi",
+    "A small beer for me."
+   ],
+   [
+    "¿Javi, comes conmigo mañana?",
+    "Ana",
+    "Javi, are you having lunch with me tomorrow?"
+   ],
+   [
+    "¡Sí, contigo y con tu amiga!",
+    "Javi",
+    "Yes, with you and with your friend!"
+   ]
+  ]
+ ],
+ [
+  "Lección 15: Question words",
+  [
+   [
+    "¿quién?",
+    "kyen",
+    "who? (one person)"
+   ],
+   [
+    "¿quiénes?",
+    "KYEH-nehs",
+    "who? (more than one)"
+   ],
+   [
+    "¿cuándo?",
+    "KWAHN-doh",
+    "when?"
+   ],
+   [
+    "¿por qué?",
+    "por KEH",
+    "why?"
+   ],
+   [
+    "porque",
+    "POR-keh",
+    "because"
+   ],
+   [
+    "¿Quién es tu profesora?",
+    "kyen ehs too proh-feh-SOH-rah",
+    "Who is your teacher? (woman, tú)"
+   ],
+   [
+    "¿Cuándo comes?",
+    "KWAHN-doh KOH-mehs",
+    "When do you eat? (tú)"
+   ],
+   [
+    "¿Por qué estudias español?",
+    "por KEH ehs-TOO-dyahs ehs-pah-NYOL",
+    "Why are you learning Spanish? (tú)"
+   ],
+   [
+    "¿Cuántas llaves tienes?",
+    "KWAHN-tahs YAH-behs TYEH-nehs",
+    "How many keys do you have? (tú)"
+   ],
+   [
+    "¿Dónde trabaja Javi?",
+    "DOHN-deh trah-BAH-hah HAH-bee",
+    "Where does Javi work?"
+   ],
+   [
+    "el sábado",
+    "ehl SAH-bah-doh",
+    "Saturday"
+   ]
+  ]
+ ],
+ [
+  "Lección 15: dialogue",
+  [
+   [
+    "¿Quién es tu profesora de inglés?",
+    "Javi",
+    "Who is your English teacher?"
+   ],
+   [
+    "Es Marta. Vive conmigo.",
+    "Ana",
+    "It's Marta. She lives with me."
+   ],
+   [
+    "¿Cuándo estudias?",
+    "Javi",
+    "When do you study?"
+   ],
+   [
+    "Estudio mañana y el sábado.",
+    "Ana",
+    "I'm studying tomorrow and on Saturday."
+   ],
+   [
+    "¿Por qué estudias inglés?",
+    "Javi",
+    "Why are you learning English?"
+   ],
+   [
+    "Porque trabajo en un hotel. ¿Y tú? ¿Por qué estudias español?",
+    "Ana",
+    "Because I work in a hotel. And you? Why are you learning Spanish?"
+   ],
+   [
+    "¡Porque soy español!",
+    "Javi",
+    "Because I'm Spanish!"
+   ]
+  ]
+ ],
+ [
+  "Lección 16: Age and jobs",
+  [
+   [
+    "¿Cuántos años tienes?",
+    "KWAHN-tohs AH-nyohs TYEH-nehs",
+    "How old are you? (tú)"
+   ],
+   [
+    "Tengo treinta años.",
+    "TEN-goh TREYN-tah AH-nyohs",
+    "I'm 30."
+   ],
+   [
+    "¿Cuántos años tiene?",
+    "KWAHN-tohs AH-nyohs TYEH-neh",
+    "How old is he?"
+   ],
+   [
+    "el año",
+    "ehl AH-nyoh",
+    "year"
+   ],
+   [
+    "Es un secreto.",
+    "ehs oon seh-KREH-toh",
+    "It's a secret."
+   ],
+   [
+    "¿A qué te dedicas?",
+    "ah keh teh deh-DEE-kahs",
+    "What do you do? (tú)"
+   ],
+   [
+    "¿A qué se dedica?",
+    "ah keh seh deh-DEE-kah",
+    "What do you do? (usted)"
+   ],
+   [
+    "me dedico",
+    "meh deh-DEE-koh",
+    "I do… for a living (dedicarse, yo)"
+   ],
+   [
+    "el profesor / la profesora",
+    "proh-feh-SOR / proh-feh-SOH-rah",
+    "teacher (man / woman)"
+   ],
+   [
+    "el médico / la médica",
+    "MEH-dee-koh / MEH-dee-kah",
+    "doctor (man / woman)"
+   ],
+   [
+    "el enfermero / la enfermera",
+    "ehn-fehr-MEH-roh / -rah",
+    "nurse (man / woman)"
+   ],
+   [
+    "el camarero / la camarera",
+    "kah-mah-REH-roh / -rah",
+    "waiter / waitress"
+   ],
+   [
+    "el ingeniero / la ingeniera",
+    "een-heh-NYEH-roh / -rah",
+    "engineer (man / woman)"
+   ],
+   [
+    "el hospital",
+    "ehl ohs-pee-TAHL",
+    "hospital"
+   ]
+  ]
+ ],
+ [
+  "Lección 16: dialogue",
+  [
+   [
+    "Marta, ¿a qué te dedicas?",
+    "Javi",
+    "Marta, what do you do?"
+   ],
+   [
+    "Soy enfermera. Trabajo en un hospital. ¿Y tú?",
+    "Marta",
+    "I'm a nurse. I work in a hospital. And you?"
+   ],
+   [
+    "Soy camarero, pero estudio inglés.",
+    "Javi",
+    "I'm a waiter, but I'm studying English."
+   ],
+   [
+    "¡Qué bien! ¿Cuántos años tienes?",
+    "Marta",
+    "How nice! How old are you?"
+   ],
+   [
+    "Tengo veintiocho años. ¿Y tú?",
+    "Javi",
+    "I'm 28. And you?"
+   ],
+   [
+    "Treinta y dos.",
+    "Marta",
+    "Thirty-two."
+   ]
+  ]
+ ],
+ [
+  "Lección 17: More regular verbs",
+  [
+   [
+    "escuchar",
+    "ehs-koo-CHAR",
+    "to listen (to)"
+   ],
+   [
+    "leer",
+    "leh-EHR",
+    "to read"
+   ],
+   [
+    "aprender",
+    "ah-pren-DEHR",
+    "to learn"
+   ],
+   [
+    "beber",
+    "beh-BEHR",
+    "to drink"
+   ],
+   [
+    "leemos",
+    "leh-EH-mohs",
+    "we read"
+   ],
+   [
+    "aprendéis",
+    "ah-pren-DEYS",
+    "you all learn (vosotros)"
+   ],
+   [
+    "la música",
+    "lah MOO-see-kah",
+    "music"
+   ],
+   [
+    "el libro",
+    "ehl LEE-broh",
+    "book"
+   ],
+   [
+    "el metro",
+    "ehl MEH-troh",
+    "metro, underground"
+   ],
+   [
+    "mucho café",
+    "MOO-choh kah-FEH",
+    "lots of coffee"
+   ],
+   [
+    "¿Cómo aprendes español?",
+    "KOH-moh ah-PREN-dehs ehs-pah-NYOL",
+    "How do you learn Spanish? (tú)"
+   ]
+  ]
+ ],
+ [
+  "Lección 17: dialogue",
+  [
+   [
+    "Aprendo inglés porque trabajo en un hotel.",
+    "Ana",
+    "I'm learning English because I work in a hotel."
+   ],
+   [
+    "Escucho música en inglés en el metro.",
+    "Ana",
+    "I listen to music in English on the metro."
+   ],
+   [
+    "Leo libros en inglés, pero despacio.",
+    "Ana",
+    "I read books in English, but slowly."
+   ],
+   [
+    "Bebo café cuando estudio. ¡Mucho café!",
+    "Ana",
+    "I drink coffee when I study. Lots of coffee!"
+   ],
+   [
+    "Y tú, ¿cómo aprendes español?",
+    "Ana",
+    "And you, how do you learn Spanish?"
+   ]
+  ]
+ ],
+ [
+  "Lección 18: All about me and Week 3 review",
+  [
+   [
+    "pues…",
+    "pwehs",
+    "well… / so… (thinking)"
+   ],
+   [
+    "bueno…",
+    "BWEH-noh",
+    "right… / OK then…"
+   ],
+   [
+    "el / la turista",
+    "too-REES-tah",
+    "tourist"
+   ],
+   [
+    "nuestro piso",
+    "NWEHS-troh PEE-soh",
+    "our flat"
+   ],
+   [
+    "conmigo",
+    "kohn-MEE-goh",
+    "with me"
+   ],
+   [
+    "¿Por qué? / Porque…",
+    "por KEH / POR-keh",
+    "Why? / Because…"
+   ],
+   [
+    "Tengo veintiocho años y soy camarero.",
+    "TEN-goh beyn-tee-OH-choh AH-nyohs ee soy kah-mah-REH-roh",
+    "I'm 28 and I'm a waiter."
+   ],
+   [
+    "¿Quién eres?",
+    "kyen EH-rehs",
+    "Who are you? (tú)"
+   ],
+   [
+    "Leemos y escuchamos música en español.",
+    "leh-EH-mohs ee ehs-koo-CHAH-mohs MOO-see-kah",
+    "We read and listen to music in Spanish."
+   ],
+   [
+    "¿Qué bebéis?",
+    "keh beh-BEYS",
+    "What do you all drink? (vosotros)"
+   ]
+  ]
+ ],
+ [
+  "Lección 18: dialogue",
+  [
+   [
+    "¡Hola! Me llamo Javi y mi apellido es Ruiz.",
+    "Javi",
+    "Hi! My name's Javi and my surname is Ruiz."
+   ],
+   [
+    "Soy de Valencia, pero vivo en Madrid, en un piso con mi novia.",
+    "Javi",
+    "I'm from Valencia, but I live in Madrid, in a flat with my girlfriend."
+   ],
+   [
+    "Soy camarero y tengo veintiocho años.",
+    "Javi",
+    "I'm a waiter and I'm 28."
+   ],
+   [
+    "Aprendo inglés porque trabajo con turistas.",
+    "Javi",
+    "I'm learning English because I work with tourists."
+   ],
+   [
+    "Pues… escucho música en inglés y leo un poco.",
+    "Javi",
+    "Well… I listen to music in English and I read a little."
+   ],
+   [
+    "Bueno, ¿y tú? ¿Quién eres?",
+    "Javi",
+    "Right, and you? Who are you?"
+   ]
+  ]
+ ]
+];
+const synth = window.speechSynthesis;
+let voice = null;
+function pickVoice(){
+  if(!synth) return;
+  const vs = synth.getVoices();
+  voice = vs.find(v=>v.lang==="es-ES") || vs.find(v=>v.lang && v.lang.startsWith("es")) || null;
+  document.getElementById("warn").textContent = !vs.length ? "" :
+    (voice ? (voice.lang==="es-ES" ? "" : "No Spain voice found; using " + voice.lang + ".") : "No Spanish voice installed on this device.");
+}
+function say(text){
+  if(!synth) { document.getElementById("warn").textContent = "Audio isn't supported in this browser."; return Promise.resolve(); }
+  return new Promise(res=>{
+    const u = new SpeechSynthesisUtterance(text.replace(/[«»]/g,""));
+    u.lang = "es-ES"; if(voice) u.voice = voice;
+    u.rate = document.getElementById("slow").checked ? 0.6 : 0.9;
+    u.onend = res; u.onerror = res; synth.speak(u);
+  });
+}
+const root = document.getElementById("decks");
+decks.forEach(([title, cards])=>{
+  const h = document.createElement("h2"); h.textContent = title; root.appendChild(h);
+  cards.forEach(([es, sl, en])=>{
+    const d = document.createElement("div"); d.className = "card";
+    const b = document.createElement("button"); b.className = "play"; b.textContent = "▶"; b.setAttribute("aria-label","Play " + es);
+    b.onclick = ()=>{ synth && synth.cancel(); say(es); };
+    const e = document.createElement("div"); e.className = "es"; e.textContent = es;
+    const m = document.createElement("div"); m.className = "meta"; m.innerHTML = "<span></span> · <span class='en'></span>";
+    m.children[0].textContent = sl; m.children[1].textContent = en;
+    d.append(b, e, m); root.appendChild(d);
+  });
+});
+document.getElementById("hide").onchange = e => document.body.classList.toggle("hide-en", e.target.checked);
+document.getElementById("all").onclick = async ()=>{
+  if(!synth) return; synth.cancel();
+  for(const [, cards] of decks) for(const [es] of cards){ await say(es); await new Promise(r=>setTimeout(r, 2500)); }
+};
+pickVoice(); if(synth) synth.onvoiceschanged = pickVoice;
+</script>
+</body>
+</html>

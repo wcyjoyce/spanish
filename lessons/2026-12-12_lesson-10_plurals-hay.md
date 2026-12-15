@@ -96,10 +96,21 @@ Deck: [2026-12-12_plurals-hay](../flashcards/2026-12-12_plurals-hay.md)
 
 ---
 
-## Session notes _(filled in after the lesson)_
-- **Done:** ☐
+## Session notes _(from the dashboard lesson, Mon 14 Dec 2026, 31 min)_
+- **Done:** ✅
 - **Wins 🎉:**
+  - Made plurals with -s and -es and switched the articles to *los, las, unos, unas*
+  - Used *hay, no hay* and *¿Hay…?* accurately
+  - Ran the flat-viewing role-play and said you wanted the room
+  - Wrote a room description with *hay*, *no hay*, plurals and *pero*, fixing sentences quickly
+  - Asked great questions about *para*, *querer* and *parecer/gustar*
 - **Mistakes and corrections:**
-- **Role-play rating:**
-- **Learner feedback:** Liked: · Improve: · Rating: _/5
-- **Carry-over to next lesson:**
+  - *los hotels* → **los hoteles** (ends in a consonant, so -es)
+  - *las habitciones* → **las habitaciones** (a missing a: ha-bi-ta-cio-nes)
+  - *¿hay hotel?* → **¿Hay un hotel?** (a singular countable noun needs *un/una*)
+  - *no hay silla (no chairs)* → **No hay sillas.** ('any chairs' is plural)
+  - *me quiero* → **Quiero la habitación.** (*me quiero* = I love myself)
+  - *una por comer y una por trabajar* → **una para comer y otra para trabajar** (*para* before a verb = in order to; *otra* = another)
+- **Role-play rating:** 4/5 (tutor's rating)
+- **Learner feedback:** Liked: (none given) · Improve: 1) A section on the pronouns that come after *para* (*mí, ti, sí*). 2) When a new verb appears, always show the verb itself (e.g. *quiero* → *querer*). · Rating: (none given)
+- **Carry-over to next lesson:** Pronouns after *para* (*para mí, para ti*); show the infinitive with every new verb form; *parecer* and *gustar* were only met as set phrases and need a proper lesson later.

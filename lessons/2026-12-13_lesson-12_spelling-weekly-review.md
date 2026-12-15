@@ -82,11 +82,22 @@ Deck: [2026-12-13_spelling-review](../flashcards/2026-12-13_spelling-review.md)
 
 ---
 
-## Session notes _(filled in after the lesson)_
-- **Done:** ☐
+## Session notes _(from the dashboard lesson, Tue 15 Dec 2026, 26 min)_
+- **Done:** ✅
 - **Wins 🎉:**
+  - Said all the letter names in order, including *eñe, erre, uve doble, i griega*
+  - Spelled your name and built a full email address with *arroba* and *punto*
+  - Built *Mi amigo y yo vivimos en Madrid y trabajamos en un hotel* on your own
+  - Gym role-play: name, spelling, phone number, monthly price, and caught the surprise price
+  - Asked for the price to be repeated in Spanish without help
 - **Mistakes and corrections:**
-- **Role-play rating:**
-- **Learner feedback:** Liked: · Improve: · Rating: _/5
-- **Patterns flagged (3+ repeats):**
-- **Carry-over to Week 3:**
+  - *cuatro y siete (47)* → **cuarenta y siete** (40 = *cuarenta*)
+  - *el móbil* → **el móvil** (spelled with v)
+  - *Mi y mi amigo… trabajáis* → **Mi amigo y yo… trabajamos** (*yo* goes last; *trabajáis* is *vosotros*)
+  - *vivmos* → **vivimos** (keep the i before -mos)
+  - *ingles / Mas / adios* → **inglés · Más · adiós** (the accent marks the stressed syllable)
+  - *quieras dos cafés* → **Quería dos cafés, por favor** (*quería* is the polite form)
+  - *hota / ota* → **jota** (the letter J is called *jota*)
+- **Role-play rating:** 5/5 (tutor's rating)
+- **Learner feedback:** Liked: (none given) · Improve: Never explain or translate known words, only brand-new ones · Rating: (none given)
+- **Carry-over to next lesson:** Accents (*más, inglés, adiós, móvil*); keep *nosotros* and *vosotros* apart. Homework: spell name, street and email aloud; write 6 sentences about your week.
