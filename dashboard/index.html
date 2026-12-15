@@ -200,6 +200,8 @@ details.phase summary .t{font-weight:600}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px}
 .item{display:flex;flex-direction:column;gap:8px;min-height:150px;text-decoration:none;text-align:left;cursor:pointer}
 .item .top{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.item .top .num{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+.item .top .pill{flex:none;white-space:nowrap}
 .item h3{font-size:1rem;margin:0;letter-spacing:-.01em}
 .item p{margin:0;font-size:.84rem;color:var(--ink-2)}
 .agenda{margin:0;padding-left:18px;font-size:.82rem;color:var(--ink-2);display:grid;gap:3px}
@@ -348,6 +350,13 @@ footer{margin-top:40px;color:var(--ink-3);font-size:.8rem;text-align:center}
 .saved-bar:hover{border-color:var(--ink-3)}
 .saved-bar .star{color:var(--warn);font-size:1.2rem}
 .saved-bar .btn{margin-left:auto}
+.verb-bar .star{color:inherit}
+.verb-bar .vb-txt{min-width:0}
+.verb-bar .vb-desc::before{content:" · "}
+.saved-bar .btn{flex:none;white-space:nowrap}
+.fc .fc-inf{font-size:2rem}
+.fc-forms{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 18px;width:100%;max-width:420px;margin:4px auto 2px;text-align:left}
+.fc-forms .vf{font-size:1rem}
 .fc .q{font-size:1.35rem;font-weight:600;letter-spacing:-.01em}
 .fc .a{font-size:1.6rem;font-weight:700}
 .fc .s{color:var(--ink-3)}
@@ -381,6 +390,27 @@ footer{margin-top:40px;color:var(--ink-3);font-size:.8rem;text-align:center}
   .big{font-size:2.2rem}
   .tl-seg{padding:0 6px;font-size:.7rem}
   .tl-pin span{display:none}
+}
+/* phones and small tablets: one full-width column (kept last so it beats the wide-layout rules) */
+@media (max-width:960px){
+  .lv,.wrap.wide .lv,.lv.side-open,.wrap.wide .lv.side-open{grid-template-columns:minmax(0,1fr);gap:12px}
+  .lv>*{min-width:0}
+  .wrap.wide{padding-left:12px;padding-right:12px}
+}
+@media (max-width:600px){
+  .lv-top{position:static;gap:8px;padding:8px 0 10px;margin-bottom:10px}
+  .lv-top h1{order:-1;flex:1 0 100%;font-size:1.02rem;line-height:1.3;margin:0}
+  .lv-top .timer{margin-left:auto}
+  .lv-tabs{margin-bottom:10px}
+  .chat{height:calc(100dvh - 140px);min-height:380px}
+  .doc{padding:16px 14px}
+  .phr{padding:10px 12px}
+  .chat-h{padding:10px 12px}
+  .msgs{padding:12px}
+}
+@media (max-width:600px){
+  .verb-bar .vb-txt{display:flex;flex-direction:column;gap:2px}
+  .verb-bar .vb-desc::before{content:none}
 }
 </style>
 </head>
@@ -551,6 +581,7 @@ function route(){
   if (location.hash === "#/vocab") return renderVocabPage();
   if (location.hash === "#/bookmarks") return renderBookmarks();
   if (location.hash === "#/deck/saved") return renderDeck("saved");
+  if (location.hash === "#/deck/verbs") return renderDeck("verbs");
   const m = location.hash.match(/^#\/(lesson|deck)\/(\d+)(?:\/s\/([\w-]+)|\/(\d+))?/);
   $("app").classList.toggle("wide", !!(m && m[1] === "lesson"));
   if (m && m[1] === "lesson") return renderLesson(+m[2], m[3]);
@@ -643,8 +674,10 @@ function renderDashboard(){
 
   app.append(h("section",{}, h("h2",{},"Lessons"),
     h("div",{class:"grid", id:"lessons"})));
-  const saved = savedCards();
+  const saved = savedCards(), verbs = verbsMet();
   app.append(h("section",{}, h("h2",{},"Flashcards"),
+    verbs.length ? h("button",{class:"card saved-bar verb-bar", onclick: () => go("#/deck/verbs")},
+      h("span",{class:"star"}, "🧩"), h("span",{class:"vb-txt"}, h("b",{}, "All verbs"), h("span",{class:"small muted vb-desc"}, "a new random mix every time")), h("span",{class:"btn sm"}, "Practise ▸")) : null,
     saved.length ? h("button",{class:"card saved-bar", onclick: () => go("#/deck/saved")},
       h("span",{class:"star"}, "★"), h("span",{}, h("b",{}, "Bookmarked cards"), h("span",{class:"small muted"}, ` · ${saved.length} card${saved.length === 1 ? "" : "s"}`)), h("span",{class:"btn sm"}, "Practise ▸")) : null,
     h("div",{class:"grid", id:"decks"})));
@@ -793,8 +826,8 @@ function renderLessonCards(S){
     if (l.deck.length) subDecks(l).forEach((d, k) => {
       const open = deckOpen(l), practised = deckStatus(l, d).rated > 0, many = subDecks(l).length > 1;
       const badge = !open ? lockEl() : practised ? h("span",{class:"pill ok", html:CHECK + " Practised"}) : h("span",{class:"pill new"}, "New");
-      const fk = [h("div",{class:"top"}, h("span",{class:"num"}, many ? `LECCIÓN ${l.n} · DECK ${k+1}` : `LECCIÓN ${l.n}`), badge),
-        h("h3",{}, deckName(l, d)), h("p",{}, `${d.count} cards`),
+      const fk = [h("div",{class:"top"}, h("span",{class:"num"}, `LECCIÓN ${l.n}`), badge),
+        h("h3",{}, deckName(l, d)), h("p",{}, many ? `Deck ${k+1} of ${subDecks(l).length} · ${d.count} cards` : `${d.count} cards`),
         h("div",{class:"foot"}, open ? h("span",{class:"btn"}, practised ? "Practise again ▸" : "Start ▸") : h("span",{}, `Start Lección ${l.n} to unlock`))];
       F.append(open ? h("button",{class:"card item deck-item", "data-open":"1", onclick: () => go(`#/deck/${l.n}/${k+1}`)}, ...fk) : h("div",{class:"card item deck-item locked", "aria-disabled":"true"}, ...fk));
     });
@@ -936,6 +969,29 @@ function toggleCardMark(key){
   const list = [...cardMarks]; store.set("es-card-marks", JSON.stringify(list));
   if (cardMarksRef) cardMarksRef.set({cards: list, updatedAt: new Date().toISOString()}).catch(() => {});
 }
+// ---- always-on verb deck: every verb met so far, a fresh weighted-random mix each time ----
+function verbsMet(){
+  const open = new Set(lessonsState().filter(deckOpen).map(l => l.n));
+  const seen = new Set(), out = [];
+  (D.vocabulary || []).forEach(c => c.items.forEach(it => {
+    if (!it.forms || it.forms.length !== 6 || (it.lesson && !open.has(it.lesson)) || seen.has(it.es)) return;
+    seen.add(it.es); out.push(it);
+  }));
+  return out;
+}
+const VERB_ROUND = 12;
+function verbStats(){ try { return JSON.parse(store.get("es-verb-stats") || "{}") || {}; } catch(e) { return {}; } }
+function verbRound(){
+  const st = verbStats(), now = Date.now(), all = verbsMet();
+  // weight: never practised or long ago = high; missed / shaky = higher; just got right = low
+  const w = v => { const x = st[v.es]; if (!x) return 16;
+    const days = Math.min(14, (now - (x.t || 0)) / 86400000);
+    return 1 + days + (x.r === "bad" ? 6 : x.r === "mid" ? 3 : 0); };
+  const pool = all.map(v => ({v, k: Math.pow(Math.random(), 1 / w(v))})); // weighted random order
+  pool.sort((a, b) => b.k - a.k);
+  return pool.slice(0, Math.min(VERB_ROUND, pool.length)).map(({v}) => ({front: v.es, back: v.en, sounds: v.sounds, forms: v.forms, say: v.es, _verb: true, lesson: v.lesson}));
+}
+function rateVerb(es, r){ const st = verbStats(); st[es] = {t: Date.now(), r}; store.set("es-verb-stats", JSON.stringify(st)); }
 function savedCards(){ // bookmarked cards from unlocked decks, in deck order
   const out = [];
   lessonsState().filter(deckOpen).forEach(l => l.deck.forEach(c => { if (cardMarks.has(cardKey(l.n, c))) out.push({...c, _n: l.n}); }));
@@ -1361,11 +1417,12 @@ ${talk.map(m => (m.role === "user" ? "LEARNER: " : "TUTOR: ") + m.content).join(
 let deckKeys = null;
 function renderDeck(n, k){
   const S = stateNow();
-  const isSaved = n === "saved";
+  const isVerbs = n === "verbs", isSaved = n === "saved" || isVerbs;
   const lesson = isSaved ? null : S.lessons.find(x => x.n === n);
   if (!isSaved && (!lesson || !deckOpen(lesson) || !lesson.deck.length)) { go("#/"); return; }
   const sd = isSaved ? null : (subDecks(lesson)[(k || 1) - 1] || subDecks(lesson)[0]), off = sd ? sd.start : 0;
-  const l = isSaved ? {n: "saved", deck: savedCards(), deckTitle: "★ Bookmarked cards", done: true}
+  const l = isVerbs ? {n: "verbs", deck: verbRound(), deckTitle: "🧩 All verbs", done: true}
+    : isSaved ? {n: "saved", deck: savedCards(), deckTitle: "★ Bookmarked cards", done: true}
     : {n, deck: lesson.deck.slice(off, off + sd.count), deckTitle: deckName(lesson, sd)};
   if (!l.deck.length) { go("#/"); return; }
   busy = true;
@@ -1378,7 +1435,7 @@ function renderDeck(n, k){
   app.append(h("div",{class:"lv-top"}, backBtn(), titleEl, themeBtn()));
   const setDeck = (cards, g) => { l.deck = cards; gen = g; Object.keys(results).forEach(k => delete results[k]);
     if (!g) baseDeck.forEach((c, j) => { if (allRes[off + j]) results[j] = allRes[off + j]; });
-    titleEl.textContent = g ? `${baseTitle} · ✨ New cards` + (g > 1 ? ` (${g})` : "") : baseTitle; i = 0; flipped = false; draw(); animIn(wrap, "tab-in"); };
+    titleEl.textContent = (g && !isVerbs) ? `${baseTitle} · ✨ New cards` + (g > 1 ? ` (${g})` : "") : baseTitle; i = 0; flipped = false; draw(); animIn(wrap, "tab-in"); };
   // extra practice: ask Claude for fresh cards on the same topic, using only taught words
   async function generate(btn){
     const label = btn.textContent; btn.disabled = true; btn.textContent = "Writing new cards…";
@@ -1411,6 +1468,7 @@ Reply with JSON only: {"cards":[{"front":"","back":"","sounds":"","context":""}]
   }
   const wrap = h("div",{class:"fc-wrap"}); app.append(wrap);
   const rate = k => {
+    if (isVerbs) rateVerb(l.deck[i].front, k);
     results[i] = k; if (!gen) allRes[off + i] = k; i++; flipped = false; draw();
     if (db && !isSaved && !gen) { clearTimeout(saveT); saveT = setTimeout(() => db.doc("cards/d" + n).set({n, results: allRes, reviewedAt: new Date().toISOString()}).catch(()=>{}), 600); }
   };
@@ -1419,6 +1477,14 @@ Reply with JSON only: {"cards":[{"front":"","back":"","sounds":"","context":""}]
     const dots = h("div",{class:"dots"}, l.deck.map((c,j) => h("i",{class:(results[j] || "") + (j === i ? " cur" : "")})));
     if (i >= l.deck.length) {
       const v = Object.values(results), ok = v.filter(x => x === "ok").length, mid = v.filter(x => x === "mid").length, bad = v.filter(x => x === "bad").length;
+      if (isVerbs) { // never "done": offer a fresh mix
+        wrap.append(dots, h("div",{class:"card fc", style:"cursor:default"}, h("div",{style:"font-size:2rem"},"🧩"), h("div",{class:"q"}, "¡Muy bien! Round finished"),
+          h("div",{class:"s"}, `✅ ${ok} known · 🟡 ${mid} shaky · ❌ ${bad} missed`),
+          h("div",{class:"small muted"}, "Missed and shaky verbs, and ones you haven't seen for a while, come up more often."),
+          h("div",{style:"display:flex;gap:8px;margin-top:8px;flex-wrap:wrap;justify-content:center"},
+            h("button",{class:"btn", onclick: () => setDeck(verbRound(), 0)}, "🔀 New mix"))));
+        return;
+      }
       wrap.append(dots, h("div",{class:"card fc", style:"cursor:default"}, h("div",{style:"font-size:2rem"},"🎉"), h("div",{class:"q"}, gen ? "¡Muy bien! New cards finished" : isSaved ? "¡Muy bien! Bookmarked cards done" : "¡Muy bien! Deck finished"),
         h("div",{class:"s"}, `✅ ${ok} known · 🟡 ${mid} shaky · ❌ ${bad} missed`),
         h("div",{style:"display:flex;gap:8px;margin-top:8px;flex-wrap:wrap;justify-content:center"},
@@ -1430,9 +1496,15 @@ Reply with JSON only: {"cards":[{"front":"","back":"","sounds":"","context":""}]
     }
     const c = l.deck[i];
     const key = cardKey(isSaved ? c._n : l.n, c), on = cardMarks.has(key);
-    const star = c._gen ? null : h("button",{class:"fc-mark" + (on ? " on" : ""), "aria-pressed": String(on), title: on ? "Remove bookmark" : "Bookmark this card", "aria-label": on ? "Remove bookmark" : "Bookmark this card",
+    const star = (c._gen || c._verb) ? null : h("button",{class:"fc-mark" + (on ? " on" : ""), "aria-pressed": String(on), title: on ? "Remove bookmark" : "Bookmark this card", "aria-label": on ? "Remove bookmark" : "Bookmark this card",
       onclick: e => { e.stopPropagation(); toggleCardMark(key); draw(); }}, on ? "★" : "☆");
-    const face = flipped
+    const face = c._verb
+      ? (flipped
+        ? [h("div",{class:"a"}, c.front), h("div",{class:"small muted"}, c.back + (c.lesson ? ` · Lección ${c.lesson}` : "")),
+           h("div",{class:"fc-forms"}, c.forms.map((f, j) => h("button",{class:"vf", title:"Play " + f, onclick: e => { e.stopPropagation(); say(f); }}, h("i",{}, VF_WHO[j]), f))),
+           h("span",{class:"btn ghost", role:"button", onclick: e => { e.stopPropagation(); sayAll(c.forms); }}, "▶ Hear all six")]
+        : [h("div",{class:"small muted"}, `Verb ${i+1} of ${l.deck.length}`), h("div",{class:"q fc-inf"}, c.front), h("div",{class:"small muted"}, "Say what it means and all six forms out loud, then tap to check")])
+      : flipped
       ? [h("div",{class:"small muted"}, c.front), h("div",{class:"a"}, c.back), c.sounds ? h("div",{class:"s"}, c.sounds) : null, c.context ? h("div",{class:"c"}, c.context) : null,
          c.say ? h("span",{class:"btn ghost", role:"button", onclick: e => { e.stopPropagation(); say(c.say); }}, "▶ Listen") : null]
       : [h("div",{class:"small muted"}, `Card ${i+1} of ${l.deck.length}` + (isSaved ? ` · Deck ${c._n}` : "")), h("div",{class:"q"}, c.front), h("div",{class:"small muted"}, "Say the answer out loud, then tap to check")];
