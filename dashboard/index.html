@@ -693,7 +693,7 @@ function renderDashboard(){
     }}, v === "days" ? "Time spent" : "Lessons covered")));
   app.append(h("section",{}, h("h2",{},"Learning heatmap ", h("span",{class:"sub"}, !S.practice.length ? "· days fill in as you finish lessons" : "")),
     h("div",{class:"card"},
-      h("div",{class:"hm-head"}, viewSeg, h("span",{class:"small muted"}, `${fmt(D.planStart)} – ${fmt(D.planEnd,{day:"numeric",month:"short",year:"numeric"})}`)),
+      h("div",{class:"hm-head"}, viewSeg, h("span",{class:"small muted"}, `${fmt(D.planStart,{day:"numeric",month:"short",year:"numeric"})} – ${fmt(D.planEnd,{day:"numeric",month:"short",year:"numeric"})}`)),
       h("div",{class:"hm-stats", id:"hm-stats"}), h("div",{class:"hm-scroll"}, h("div",{class:"hm-wrap", id:"hm"})), h("div",{class:"legend", id:"legend"}))));
   renderHeatmap(S);
 
