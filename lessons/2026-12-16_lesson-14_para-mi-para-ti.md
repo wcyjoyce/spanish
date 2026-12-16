@@ -83,10 +83,21 @@ Deck: [2026-12-16_para-mi](../flashcards/2026-12-16_para-mi.md)
 
 ---
 
-## Session notes _(filled in after the lesson)_
-- **Done:** ☐
+## Session notes _(from the dashboard lesson, Wed 16 Dec 2026, 22 min)_
+- **Done:** ✅
 - **Wins 🎉:**
+  - Ordered *Para mí, un café con leche* with the person first
+  - Used *conmigo* and *contigo* correctly in drills and the role-play
+  - Built *Juntos, por favor. Pagan conmigo.* on your own
+  - Finished the café role-play from ordering to goodbye
 - **Mistakes and corrections:**
-- **Role-play rating:**
-- **Learner feedback:** Liked: · Improve: · Rating: _/5
-- **Carry-over to next lesson:**
+  - *para mi* → **para mí** (after *para*, *mí* has an accent (*mi* = my))
+  - *¿Para tí?* → **¿Y para ti?** (*ti* never has an accent)
+  - *¿Come conmigo? (to a friend)* → **¿Comes conmigo?** (tú form ends in -s)
+  - *El café es por mí* → **El café es para mí.** ("for" someone = *para*)
+  - *¿Me cobro? (to the waiter)* → **¿Me cobras?** (*cobro* is the yo form)
+  - *una cerveza pequeña* → **una caña** (Spain's word for a small draught beer)
+  - *¡Adios! / cańa* → **¡Adiós! · caña** (accent on ó; ñ)
+- **Role-play rating:** 4/5 (tutor's rating)
+- **Learner feedback:** Liked: (none given) · Improve: (none given) · Rating: (none given)
+- **Carry-over to next lesson:** The accent on *mí*, *para* vs *por*, and asking the waiter *¿Me cobras?*. Next: question words.

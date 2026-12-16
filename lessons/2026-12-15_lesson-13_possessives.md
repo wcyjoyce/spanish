@@ -90,10 +90,20 @@ Deck: [2026-12-15_possessives](../flashcards/2026-12-15_possessives.md)
 
 ---
 
-## Session notes _(filled in after the lesson)_
-- **Done:** ☐
+## Session notes _(from the dashboard lesson, Wed 16 Dec 2026, 27 min)_
+- **Done:** ✅
 - **Wins 🎉:**
+  - Used *su apellido* and *su número* correctly without hints
+  - Built the possessive sentences mostly on your own
+  - Matched possessives to the noun: *nuestro piso, nuestra casa, nuestras llaves*
+  - Fixed your own letter-name spelling after a hint
 - **Mistakes and corrections:**
-- **Role-play rating:**
-- **Learner feedback:** Liked: · Improve: · Rating: _/5
-- **Carry-over to next lesson:**
+  - *nuestros piso / nuestros casa* → **nuestro piso · nuestra casa** (the possessive matches the thing: one masculine / one feminine)
+  - *vuestros cuadernos (for 'our')* → **nuestros cuadernos** (*vuestro* = your (*vosotros*); our = *nuestr-*)
+  - *nuestro piso estamos en el centro* → **Nuestro piso está en el centro.** (the verb matches the thing (*piso*), not the owner)
+  - *nuestros llaves* → **nuestras llaves** (*llaves* is feminine)
+  - *oobeh dobleh… hay* → **uve doble · ge** (Spanish letter names)
+  - *el nombre de mi amiga es Mei (again)* → **Su nombre es Mei.** (once she's known, *su* is shorter)
+- **Role-play rating:** 4/5 (tutor's rating)
+- **Learner feedback:** Liked: (none given) · Improve: (none given) · Rating: (none given)
+- **Carry-over to next lesson:** Possessive agreement (*nuestro/a/os/as*) and keeping the verb matched to the thing, not the owner.

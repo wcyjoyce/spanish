@@ -111,10 +111,16 @@ def render_md(text):
                 m2 = re.match(r"^\*\*([^*]{1,30}):\*\*\s*(.+)$", x)
                 if not m2:
                     return _inline(x)
-                spoken = re.sub(r"\([^)]*\)", "", strip_md(m2[2])).strip()
-                btn = f'<button class="say" data-say="{_html.escape(spoken, quote=True)}" aria-label="Play">▶</button> ' if spoken else ""
                 tr = f' <button class="tr-btn" data-tr aria-label="Show English">EN</button><span class="tr">{_html.escape(en)}</span>' if en else ""
-                return btn + _inline(x) + tr
+                label = x[:len(x) - len(m2[2])]
+                # one ▶ per sentence, so a single sentence can be replayed on its own
+                parts = [p for p in re.split(r"(?<=[.!?…])\s+(?=[¿¡\"*_(]*[A-ZÁÉÍÓÚÑ¿¡])", m2[2].strip()) if p.strip()]
+                html_parts = []
+                for part in parts:
+                    spoken = re.sub(r"\([^)]*\)", "", strip_md(part)).strip()
+                    btn = f'<button class="say" data-say="{_html.escape(spoken, quote=True)}" aria-label="Play">▶</button> ' if spoken else ""
+                    html_parts.append(btn + _inline(part))
+                return _inline(label) + " ".join(html_parts) + tr
             out.append("<blockquote>" + "<br>".join(_bq(x) for x in buf if x) + "</blockquote>")
             continue
         if re.match(r"^([-*]|\d+\.)\s", s):
