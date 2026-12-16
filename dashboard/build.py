@@ -115,6 +115,17 @@ def render_md(text):
                 label = x[:len(x) - len(m2[2])]
                 # one ▶ per sentence, so a single sentence can be replayed on its own
                 parts = [p for p in re.split(r"(?<=[.!?…])\s+(?=[¿¡\"*_(]*[A-ZÁÉÍÓÚÑ¿¡])", m2[2].strip()) if p.strip()]
+                if len(strip_md(m2[2]).split()) <= 8:  # short lines (e.g. ¡Hola! ¿Qué tal?) keep a single ▶
+                    parts = [m2[2].strip()]
+                merged = []  # a tiny sentence (Sí. / ¡Hola!) rides along with its neighbour
+                for part in parts:
+                    if merged and len(strip_md(merged[-1]).split()) <= 2:
+                        merged[-1] += " " + part
+                    else:
+                        merged.append(part)
+                if len(merged) > 1 and len(strip_md(merged[-1]).split()) <= 2:
+                    merged[-2] += " " + merged.pop()
+                parts = merged
                 html_parts = []
                 for part in parts:
                     spoken = re.sub(r"\([^)]*\)", "", strip_md(part)).strip()
