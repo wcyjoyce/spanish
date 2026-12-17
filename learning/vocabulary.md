@@ -318,7 +318,18 @@ _Every question word has an accent and goes first, with the verb straight after 
 | el enfermero / la enfermera | ehl ehn-fehr-MEH-roh / lah ehn-fehr-MEH-rah | nurse | 16 |
 | el camarero / la camarera | ehl kah-mah-REH-roh / lah kah-mah-REH-rah | waiter / waitress | 16 |
 | el ingeniero / la ingeniera | ehl een-heh-NYEH-roh / lah een-heh-NYEH-rah | engineer | 16 |
+| el cocinero / la cocinera | ehl koh-thee-NEH-roh / lah koh-thee-NEH-rah | cook, chef | 16 |
+| el abogado / la abogada | ehl ah-boh-GAH-doh / lah ah-boh-GAH-dah | lawyer | 16 |
+| el funcionario / la funcionaria | ehl foon-thyoh-NAH-ryoh / lah foon-thyoh-NAH-ryah | civil servant | 16 |
+| el dependiente / la dependienta | ehl deh-pehn-DYEHN-teh / lah deh-pehn-DYEHN-tah | shop assistant | 16 |
 | el hospital | ehl ohs-pee-TAHL | hospital | 16 |
+| el restaurante | ehl rehs-tow-RAHN-teh | restaurant | 16 |
+| la oficina | lah oh-fee-THEE-nah | office | 16 |
+| el colegio | ehl koh-LEH-hyoh | school (for children) | 16 |
+| la universidad | lah oo-nee-behr-see-DAHD | university | 16 |
+| la tienda | lah TYEHN-dah | shop | 16 |
+| Estoy en paro | ehs-TOY ehn PAH-roh | I'm out of work | 16 |
+| Estoy jubilado / jubilada | ehs-TOY hoo-bee-LAH-doh / -dah | I'm retired | 16 |
 
 ## 📦 Other words met
 | Spanish | Sounds like | English | Lesson |

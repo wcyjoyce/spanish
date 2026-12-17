@@ -45,11 +45,11 @@ Answer out loud first, then type:
 4. "Are you having lunch with me tomorrow?" (to a friend)
 5. Ask a friend: who? when? why? (one question each, about anything)
 6. Fix the accents: *Por que estudias? Porque trabajo en un hotel. Cuando lees?*
-7. "I'm 34 and I'm a teacher." (choose he or she)
+7. "I'm 34, I'm a cook and I work in a restaurant." (choose he or she) Then name 5 more jobs from Lesson 16, both forms.
 8. Ask an older stranger what they do (*usted*). (Don't ask their age!)
 9. "We read books and listen to music in Spanish."
 10. "What do you all (*vosotros*) drink?"
-<details><summary>Answers</summary>1. mis llaves · nuestro piso · su perro · vuestros cuadernos 2. su número / el número de Mei 3. Para mí, un café con leche; para ella, agua; y para ellos, dos cañas. 4. ¿Comes conmigo mañana? 5. e.g. ¿Quién es Marta? ¿Cuándo estudias? ¿Por qué aprendes español? 6. ¿Por qué estudias? Porque trabajo en un hotel. ¿Cuándo lees? 7. Tengo treinta y cuatro años y soy profesor / profesora. 8. ¿A qué se dedica? 9. Leemos libros y escuchamos música en español. 10. ¿Qué bebéis?</details>
+<details><summary>Answers</summary>1. mis llaves · nuestro piso · su perro · vuestros cuadernos 2. su número / el número de Mei 3. Para mí, un café con leche; para ella, agua; y para ellos, dos cañas. 4. ¿Comes conmigo mañana? 5. e.g. ¿Quién es Marta? ¿Cuándo estudias? ¿Por qué aprendes español? 6. ¿Por qué estudias? Porque trabajo en un hotel. ¿Cuándo lees? 7. Tengo treinta y cuatro años, soy cocinero / cocinera y trabajo en un restaurante. Then e.g. médico/médica, enfermero/enfermera, abogado/abogada, profesor/profesora, dependiente/dependienta. 8. ¿A qué se dedica? 9. Leemos libros y escuchamos música en español. 10. ¿Qué bebéis?</details>
 
 ### 3. 🎭 Big role-play: your first Spanish class (6 exchanges)
 > *Scene:* It's your first class at a language school in Madrid. I'm the teacher (older, so *usted* from you; I use *tú* with you). Introduce yourself for one minute: everything in "Your minute" above. Then answer my follow-up questions. Stuck? Say **"help"**, or use *pues…* to think.
@@ -61,7 +61,7 @@ Answer out loud first, then type:
 | *mi, tu, su, nuestro, vuestro* (+ plurals) | 13 | |
 | *para mí, para ti, conmigo, contigo* | 14 | |
 | *quién, cuándo, por qué / porque* + question accents | 15 | |
-| Age with *tener*, jobs with *ser* | 16 | |
+| The 10 jobs and where people work; jobs with *ser*, age with *tener* | 16 | |
 | *escuchar, leer, aprender, beber* | 17 | |
 | 1-minute self-introduction | 18 | |
 

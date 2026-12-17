@@ -45,6 +45,7 @@ _Possible trip to Spain or a Spanish-speaking country in Q2 2027: tentative, not
 - **After a lesson:** no list of wins. If I've studied less than my daily goal (~1 hr focused), tell me to keep going; if I've passed it, tell me I'm on a roll and nudge me to take a break (added 4 Dec 2026).
 - **Teach before use.** Never use a grammar item in a lesson before it has been taught: e.g. possessives (*mi, tu, su…*) come before lessons that use them (added 15 Dec 2026, from Lesson 8 feedback).
 - **Always show the infinitive.** Whenever a new verb form appears (*quiero, doy*), show the verb itself next to it (*quiero* → *querer*) (added 15 Dec 2026, from Lesson 10 feedback).
+- **New category = structured set first.** When a lesson brings in a new category (e.g. jobs), give it a dedicated section with the 10 most common items, grouped by pattern, before the role-play, so I've met the words before I need them. No ad-hoc words just for the role-play (added 17 Dec 2026, from Lesson 16 feedback).
 - **Smaller lessons.** One main grammar topic per lesson. Numbers get a lesson of their own rather than being added on top of grammar (added 7 Dec, from Lesson 6 feedback).
 
 ## Focus topics
@@ -74,6 +75,7 @@ None provided yet. Tutor to suggest; save any added under `resources/`.
 - 
 
 ## Change log
+- 2026-12-17: Lesson 16 feedback: a new vocabulary category (e.g. jobs) gets its own structured section (10 most common items, grouped by pattern) before the role-play.
 - 2026-12-15: Lessons 8–12 feedback: teach grammar before using it (possessives first); always show the infinitive with a new verb form; pronouns after *para* (*mí, ti*) added to Week 3. Lessons now stay at least 2 ahead, synced automatically.
 - 2026-12-15: Translation and breakdown rules: "new" means new to the course; English prompts for known words in exercises; word-by-word breakdown of brand-new phrases; no comments on known words in feedback.
 - 2026-12-07: Lesson 6 feedback: smaller lessons, with numbers taught in a separate lesson from new grammar. Lesson timer now counts active minutes only (pauses after 5 idle minutes).
