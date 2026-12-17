@@ -90,10 +90,21 @@ Deck: [2026-12-17_question-words](../flashcards/2026-12-17_question-words.md)
 
 ---
 
-## Session notes _(filled in after the lesson)_
-- **Done:** ☐
+## Session notes _(from the dashboard lesson, Thu 17 Dec 2026, 24 min)_
+- **Done:** ✅
 - **Wins 🎉:**
+  - *quién, cuándo, por qué* typed with accents and ¿
+  - Built questions with the question word first: *¿Quién es Ana? ¿Cuándo estudias? ¿Dónde vives?*
+  - Answered *¿por qué?* with *porque* and a real reason
+  - Went beyond the lesson in the role-play: *quiero visitar España*, *¿Por qué quieres un café con leche?*
 - **Mistakes and corrections:**
-- **Role-play rating:**
-- **Learner feedback:** Liked: · Improve: · Rating: _/5
-- **Carry-over to next lesson:**
+  - *¿cuántos llaves tienes?* → **¿Cuántas llaves tienes?** (*llaves* is feminine)
+  - *¿Cuánto bolis tienes?* → **¿Cuántos bolis tienes?** (plural masculine → *cuántos*)
+  - *¿dondé vives?* → **¿Dónde vives?** (stress on DÓN-)
+  - *¿quién es tu profesora español?* → **¿Quién es tu profesor de español?** (*profesor de español* = teacher of Spanish)
+  - *¿Cuántos amigos tiene / tiened? (to a friend)* → **¿Cuántos amigos tienes?** (tú ends in -s)
+  - *¿quién es mi profesor? (asking about theirs)* → **¿Quién es tu profesor?** (*tu* = your)
+  - *¿Dónde es la biblioteca?* → **¿Dónde está la biblioteca?** (location uses *estar*)
+- **Role-play rating:** 4/5 (tutor's rating)
+- **Learner feedback:** Liked: (none given) · Improve: (none given) · Rating: (none given)
+- **Carry-over to next lesson:** *cuántos / cuántas* agreement, tú endings (-s), *de* in *profesor de español*, *estar* for location (Week 6 will cover it properly).

@@ -109,39 +109,51 @@ _The possessive matches the thing owned, not the owner: one thing → *mi*, more
 | el número de ella | ehl NOO-meh-roh deh EH-yah | her number (*de* + person makes *su* clear) | 13 |
 
 ## 🧩 Verbs
-_Each verb with all six forms, in this order: yo · tú · él/ella/usted · nosotros/as · vosotros/as · ellos/ellas/ustedes. The ending tells you who: -o, -s, (none), -mos, -is, -n._
+_Each verb with all six forms: yo · tú · él/ella/usted on the left, nosotros/as · vosotros/as · ellos/ellas/ustedes on the right. Each verb sits in its most useful group, with a small tag for any other group it fits._
 
 ### Regular verbs
-_Follow the ending pattern exactly: drop -ar / -er / -ir and add the endings._
+_Drop -ar / -er / -ir and add the same endings every time: -o, -s, (none), -mos, -is, -n._
 
-| Spanish | Sounds like | English | Forms | Lesson |
-|---|---|---|---|---|
-| hablar | ah-BLAR | to speak | hablo · hablas · habla · hablamos · habláis · hablan | 5 |
-| trabajar | trah-bah-HAR | to work | trabajo · trabajas · trabaja · trabajamos · trabajáis · trabajan | 5 |
-| estudiar | ehs-too-DYAR | to study | estudio · estudias · estudia · estudiamos · estudiáis · estudian | 5 |
-| llamarse | yah-MAR-seh | to be called (lit. to call oneself) | me llamo · te llamas · se llama · nos llamamos · os llamáis · se llaman | 6 |
-| cobrar | koh-BRAR | to charge | cobro · cobras · cobra · cobramos · cobráis · cobran | 6 |
-| comer | koh-MEHR | to eat, to have lunch | como · comes · come · comemos · coméis · comen | 8 |
-| vivir | bee-BEER | to live | vivo · vives · vive · vivimos · vivís · viven | 8 |
-| escribir | ehs-kree-BEER | to write | escribo · escribes · escribe · escribimos · escribís · escriben | 8 |
-| gustar | goos-TAR | to like (lit. to please; Week 9) | me gusta · te gusta · le gusta · nos gusta · os gusta · les gusta | 4 |
-| dedicarse | deh-dee-KAR-seh | to do for a living | me dedico · te dedicas · se dedica · nos dedicamos · os dedicáis · se dedican | 16 |
-| escuchar | ehs-koo-CHAR | to listen (to) | escucho · escuchas · escucha · escuchamos · escucháis · escuchan | 17 |
-| leer | leh-EHR | to read | leo · lees · lee · leemos · leéis · leen | 17 |
-| aprender | ah-pren-DEHR | to learn | aprendo · aprendes · aprende · aprendemos · aprendéis · aprenden | 17 |
-| beber | beh-BEHR | to drink | bebo · bebes · bebe · bebemos · bebéis · beben | 17 |
+| Spanish | Sounds like | English | Forms | Also | Lesson |
+|---|---|---|---|---|---|
+| hablar | ah-BLAR | to speak | hablo · hablas · habla · hablamos · habláis · hablan |  | 5 |
+| trabajar | trah-bah-HAR | to work | trabajo · trabajas · trabaja · trabajamos · trabajáis · trabajan |  | 5 |
+| estudiar | ehs-too-DYAR | to study | estudio · estudias · estudia · estudiamos · estudiáis · estudian |  | 5 |
+| cobrar | koh-BRAR | to charge | cobro · cobras · cobra · cobramos · cobráis · cobran |  | 6 |
+| comer | koh-MEHR | to eat, to have lunch | como · comes · come · comemos · coméis · comen |  | 8 |
+| vivir | bee-BEER | to live | vivo · vives · vive · vivimos · vivís · viven |  | 8 |
+| escribir | ehs-kree-BEER | to write | escribo · escribes · escribe · escribimos · escribís · escriben |  | 8 |
+| escuchar | ehs-koo-CHAR | to listen (to) | escucho · escuchas · escucha · escuchamos · escucháis · escuchan |  | 17 |
+| leer | leh-EHR | to read | leo · lees · lee · leemos · leéis · leen |  | 17 |
+| aprender | ah-pren-DEHR | to learn | aprendo · aprendes · aprende · aprendemos · aprendéis · aprenden |  | 17 |
+| beber | beh-BEHR | to drink | bebo · bebes · bebe · bebemos · bebéis · beben |  | 17 |
 
 ### Irregular verbs
-_The stem or the whole form changes, so learn these ones by heart. *Hay* (from *haber*) never changes._
+_The stem or the yo form changes (*tengo, quiero, soy*), so learn all six forms by heart._
 
-| Spanish | Sounds like | English | Forms | Lesson |
-|---|---|---|---|---|
-| ser | sehr | to be (identity, origin) | soy · eres · es · somos · sois · son | 3 |
-| tener | teh-NEHR | to have | tengo · tienes · tiene · tenemos · tenéis · tienen | 7 |
-| querer | keh-REHR | to want (*quería* = I'd like, polite) | quiero · quieres · quiere · queremos · queréis · quieren | 11 |
-| dar | dar | to give (*¿Me das…?* = can I have…?) | doy · das · da · damos · dais · dan | 9 |
-| estar | ehs-TAR | to be (location, how you are; Week 4) | estoy · estás · está · estamos · estáis · están | 4 |
-| hay / no hay | eye / noh eye | there is, there are / there isn't, there aren't (never changes) | | 10 |
+| Spanish | Sounds like | English | Forms | Also | Lesson |
+|---|---|---|---|---|---|
+| ser | sehr | to be (identity, origin) | soy · eres · es · somos · sois · son |  | 3 |
+| estar | ehs-TAR | to be (location, how you are) | estoy · estás · está · estamos · estáis · están |  | 4 |
+| tener | teh-NEHR | to have | tengo · tienes · tiene · tenemos · tenéis · tienen |  | 7 |
+| querer | keh-REHR | to want (*quería* = I'd like, polite) | quiero · quieres · quiere · queremos · queréis · quieren |  | 11 |
+| dar | dar | to give (*¿Me das…?* = can I have…?) | doy · das · da · damos · dais · dan |  | 9 |
+
+### Reflexive verbs
+_A small word before the verb matches the person (*me, te, se, nos, os, se*): *me llamo, te dedicas*._
+
+| Spanish | Sounds like | English | Forms | Also | Lesson |
+|---|---|---|---|---|---|
+| llamarse | yah-MAR-seh | to be called (lit. to call oneself) | me llamo · te llamas · se llama · nos llamamos · os llamáis · se llaman | regular | 6 |
+| dedicarse | deh-dee-KAR-seh | to do for a living | me dedico · te dedicas · se dedica · nos dedicamos · os dedicáis · se dedican | regular | 16 |
+
+### Fixed-form verbs
+_The verb itself barely changes: *hay* never changes, and with *gustar* only the small word changes (*me gusta, te gusta*)._
+
+| Spanish | Sounds like | English | Forms | Also | Lesson |
+|---|---|---|---|---|---|
+| hay / no hay | eye / noh eye | there is, there are / there isn't, there aren't (never changes) |  | irregular (from *haber*) | 10 |
+| gustar | goos-TAR | to like (lit. to please) | me gusta · te gusta · le gusta · nos gusta · os gusta · les gusta | regular | 4 |
 
 ## 🎯 Small words before the verb
 _Who receives the action. They go right before the verb: *¿Me cobras?* = Will you charge me?_

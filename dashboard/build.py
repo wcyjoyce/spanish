@@ -301,11 +301,15 @@ for block in re.split(r"^## ", read("learning/vocabulary.md"), flags=re.M)[1:]:
     head = block.splitlines()[0].strip()
     note = re.search(r"^_(.+)_\s*$", block, re.M)
     items = []
+    group_notes = {}
     # optional "### Sub-group" headings split a category (e.g. regular / irregular verbs)
     parts = re.split(r"^### ", block, flags=re.M)
     chunks = [("", parts[0])] + [(x.splitlines()[0].strip(), x) for x in parts[1:]]
     for group, chunk in chunks:
         rows = [l for l in chunk.splitlines() if l.startswith("|") and not re.match(r"^\|\s*:?-", l)]
+        gnote = re.search(r"^_(.+)_\s*$", chunk, re.M)
+        if group and gnote:
+            group_notes[strip_md(group)] = strip_md(gnote[1])
         if not rows:
             continue
         hdr = [c.strip().lower() for c in rows[0].strip("|").split("|")]
@@ -322,10 +326,11 @@ for block in re.split(r"^## ", read("learning/vocabulary.md"), flags=re.M)[1:]:
                 forms = [f.strip() for f in get("forms").split("·") if f.strip()]
                 items.append({"es": es, "en": get("english"), "say": es, "sounds": get("sounds"), "lesson": lesson, **({"forms": forms} if forms else {}),
                               **({"group": strip_md(group)} if group else {}),
+                              **({"tag": get("also")} if get("also") else {}),
                               "status": "solid" if "solid" in st else "shaky" if "shaky" in st else ""})
     if not items:
         continue
-    vocabulary.append({"cat": head, "note": strip_md(note[1]) if note and not note[1].startswith("Everything") else "", "items": items})
+    vocabulary.append({"cat": head, "note": strip_md(note[1]) if note and not note[1].startswith("Everything") else "", "items": items, **({"groupNotes": group_notes} if group_notes else {})})
 
 # language profiles (one per learner-profile file; more can be added later)
 FLAGS = {"spanish": ("es", "Español", "🇪🇸", "¡Hola")}

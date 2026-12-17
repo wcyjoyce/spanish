@@ -89,10 +89,22 @@ Deck: [2026-12-18_age-jobs](../flashcards/2026-12-18_age-jobs.md)
 
 ---
 
-## Session notes _(filled in after the lesson)_
-- **Done:** ☐
+## Session notes _(from the dashboard lesson, Thu 17 Dec 2026, 28 min)_
+- **Done:** ✅
 - **Wins 🎉:**
+  - *tengo* for age and *ser* + job with no *un/una*
+  - *me llamo, te dedicas* used correctly
+  - Switched job forms: *enfermero/enfermera, profesor/profesora*
+  - Plurals agreed: *son ingenieros, tienen*
+  - Used *Estoy en paro* and *Es un secreto* naturally in the role-play
 - **Mistakes and corrections:**
-- **Role-play rating:**
-- **Learner feedback:** Liked: · Improve: · Rating: _/5
-- **Carry-over to next lesson:**
+  - *Es una médica.* → **Es médica.** (no *una* before a job)
+  - *Soy desempleadas.* → **Soy desempleada.** (one person → singular)
+  - *Tengo trienta y cuatro* → **Tengo treinta y cuatro** (trein-ta)
+  - *Tiene treinta y cuatro años (about yourself)* → **Tengo treinta y cuatro años.** (yo = *tengo*)
+  - *¿Cuándos años tiene?* → **¿Cuántos años tiene?** (*cuántos* = how many; *cuándo* = when)
+  - *Mi amigas* → **Mis amigas** (plural thing → *mis*)
+  - *Cuàntos años tienes?* → **¿Cuántos años tienes?** (the accent slants up (á) and ¿ opens)
+- **Role-play rating:** 4/5 (tutor's rating)
+- **Learner feedback:** Liked: (none given) · Improve: (none given) · Rating: (none given)
+- **Carry-over to next lesson:** Agreement (*un/una*, *mi/mis*), *tengo* vs *tiene*, *cuántos* vs *cuándo*.
