@@ -161,10 +161,10 @@ section > h2 .sub{font-size:.85rem;font-weight:400;color:var(--ink-3)}
 .vc-legend span{display:inline-flex;gap:6px;align-items:center}
 .big{font-size:2.6rem;font-weight:700;letter-spacing:-.03em;line-height:1}
 .muted{color:var(--ink-3)} .small{font-size:.85rem}
-.ladder{display:grid;grid-template-columns:repeat(5,1fr);gap:4px;margin:18px 0 8px}
+.ladder{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;margin:18px 0 8px}
 .ladder div{height:8px;border-radius:4px;background:var(--h0);position:relative;overflow:hidden}
 .ladder div span{position:absolute;inset:0;background:var(--ink);transform-origin:left}
-.ladder-l{display:grid;grid-template-columns:repeat(5,1fr);gap:4px;font-size:.72rem;color:var(--ink-3)}
+.ladder-l{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;font-size:.72rem;color:var(--ink-3)}
 .stats{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px}
 .stats.three{grid-template-columns:repeat(3,minmax(0,1fr))}
 .stat b{display:block;font-size:1.25rem;letter-spacing:-.01em}
@@ -688,14 +688,16 @@ window.addEventListener("hashchange", () => { busy = false; stopTimer(); route()
 const go = hash => { if (location.hash === hash) { busy = false; route(); } else location.hash = hash; };
 
 /* ---------- CEFR + streaks ---------- */
-const CEFR = [["Pre-A1",0],["A1",90],["A2",190],["B1",375],["B2",550]];
+const CEFR = [["Pre-A1",0],["A1",90],["A2",190],["B1",375],["B2",550],["C1",800],["C2",1100]];
 const CEFR_INFO = {
   "Pre-A1": "You're just starting. You can use memorised words and set phrases (greetings, please and thank you, your name and where you're from) and recognise familiar words, but you can't yet build your own sentences freely. A1 starts at around 90 hours.",
   "A1": "Beginner. You can introduce yourself, ask and answer simple personal questions, and handle very basic exchanges if people speak slowly and clearly.",
   "A2": "Elementary. You can handle routine tasks like shopping, ordering, directions and transport, talk about your background and daily life, and use the past tense simply.",
   "B1": "Intermediate. You can handle most situations while travelling, chat about familiar topics, tell stories and give opinions, and read straightforward texts and news on familiar topics.",
-  "B2": "Upper intermediate. You can talk with native speakers fluently and spontaneously, follow most TV and films, and read articles and books with little difficulty."};
-const CEFR_SHORT = {"Pre-A1":"memorised words and phrases", "A1":"simple introductions and questions", "A2":"everyday tasks and simple past", "B1":"travel, stories, opinions, news", "B2":"fluent conversation and media"};
+  "B2": "Upper intermediate. You can talk with native speakers fluently and spontaneously, follow most TV and films, and read articles and books with little difficulty.",
+  "C1": "Advanced. You can express yourself fluently and precisely on almost any topic, understand long and complex texts, films and TV without effort, and pick up implicit meaning and humour.",
+  "C2": "Mastery. You understand virtually everything you hear or read and can express yourself spontaneously and very precisely, with the fine shades of meaning a native speaker uses."};
+const CEFR_SHORT = {"Pre-A1":"memorised words and phrases", "A1":"simple introductions and questions", "A2":"everyday tasks and simple past", "B1":"travel, stories, opinions, news", "B2":"fluent conversation and media", "C1":"complex topics, effortless media", "C2":"near-native mastery"};
 function cefr(hours){
   let i = 0; while (i < CEFR.length-1 && hours >= CEFR[i+1][1]) i++;
   const cur = CEFR[i], nxt = CEFR[i+1];
