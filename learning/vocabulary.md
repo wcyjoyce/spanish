@@ -80,7 +80,11 @@ _27 letters plus the letter pairs. Spanish spelling is phonetic: learn these and
 | Encantado / Encantada | en-kahn-TAH-doh / -dah | Nice to meet you (said by a man / a woman) | 3 |
 | ¿Y tú? | ee TOO | And you? | 3 |
 | dos besos | dohs BEH-sohs | two cheek kisses (the Spanish greeting) | 3 |
-
+| ¿A qué te dedicas? / ¿A qué se dedica? | ah keh teh deh-DEE-kahs / seh deh-DEE-kah | What do you do? (informal / formal) | 16 |
+| ¿Cuántos años tienes? | KWAHN-tohs AH-nyohs TYEH-nehs | How old are you? | 16 |
+| Tengo… años | TEN-goh… AH-nyohs | I'm… (years old) | 16 |
+| el año | ehl AH-nyoh | year | 16 |
+| Es un secreto | ehs oon seh-KREH-toh | It's a secret | 16 |
 ## 👥 Pronouns
 | Spanish | Sounds like | English | Lesson |
 |---|---|---|---|
@@ -247,7 +251,6 @@ _Who receives the action. They go right before the verb: *¿Me cobras?* = Will y
 | ¡Marchando! | mar-CHAHN-doh | Coming right up! (waiters say it) | 6 |
 | la oferta | lah oh-FEHR-tah | special offer, deal | 6 |
 | Para mí, un café con leche | PAH-rah mee, oon kah-FEH kohn LEH-cheh | For me, a white coffee | 14 |
-| el café con leche | ehl kah-FEH kohn LEH-cheh | white coffee | 14 |
 
 ## 💬 Small talk
 | Spanish | Sounds like | English | Lesson |
@@ -258,7 +261,6 @@ _Who receives the action. They go right before the verb: *¿Me cobras?* = Will y
 | ¡Qué bien! | keh BYEHN | How nice! | 5 |
 | ¿Dónde trabajas? | DOHN-deh trah-BAH-hahs | Where do you work? | 5 |
 | los idiomas | lohs ee-DYOH-mahs | languages | 5 |
-| el / la estudiante | ehl / lah ehs-too-DYAHN-teh | student | 5 |
 | el intercambio | ehl een-tehr-KAHM-byoh | language exchange | 5 |
 | ¿Dónde vives? / ¿Dónde vive? | DOHN-deh BEE-behs / BEE-beh | Where do you live? (informal / formal) | 8 |
 | Vivo en… | BEE-boh ehn | I live in… | 8 |
@@ -305,14 +307,12 @@ _Every question word has an accent and goes first, with the verb straight after 
 | ¿por qué? | por KEH | why? | 15 |
 | porque | POR-keh | because | 15 |
 
-## 💼 Jobs and age
+## 👔 Professions
+_Jobs follow the masculine/feminine endings: -o → -a, -or → -ora; most -e words stay the same (*el/la estudiante*)._
+
+### Jobs
 | Spanish | Sounds like | English | Lesson |
 |---|---|---|---|
-| ¿A qué te dedicas? / ¿A qué se dedica? | ah keh teh deh-DEE-kahs / seh deh-DEE-kah | What do you do? (informal / formal) | 16 |
-| ¿Cuántos años tienes? | KWAHN-tohs AH-nyohs TYEH-nehs | How old are you? | 16 |
-| Tengo… años | TEN-goh… AH-nyohs | I'm… (years old) | 16 |
-| el año | ehl AH-nyoh | year | 16 |
-| Es un secreto | ehs oon seh-KREH-toh | It's a secret | 16 |
 | el profesor / la profesora | ehl proh-feh-SOR / lah proh-feh-SOH-rah | teacher | 16 |
 | el médico / la médica | ehl MEH-dee-koh / lah MEH-dee-kah | doctor | 16 |
 | el enfermero / la enfermera | ehl ehn-fehr-MEH-roh / lah ehn-fehr-MEH-rah | nurse | 16 |
@@ -322,51 +322,72 @@ _Every question word has an accent and goes first, with the verb straight after 
 | el abogado / la abogada | ehl ah-boh-GAH-doh / lah ah-boh-GAH-dah | lawyer | 16 |
 | el funcionario / la funcionaria | ehl foon-thyoh-NAH-ryoh / lah foon-thyoh-NAH-ryah | civil servant | 16 |
 | el dependiente / la dependienta | ehl deh-pehn-DYEHN-teh / lah deh-pehn-DYEHN-tah | shop assistant | 16 |
+| el / la estudiante | ehl / lah ehs-too-DYAHN-teh | student | 5 |
+
+### Where people work
+| Spanish | Sounds like | English | Lesson |
+|---|---|---|---|
 | el hospital | ehl ohs-pee-TAHL | hospital | 16 |
 | el restaurante | ehl rehs-tow-RAHN-teh | restaurant | 16 |
 | la oficina | lah oh-fee-THEE-nah | office | 16 |
 | el colegio | ehl koh-LEH-hyoh | school (for children) | 16 |
 | la universidad | lah oo-nee-behr-see-DAHD | university | 16 |
 | la tienda | lah TYEHN-dah | shop | 16 |
+
+### Not working
+| Spanish | Sounds like | English | Lesson |
+|---|---|---|---|
 | Estoy en paro | ehs-TOY ehn PAH-roh | I'm out of work | 16 |
 | Estoy jubilado / jubilada | ehs-TOY hoo-bee-LAH-doh / -dah | I'm retired | 16 |
 
+## 🍽️ Food and drink
+| Spanish | Sounds like | English | Lesson |
+|---|---|---|---|
+| la cerveza | lah thehr-BEH-thah | beer | 1 |
+| una caña | OO-nah KAH-nyah | a small draught beer | 4 |
+| el café | ehl kah-FEH | coffee / café | 2 |
+| la leche | lah LEH-cheh | milk | 7 |
+| el agua | ehl AH-gwah | water | 4 |
+| la botella de agua | lah boh-TEH-yah deh AH-gwah | bottle of water | 11 |
+| el jamón | ehl hah-MOHN | ham | 1 |
+| el queso | ehl KEH-soh | cheese | 2 |
+| el tomate | ehl toh-MAH-teh | tomato | 2 |
+| la paella | lah pah-EH-yah | paella | 1 |
+| una barra | OO-nah BAH-rrah | a baguette | 2 |
+| ¿Qué te pongo? | keh teh POHN-goh | What can I get you? | 2 |
+| el café con leche | ehl kah-FEH kohn LEH-cheh | white coffee | 14 |
+
+## 👨‍👩‍👧 Family and relationships
+| Spanish | Sounds like | English | Lesson |
+|---|---|---|---|
+| mis amigos · mi amiga | mees ah-MEE-gohs · mee ah-MEE-gah | my friends · my friend (female) | 5 |
+| mi novia / mi novio | mee NOH-byah / NOH-byoh | my girlfriend / my boyfriend | 8 |
+| el chico / la chica | ehl CHEE-koh / lah CHEE-kah | boy, guy / girl | 7 |
+| la gente | lah HEN-teh | people | 2 |
+| el / la turista | ehl / lah too-REES-tah | tourist | 18 |
+
 ## 📦 Other words met
+_Words that don't have a topic yet. When a few share a topic, they move into a category of their own._
+
 | Spanish | Sounds like | English | Lesson |
 |---|---|---|---|
 | la habitación | lah ah-bee-tah-THYOHN | the room | 1 |
 | la casa | lah KAH-sah | the house | 1 |
 | la mesa | lah MEH-sah | the table | 1 |
-| la cerveza | lah thehr-BEH-thah | beer | 1 |
-| el jamón | ehl hah-MOHN | ham | 1 |
-| la paella | lah pah-EH-yah | paella | 1 |
 | España | ehs-PAH-nyah | Spain | 1 |
 | pero | PEH-roh | but | 1 |
 | el perro | ehl PEH-rroh | the dog | 1 |
-| el queso | ehl KEH-soh | cheese | 2 |
 | el zapato | ehl thah-PAH-toh | shoe | 2 |
-| el tomate | ehl toh-MAH-teh | tomato | 2 |
-| la gente | lah HEN-teh | people | 2 |
-| el café | ehl kah-FEH | coffee / café | 2 |
 | el hotel | ehl oh-TEHL | hotel | 2 |
 | la ciudad | lah thyoo-DAHD | city | 2 |
 | el teléfono | ehl teh-LEH-foh-noh | phone | 2 |
-| una barra | OO-nah BAH-rrah | a baguette | 2 |
-| ¿Qué te pongo? | keh teh POHN-goh | What can I get you? | 2 |
 | español | ehs-pah-NYOHL | Spanish | 4 |
-| una caña | OO-nah KAH-nyah | a small draught beer | 4 |
 | la información | lah een-for-mah-THYOHN | information (-ción = feminine) | 7 |
-| la leche | lah LEH-cheh | milk | 7 |
-| el chico / la chica | ehl CHEE-koh / lah CHEE-kah | boy, guy / girl | 7 |
-| el agua | ehl AH-gwah | water | 4 |
 | inglés · francés · cantonés · chino | een-GLEHS · frahn-THEHS · kahn-toh-NEHS · CHEE-noh | English · French · Cantonese · Chinese (lowercase in Spanish) | 5 |
-| mis amigos · mi amiga | mees ah-MEE-gohs · mee ah-MEE-gah | my friends · my friend (female) | 5 |
 | el día | ehl DEE-ah | day (masculine, despite the -a) | 7 |
-| mi novia / mi novio | mee NOH-byah / NOH-byoh | my girlfriend / my boyfriend | 8 |
 | el piso | ehl PEE-soh | flat (Spain) | 8 |
 | tarde | TAR-deh | late | 8 |
 | lo siento | loh SYEHN-toh | sorry | 11 |
-| la botella de agua | lah boh-TEH-yah deh AH-gwah | bottle of water | 11 |
 | el nombre | ehl NOHM-breh | first name | 13 |
 | el apellido | ehl ah-peh-YEE-doh | surname | 13 |
 | la dirección | lah dee-rek-THYOHN | address | 13 |
@@ -379,4 +400,3 @@ _Every question word has an accent and goes first, with the verb straight after 
 | el libro | ehl LEE-broh | book | 17 |
 | el metro | ehl MEH-troh | metro, underground | 17 |
 | mucho / mucha | MOO-choh / MOO-chah | a lot of, lots of | 17 |
-| el / la turista | ehl / lah too-REES-tah | tourist | 18 |
