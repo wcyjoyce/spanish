@@ -82,10 +82,25 @@ Deck: [2026-12-19_more-verbs](../flashcards/2026-12-19_more-verbs.md)
 
 ---
 
-## Session notes _(filled in after the lesson)_
-- **Done:** ☐
+## Session notes _(from the dashboard lesson, Sat 19 Dec 2026, 30 min)_
+- **Done:** ✅ 2026-12-19 (30 min, in the dashboard)
 - **Wins 🎉:**
+  - Typed Ana's lines from memory, with every -ar and -er ending right
+  - Fixed their own spelling (*escucho, leemos, leéis, leen*) after one retry
+  - Built their own questions with the opening ¿: *¿Qué bebes cuando estudias?*, *¿Por qué no escuchas podcasts?*
+  - A full sentence with no help: *Cuando estudio, bebo café con leche y no escucho nada.*
+  - Spotted that *cuando* wasn't new (it came with *¿cuándo?* in Lesson 15)
 - **Mistakes and corrections:**
-- **Role-play rating:**
-- **Learner feedback:** Liked: · Improve: · Rating: _/5
-- **Carry-over to next lesson:**
+  - *eschucho* → **escucho** (es-cu-cho: no h)
+  - *lememos / léis / lemen* → **leemos / leéis / leen** (*leer* keeps both e's: le- + ending)
+  - *estudio en la tarde* → **Estudio por la tarde** (times of day take *por*)
+  - *No eschucho algo* → **No escucho nada** (after *no*, use *nada*)
+  - *¿Cuánto aprendes inglés?* → **¿Cómo aprendes inglés?** (*cómo* = how; *cuánto* = how much)
+  - *Comó* → **Cómo** (stress on the first syllable)
+  - *lees libros* (about yourself) → **Leo libros** (yo form)
+  - *por la días* → **por el día** (*día* is masculine)
+  - *Bebo libros* → **Leo libros** (*beber* is for drinks)
+  - *¿cómo aprendas?* → **¿Cómo aprendes?** (-er verb: tú ends in -es)
+- **Role-play rating:** 4/5 (tutor's rating)
+- **Learner feedback:** Liked: (none given) · Improve: (none given) · Rating: (none given)
+- **Carry-over to next lesson:** *por* (not *en*) with times of day; -es vs -as endings for -er and -ar verbs; accents on *cómo/cuándo*; the spelling *escucho*.

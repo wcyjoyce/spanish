@@ -91,7 +91,7 @@ _v3 (3 Dec 2026): from Week 2 the syllabus follows a general course, the way a r
 | 1 | 1–6 Dec | **Sounds of Spain and first phrases** · 📚 [lessons + flashcards](#10-lesson--flashcard-index) | The full alphabet and letter pairs; 3 stress rules and written accents; *ser* (yo/tú/usted); **subject pronouns** (all persons, formal vs informal) | Greetings, politeness, *me llamo…, soy de…*, rescue phrases | 🔁 |
 | 2 | 7–13 Dec | **Sentences, verbs and numbers** · 📚 [lessons + flashcards](#10-lesson--flashcard-index) | Sentence rules (word order, *no*, questions); verb endings for every pronoun (-ar, -er, -ir); full *ser*, *tener*, *querer*; *me, te, le, se* before the verb; noun gender, *el/la/un/una*, plurals; *hay* | Numbers 0–100, paying (*¿me cobras?*), everyday objects, shop phrases, phone numbers, spelling | 🔁 |
 | 3 | 14–20 Dec | **All about me** · 📚 [lessons + flashcards](#10-lesson--flashcard-index) | Possessives (*mi, tu, su, nuestro, vuestro*); pronouns after *para* / *con* (*para mí, conmigo*); question words (*quién, cuándo, por qué*); *tener* for age, *ser* + job; more regular verbs (*escuchar, leer, aprender, beber*) | Name and address, ordering for a group, jobs, age, how you learn, a 1-minute self-introduction | 🔁 |
-| 4 | 21–27 Dec | **Light week 🎄 (≈ 5 h): family and people** | Adjective agreement; possessives with family (*mi madre, nuestros padres*); *ser* vs *estar*, introduction | Family, describing people, Christmas in Spain (*Nochebuena, Reyes*) | 🔁 |
+| 4 | 21–27 Dec | **Light week 🎄 (≈ 5 h): family and people** · 📚 [lessons + flashcards](#10-lesson--flashcard-index) | Adjective agreement; possessives with family (*mi madre, nuestros padres*); *ser* vs *estar*, introduction | Family, describing people, Christmas in Spain (*Nochebuena, Reyes*) | 🔁 |
 | 5 | 28 Dec – 3 Jan | **Light week, consolidation (≈ 5 h)** | Review everything so far | Recycle Weeks 1–4 | ✅ CP1, 📊 |
 
 ### Phase 2: Everyday life, A1 → A2 (W6–W18)
@@ -187,6 +187,7 @@ Tell me which ones you adopt and I'll save them to `resources/`:
     - Phase 3 extended to W26; Phase 4 reordered around the priorities.
     - Tentative Q2 2027 trip noted (not a target).
   - 2026-12-02: Week 1 lessons and flashcards built and linked in section 10.
+  - 2026-12-19: Week 4 built (Lessons 19–22, a light Christmas week): family, describing people, *ser* vs *estar*, Christmas in Spain. Each new category gets a structured set (up to 10 items, grouped by pattern) before the role-play, from Lesson 16 feedback; no new words just for a role-play; English only for words new to the course.
   - 2026-12-15: Week 3 built (Lessons 13–18) with Lessons 8–12 feedback: possessives moved up from Week 4 and taught first, before lessons use them; pronouns after *para* / *con* (*mí, ti, conmigo, contigo*) added; the infinitive is shown next to every new verb form. *parecer* joins *gustar* in Week 9. Lessons are now kept at least 2 ahead by the `sync` skill.
   - 2026-12-10: Lessons 8–10 split into five smaller lessons, one main topic each, from Lesson 6 feedback: 8 *-er/-ir* verbs (*comer, vivir, escribir*), 9 numbers 21–100, phone numbers and prices, 10 plurals and *hay*, 11 *querer* and shopping, 12 spelling and Week 2 review.
   - 2026-12-04: Week 2 rewritten after reviewing Lesson 5: sentence structure comes first. Lesson 5 now teaches the sentence rules and verb endings for every pronoun (why *tú* forms end in -s and *usted* drops it); Lesson 6 explains *me, te, le, se* before the verb (*¿me cobras? / ¿te cobro?*, *llamarse*); -er/-ir verbs join Lesson 8. Every new verb is listed with all six forms. Numbers, gender, plurals and *hay* kept, in a new order. Week 2 renamed *Sentences, verbs and numbers*; Week 3 grammar adjusted.
@@ -238,3 +239,14 @@ _Starts Tue 15 Dec (Mon 14 finished Week 2). Possessives come first, from Lesson
 | Fri 18 Dec | Role-play | [Lección 16: Tengo 30 años: age and jobs](../lessons/2026-12-18_lesson-16_age-and-jobs.md) | [age-jobs](../flashcards/2026-12-18_age-jobs.md) | Age with *tener*, *ser* + job (no *un/una*), *¿A qué te dedicas?*, 5 jobs | 1 concept + 5 jobs |
 | Sat 19 Dec | New verbs | [Lección 17: Leer, aprender, beber, escuchar](../lessons/2026-12-19_lesson-17_more-regular-verbs.md) | [more-verbs](../flashcards/2026-12-19_more-verbs.md) | 4 regular verbs, reading "How Ana learns" | 4 verbs + 4 words |
 | Sun 20 Dec (or Mon 21) | 🔁 Weekly review | [Lección 18: All about me in one minute](../lessons/2026-12-20_lesson-18_all-about-me-review.md) | [all-about-me-review](../flashcards/2026-12-20_all-about-me-review.md) | 1-minute self-introduction, Week 3 quiz, first-class role-play, *pues / bueno* | 3 words |
+
+### Week 4 (21–27 Dec): Family and people 🎄
+_Light week: four shorter lessons, with 24–25 Dec off. Each new category (family, adjectives, feelings, Christmas) gets its own structured set before the role-play, from Lesson 16 feedback. Saturday 26 Dec is the review; take it Sun 27 if you'd rather._
+**▶ Audio for the whole week:** [Week 4 audio cards](../flashcards/2026-12-21_week-04_audio.html)
+
+| Date | Day | Lesson | Flashcards | Focus | New items |
+|---|---|---|---|---|---|
+| Mon 21 Dec | New topic | [Lección 19: Mi familia: family members](../lessons/2026-12-21_lesson-19_family.md) | [family](../flashcards/2026-12-21_family.md) | The 10 most common family words; possessives with family; masculine plural for mixed groups | 1 concept + 10 words |
+| Tue 22 Dec | Grammar | [Lección 20: Es alto y simpático: describing people](../lessons/2026-12-22_lesson-20_describing-people.md) | [describing-people](../flashcards/2026-12-22_describing-people.md) | 10 adjectives for people; agreement and position; *ser* + adjective | 1 concept + 10 words |
+| Wed 23 Dec | Speaking | [Lección 21: Ser vs estar](../lessons/2026-12-23_lesson-21_ser-vs-estar.md) | [ser-estar](../flashcards/2026-12-23_ser-estar.md) | 8 words for how you feel; *ser* (what someone is like) vs *estar* (how and where they are now) | 1 concept + 8 words |
+| Sat 26 Dec (or Sun 27) | 🔁 Weekly review | [Lección 22: ¡Feliz Navidad! Christmas and Week 4 review](../lessons/2026-12-26_lesson-22_christmas-week-review.md) | [christmas-review](../flashcards/2026-12-26_christmas-review.md) | Christmas in Spain, *cenar*, reading "Marta's Christmas", Week 4 quiz, *Nochebuena* role-play | 1 verb + 10 words |

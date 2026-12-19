@@ -131,6 +131,7 @@ _Drop -ar / -er / -ir and add the same endings every time: -o, -s, (none), -mos,
 | leer | leh-EHR | to read | leo · lees · lee · leemos · leéis · leen |  | 17 |
 | aprender | ah-pren-DEHR | to learn | aprendo · aprendes · aprende · aprendemos · aprendéis · aprenden |  | 17 |
 | beber | beh-BEHR | to drink | bebo · bebes · bebe · bebemos · bebéis · beben |  | 17 |
+| cenar | theh-NAR | to have dinner | ceno · cenas · cena · cenamos · cenáis · cenan |  | 22 |
 
 ### Irregular verbs
 _The stem or the yo form changes (*tengo, quiero, soy*), so learn all six forms by heart._
@@ -356,15 +357,101 @@ _Jobs follow the masculine/feminine endings: -o → -a, -or → -ora; most -e wo
 | una barra | OO-nah BAH-rrah | a baguette | 2 |
 | ¿Qué te pongo? | keh teh POHN-goh | What can I get you? | 2 |
 | el café con leche | ehl kah-FEH kohn LEH-cheh | white coffee | 14 |
+| la comida | lah koh-MEE-dah | food; lunch | 22 |
 
 ## 👨‍👩‍👧 Family and relationships
+_The masculine plural covers a mixed group: *los padres* = parents, *los hermanos* = brothers and sisters._
+
 | Spanish | Sounds like | English | Lesson |
 |---|---|---|---|
+| el padre / la madre | ehl PAH-dreh / lah MAH-dreh | father / mother | 19 |
+| el hermano / la hermana | ehl ehr-MAH-noh / lah ehr-MAH-nah | brother / sister | 19 |
+| el hijo / la hija | ehl EE-hoh / lah EE-hah | son / daughter | 19 |
+| el abuelo / la abuela | ehl ah-BWEH-loh / lah ah-BWEH-lah | grandfather / grandmother | 19 |
+| el tío / la tía | ehl TEE-oh / lah TEE-ah | uncle / aunt | 19 |
+| el primo / la prima | ehl PREE-moh / lah PREE-mah | cousin | 19 |
+| el marido / la mujer | ehl mah-REE-doh / lah moo-HEHR | husband / wife (*mujer* also = woman) | 19 |
+| la familia | lah fah-MEE-lyah | family | 19 |
+| los padres | lohs PAH-drehs | parents | 19 |
+| mamá / papá | mah-MAH / pah-PAH | mum / dad | 19 |
+| ¿Tienes hermanos? | TYEH-nehs ehr-MAH-nohs | Do you have any brothers or sisters? | 19 |
+| Soy hijo único / hija única | soy EE-hoh OO-nee-koh / EE-hah OO-nee-kah | I'm an only child | 19 |
+| el niño / la niña | ehl NEE-nyoh / lah NEE-nyah | child (boy / girl) | 22 |
 | mis amigos · mi amiga | mees ah-MEE-gohs · mee ah-MEE-gah | my friends · my friend (female) | 5 |
 | mi novia / mi novio | mee NOH-byah / NOH-byoh | my girlfriend / my boyfriend | 8 |
 | el chico / la chica | ehl CHEE-koh / lah CHEE-kah | boy, guy / girl | 7 |
 | la gente | lah HEN-teh | people | 2 |
 | el / la turista | ehl / lah too-REES-tah | tourist | 18 |
+
+## 🕐 Times of day
+_Times of day take *por*: *estudio por la tarde* (not *en la tarde*)._
+
+| Spanish | Sounds like | English | Lesson |
+|---|---|---|---|
+| por la mañana | por lah mah-NYAH-nah | in the morning | 17 |
+| por la tarde | por lah TAR-deh | in the afternoon / evening | 17 |
+| por la noche | por lah NOH-cheh | at night | 17 |
+| a primera hora | ah pree-MEH-rah OH-rah | first thing (in the morning) | 17 |
+| el tiempo | ehl TYEM-poh | time | 17 |
+
+## 🎧 Reading and listening
+| Spanish | Sounds like | English | Lesson |
+|---|---|---|---|
+| la música | lah MOO-see-kah | music | 17 |
+| el libro | ehl LEE-broh | book | 17 |
+| las noticias / la noticia | lahs noh-TEE-thyahs / lah noh-TEE-thyah | the news / a piece of news | 17 |
+| los podcasts | lohs POHD-kahsts | podcasts | 17 |
+
+## 🧑 Describing people
+_Adjectives go after the noun and match it: -o → -a (*alto / alta*), -e and consonants stay the same (*amable, joven*); add -s or -es for plurals. What someone is like uses *ser*._
+
+### Looks and age
+| Spanish | Sounds like | English | Lesson |
+|---|---|---|---|
+| alto / alta | AHL-toh / AHL-tah | tall | 20 |
+| bajo / baja | BAH-hoh / BAH-hah | short | 20 |
+| guapo / guapa | GWAH-poh / GWAH-pah | good-looking | 20 |
+| joven (pl. jóvenes) | HOH-behn (HOH-beh-nehs) | young | 20 |
+| mayor | mah-YOR | elderly (polite); older | 20 |
+
+### Personality
+| Spanish | Sounds like | English | Lesson |
+|---|---|---|---|
+| simpático / simpática | seem-PAH-tee-koh / -kah | nice, friendly | 20 |
+| divertido / divertida | dee-behr-TEE-doh / -dah | fun | 20 |
+| serio / seria | SEH-ryoh / SEH-ryah | serious | 20 |
+| inteligente | een-teh-lee-HEN-teh | clever, intelligent | 20 |
+| amable | ah-MAH-bleh | kind | 20 |
+| ¿Cómo es…? | KOH-moh ehs | What's… like? | 20 |
+
+## 😊 How you feel
+_How someone is right now uses *estar*: *Estoy cansado*, never *soy cansado*._
+
+| Spanish | Sounds like | English | Lesson |
+|---|---|---|---|
+| cansado / cansada | kahn-SAH-doh / -dah | tired | 21 |
+| contento / contenta | kohn-TEN-toh / -tah | happy, pleased | 21 |
+| nervioso / nerviosa | nehr-BYOH-soh / -sah | nervous | 21 |
+| enfermo / enferma | ehn-FEHR-moh / -mah | ill, sick | 21 |
+| ocupado / ocupada | oh-koo-PAH-doh / -dah | busy | 21 |
+| triste | TREES-teh | sad | 21 |
+| mal | mahl | bad, not well | 21 |
+| fatal | fah-TAHL | awful, terrible | 21 |
+| ¡Que te mejores! | keh teh meh-HOH-rehs | Get well soon! | 21 |
+
+## 🎄 Christmas in Spain
+| Spanish | Sounds like | English | Lesson |
+|---|---|---|---|
+| la Navidad | lah nah-bee-DAHD | Christmas | 22 |
+| Nochebuena | noh-cheh-BWEH-nah | Christmas Eve | 21 |
+| Nochevieja | noh-cheh-BYEH-hah | New Year's Eve | 22 |
+| los Reyes Magos | lohs REH-yehs MAH-gohs | the Three Kings; Three Kings' Day (6 Jan) | 22 |
+| el regalo | ehl reh-GAH-loh | present, gift | 22 |
+| el turrón | ehl too-RROHN | turrón (Christmas nougat) | 22 |
+| las uvas | lahs OO-bahs | grapes | 22 |
+| la tradición | lah trah-dee-THYOHN | tradition | 22 |
+| ¡Feliz Navidad! | feh-LEETH nah-bee-DAHD | Merry Christmas! | 22 |
+| ¡Feliz Año Nuevo! | feh-LEETH AH-nyoh NWEH-boh | Happy New Year! | 22 |
 
 ## 📦 Other words met
 _Words that don't have a topic yet. When a few share a topic, they move into a category of their own._
@@ -396,7 +483,17 @@ _Words that don't have a topic yet. When a few share a topic, they move into a c
 | para | PAH-rah | for | 14 |
 | mañana | mah-NYAH-nah | tomorrow | 14 |
 | el sábado | ehl SAH-bah-doh | Saturday | 15 |
-| la música | lah MOO-see-kah | music | 17 |
-| el libro | ehl LEE-broh | book | 17 |
 | el metro | ehl MEH-troh | metro, underground | 17 |
 | mucho / mucha | MOO-choh / MOO-chah | a lot of, lots of | 17 |
+| despacio | dehs-PAH-thyoh | slowly | 17 |
+| no… nada | noh… NAH-dah | (not) anything, nothing | 17 |
+| buena idea | BWEH-nah ee-DEH-ah | good idea | 17 |
+| cuando | KWAHN-doh | when (no accent when it isn't a question) | 15 |
+| solo | SOH-loh | only, just | 19 |
+| hoy | oy | today | 21 |
+| ¡Vaya! | BAH-yah | Oh no! / Oh dear! | 21 |
+| ¿no? | noh | isn't it? / right? (tag at the end) | 21 |
+| conoce a… | koh-NOH-theh ah | he/she is meeting… (from *conocer*) | 21 |
+| siempre | SYEM-preh | always | 22 |
+| en casa de… | ehn KAH-sah deh | at…'s house | 22 |
+| Somos quince | SOH-mohs KEEN-theh | There are fifteen of us | 22 |

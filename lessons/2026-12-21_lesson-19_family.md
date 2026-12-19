@@ -1,0 +1,119 @@
+# Lección 19: Mi familia: Family Members
+
+**Week 4** (Foundations: Family and people, 🎄 light week)
+**Time:** ≈ 40 min focused + 15 min passive listening
+**In short:** the 10 most common family words · *mis padres, nuestra abuela* · *¿Tienes hermanos?*
+**Plan:** [Week 4 in learning/plan.md](../learning/plan.md#10-lesson--flashcard-index) · **Flashcards:** [2026-12-21_family](../flashcards/2026-12-21_family.md) · **▶ Audio:** [Week 4 audio cards](../flashcards/2026-12-21_week-04_audio.html)
+
+---
+
+## A) Agenda
+
+**By the end of today you can:**
+1. Name the **10 most common family members**, male and female
+2. Use the possessives from Lesson 13 with family: *mi madre, mis padres, nuestra abuela, su hermano*
+3. Know that the masculine plural covers a mixed group: *los padres* = parents, *los hermanos* = brothers and sisters
+4. Ask and answer ***¿Tienes hermanos?*** and talk about your family in 4–5 sentences
+
+---
+
+## B) Lesson summary
+
+### 1. In context: Marta's family photo
+Marta shows Javi a photo from home. They're friends, so it's *tú*. Just listen for now: every family word here is in section 2.
+> **Javi:** ¿Quién es? {Who is it?}
+> **Marta:** Es mi madre. Se llama Carmen y tiene sesenta años. {It's my mother. Her name is Carmen and she's 60.}
+> **Javi:** ¿Y él? {And him?}
+> **Marta:** Es mi hermano, Pablo. Es profesor y vive en Valencia con su mujer. {It's my brother, Pablo. He's a teacher and he lives in Valencia with his wife.}
+> **Javi:** ¿Tienes más hermanos? {Do you have any more brothers and sisters?}
+> **Marta:** No, solo un hermano. ¿Y tú? {No, just one brother. And you?}
+> **Javi:** Yo no tengo hermanos. Soy hijo único. {I don't have any brothers or sisters. I'm an only child.}
+
+| Word / phrase | Sounds like | Meaning | Notes |
+|---|---|---|---|
+| **solo** | SOH-loh | only, just | *solo un hermano* = just one brother |
+| **Soy hijo único / hija única** | soy EE-hoh OO-nee-koh / EE-hah OO-nee-kah | I'm an only child (man / woman) | *hijo* - son, *único* - only, so "I'm an only son" = "I'm an only child". *Único* agrees: *hija única* for a woman |
+
+### 2. Family: the 10 most common words
+Family is a whole category, so learn the set before you use it. It follows the -o → -a pattern you know from Lesson 7, with one pair that's different:
+
+**Group 1: -o → -a**
+| He | She | Sounds like | Meaning |
+|---|---|---|---|
+| **el padre** | **la madre** | PAH-dreh / MAH-dreh | father / mother (the exception: -e for both) |
+| **el hermano** | **la hermana** | ehr-MAH-noh / -nah | brother / sister |
+| **el hijo** | **la hija** | EE-hoh / EE-hah | son / daughter |
+| **el abuelo** | **la abuela** | ah-BWEH-loh / -lah | grandfather / grandmother |
+| **el tío** | **la tía** | TEE-oh / TEE-ah | uncle / aunt |
+| **el primo** | **la prima** | PREE-moh / -mah | cousin (male / female) |
+
+**Group 2: two different words**
+| He | She | Sounds like | Meaning |
+|---|---|---|---|
+| **el marido** | **la mujer** | mah-REE-doh / moo-HEHR | husband / wife (*mujer* also means "woman") |
+
+**The whole family:**
+| Word | Sounds like | Meaning |
+|---|---|---|
+| **la familia** | lah fah-MEE-lyah | family |
+| **los padres** | lohs PAH-drehs | parents |
+| **mamá / papá** | mah-MAH / pah-PAH | mum / dad (stress on the end) |
+
+*Novio / novia* (Lesson 8) also belongs here: *mi novio, mi novia*.
+
+### 3. Grammar: one masculine plural for a mixed group
+**Rule:** the masculine plural covers men only **or** a mix of men and women. The feminine plural is only for women.
+| Plural | Means | Example |
+|---|---|---|
+| **los padres** | parents (mother + father) | *Mis padres viven en Sevilla.* |
+| **los hermanos** | brothers, or brothers and sisters | *¿Tienes hermanos?* = Do you have any brothers or sisters? |
+| **los hijos** | sons, or children | *No tengo hijos.* |
+| **los abuelos** | grandparents | *Mis abuelos tienen ochenta años.* |
+| **las hermanas** | sisters only | *Tengo dos hermanas.* |
+
+**With possessives (Lesson 13):** the possessive matches the family member, not you.
+- *mi madre* → ***mis** padres* (plural person → *mis*)
+- *nuestro abuelo* → ***nuestra** abuela* (*nuestro/nuestra* follows the person's gender)
+- *su hermano* = his / her / your (*usted*) / their brother. Unclear? Say ***el hermano de Marta***.
+
+> 💡 **Cantonese and Mandarin anchor:** 哥哥 / 弟弟 / 姐姐 / 妹妹 split siblings by age, and 爺爺 vs 外公 split grandparents by side. Spanish just says ***hermano*** and ***abuelo***. If you need the age, add ***mayor*** (older) or ***menor*** (younger): *mi hermana mayor* (new words, and they're the same for him and her).
+> 💡 **French anchor:** *père, mère, frère*: Spanish *padre, madre* look similar, and *les parents* = ***los padres*** works the same way.
+> 🗣️ **Real Spain vs textbook:** textbooks teach *esposo / esposa*; in Spain people say ***mi marido*** and ***mi mujer***. Adults still call their parents ***mamá*** and ***papá***.
+> 🌍 **Culture:** family is central in Spain, and Christmas is family time: many Spaniards travel home for ***Nochebuena*** (Christmas Eve, Lesson 22).
+
+**Your turn: say it in Spanish.** 1. my parents 2. our grandmother 3. Do you have any brothers or sisters? (a friend) 4. I have two sisters. 5. Her brother is a doctor. 6. I'm an only child (say it as yourself).
+<details><summary>Answers</summary>1. mis padres 2. nuestra abuela 3. ¿Tienes hermanos? 4. Tengo dos hermanas. 5. Su hermano es médico. (or *El hermano de…*) 6. Soy hijo único / Soy hija única.</details>
+
+### 4. Practice set
+**a) Who is it?** I say a family relation in English; you give the Spanish word with *el / la*: your mother's mother · your father's brother · your aunt's daughter · your parents' son (not you) · your mother and father together.
+<details><summary>Answers</summary>la abuela · el tío · la prima · el hermano · los padres</details>
+
+**b) Make it plural.** I say one person; you say the group, with the right possessive: *mi hermano* (brothers and sisters) · *tu abuela* (grandparents) · *nuestro primo* (cousins, mixed) · *su hija* (daughters only).
+<details><summary>Answers</summary>mis hermanos · tus abuelos · nuestros primos · sus hijas</details>
+
+**c) 🎭 Role-play: photos from home** (4–6 exchanges)
+> *Scene:* You show me (a Spanish friend, so *tú*) photos of your family. For each one, say who it is, their name, their age and where they live. Ask me if I have brothers or sisters. Stuck? Say **"help"**.
+> *Surprise:* I ask if you have children. Answer, then ask me the same question.
+
+**d) Writing.** Write 5 sentences about your family: who they are, their names, ages, jobs and where they live.
+
+---
+
+## C) Homework challenges
+1. 🗣️ **Family tree out loud:** draw a simple family tree and name each person out loud with *mi / mis*: *Es mi tía. Son mis abuelos.*
+2. ✍️ **Mi familia:** write 5 sentences about one family member: name, age, job (Lesson 16), where they live, who they live with.
+
+---
+
+## D) Flashcards
+Deck: [2026-12-21_family](../flashcards/2026-12-21_family.md)
+
+---
+
+## Session notes _(filled in after the lesson)_
+- **Done:** ☐
+- **Wins 🎉:**
+- **Mistakes and corrections:**
+- **Role-play rating:**
+- **Learner feedback:** Liked: · Improve: · Rating: _/5
+- **Carry-over to next lesson:**

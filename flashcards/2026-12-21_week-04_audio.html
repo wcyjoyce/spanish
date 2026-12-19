@@ -1,0 +1,538 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Week 4 Audio Cards</title>
+<style>
+  :root { --bg:#faf7f2; --card:#ffffff; --ink:#1f1b16; --muted:#6b6259; --accent:#c2410c; --line:#e7e0d6; }
+  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --bg:#171411; --card:#221e1a; --ink:#f3ede6; --muted:#a89f95; --accent:#fb923c; --line:#3a332c; } }
+  :root[data-theme="dark"] { --bg:#171411; --card:#221e1a; --ink:#f3ede6; --muted:#a89f95; --accent:#fb923c; --line:#3a332c; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  main { max-width:760px; margin:0 auto; padding:24px 16px 48px; }
+  h1 { font-size:1.6rem; margin:0 0 4px; }
+  h2 { font-size:1.05rem; margin:28px 0 10px; color:var(--accent); }
+  .sub { color:var(--muted); margin:0 0 16px; }
+  .bar { display:flex; flex-wrap:wrap; gap:12px; align-items:center; padding:12px; border:1px solid var(--line); border-radius:12px; background:var(--card); }
+  .bar label { display:flex; gap:6px; align-items:center; cursor:pointer; }
+  .warn { color:var(--accent); font-size:.9rem; }
+  .card { display:grid; grid-template-columns:auto 1fr; gap:4px 14px; align-items:center; padding:12px 14px; margin:8px 0; border:1px solid var(--line); border-radius:12px; background:var(--card); }
+  button.play { width:44px; height:44px; border-radius:50%; border:none; background:var(--accent); color:#fff; font-size:1rem; cursor:pointer; grid-row:span 2; }
+  .es { font-weight:600; font-size:1.1rem; }
+  .meta { color:var(--muted); font-size:.92rem; }
+  .hide-en .en { filter:blur(5px); }
+  .hide-en .card:hover .en, .hide-en .card:focus-within .en { filter:none; }
+  .playall { padding:8px 14px; border-radius:8px; border:1px solid var(--accent); background:transparent; color:var(--accent); cursor:pointer; font:inherit; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Semana 4: Audio Cards 🇪🇸</h1>
+  <p class="sub">Press ▶, listen, then say it out loud 3×. The voice is your browser's Spain Spanish (es-ES) voice.</p>
+  <div class="bar">
+    <label><input type="checkbox" id="slow"> Slow</label>
+    <label><input type="checkbox" id="hide"> Hide English (test yourself)</label>
+    <button class="playall" id="all">▶ Play all</button>
+    <span class="warn" id="warn"></span>
+  </div>
+  <div id="decks"></div>
+</main>
+<script>
+const decks = [
+ [
+  "Lección 19: Mi familia",
+  [
+   [
+    "el padre / la madre",
+    "PAH-dreh / MAH-dreh",
+    "father / mother"
+   ],
+   [
+    "el hermano / la hermana",
+    "ehr-MAH-noh / -nah",
+    "brother / sister"
+   ],
+   [
+    "el hijo / la hija",
+    "EE-hoh / EE-hah",
+    "son / daughter"
+   ],
+   [
+    "el abuelo / la abuela",
+    "ah-BWEH-loh / -lah",
+    "grandfather / grandmother"
+   ],
+   [
+    "el tío / la tía",
+    "TEE-oh / TEE-ah",
+    "uncle / aunt"
+   ],
+   [
+    "el primo / la prima",
+    "PREE-moh / -mah",
+    "cousin (male / female)"
+   ],
+   [
+    "el marido / la mujer",
+    "mah-REE-doh / moo-HEHR",
+    "husband / wife"
+   ],
+   [
+    "la familia",
+    "lah fah-MEE-lyah",
+    "family"
+   ],
+   [
+    "los padres",
+    "lohs PAH-drehs",
+    "parents"
+   ],
+   [
+    "los hermanos",
+    "lohs ehr-MAH-nohs",
+    "brothers and sisters"
+   ],
+   [
+    "¿Tienes hermanos?",
+    "TYEH-nehs ehr-MAH-nohs",
+    "Do you have any brothers or sisters? (tú)"
+   ],
+   [
+    "Soy hijo único / hija única",
+    "soy EE-hoh OO-nee-koh / EE-hah OO-nee-kah",
+    "I'm an only child (man / woman)"
+   ],
+   [
+    "solo",
+    "SOH-loh",
+    "only, just"
+   ],
+   [
+    "nuestra abuela",
+    "NWEHS-trah ah-BWEH-lah",
+    "our grandmother"
+   ]
+  ]
+ ],
+ [
+  "Lección 19: dialogue",
+  [
+   [
+    "¿Quién es?",
+    "Javi",
+    "Who is it?"
+   ],
+   [
+    "Es mi madre. Se llama Carmen y tiene sesenta años.",
+    "Marta",
+    "It's my mother. Her name is Carmen and she's 60."
+   ],
+   [
+    "¿Y él?",
+    "Javi",
+    "And him?"
+   ],
+   [
+    "Es mi hermano, Pablo. Es profesor y vive en Valencia con su mujer.",
+    "Marta",
+    "It's my brother, Pablo. He's a teacher and he lives in Valencia with his wife."
+   ],
+   [
+    "¿Tienes más hermanos?",
+    "Javi",
+    "Do you have any more brothers and sisters?"
+   ],
+   [
+    "No, solo un hermano. ¿Y tú?",
+    "Marta",
+    "No, just one brother. And you?"
+   ],
+   [
+    "Yo no tengo hermanos. Soy hijo único.",
+    "Javi",
+    "I don't have any brothers or sisters. I'm an only child."
+   ]
+  ]
+ ],
+ [
+  "Lección 20: Describing people",
+  [
+   [
+    "alto / alta",
+    "AHL-toh / -tah",
+    "tall (him / her)"
+   ],
+   [
+    "bajo / baja",
+    "BAH-hoh / -hah",
+    "short (him / her)"
+   ],
+   [
+    "guapo / guapa",
+    "GWAH-poh / -pah",
+    "good-looking (him / her)"
+   ],
+   [
+    "joven",
+    "HOH-behn",
+    "young"
+   ],
+   [
+    "mayor",
+    "mah-YOR",
+    "elderly (polite); older"
+   ],
+   [
+    "simpático / simpática",
+    "seem-PAH-tee-koh / -kah",
+    "nice, friendly (him / her)"
+   ],
+   [
+    "divertido / divertida",
+    "dee-behr-TEE-doh / -dah",
+    "fun (him / her)"
+   ],
+   [
+    "serio / seria",
+    "SEH-ryoh / -ryah",
+    "serious (him / her)"
+   ],
+   [
+    "inteligente",
+    "een-teh-lee-HEN-teh",
+    "clever, intelligent"
+   ],
+   [
+    "amable",
+    "ah-MAH-bleh",
+    "kind"
+   ],
+   [
+    "¿Cómo es tu hermano?",
+    "KOH-moh ehs too ehr-MAH-noh",
+    "What's your brother like? (tú)"
+   ],
+   [
+    "Mis padres son altos.",
+    "mees PAH-drehs sohn AHL-tohs",
+    "My parents are tall."
+   ]
+  ]
+ ],
+ [
+  "Lección 20: dialogue",
+  [
+   [
+    "¿Cómo es tu hermano?",
+    "Javi",
+    "What's your brother like?"
+   ],
+   [
+    "Es alto y muy simpático.",
+    "Marta",
+    "He's tall and very nice."
+   ],
+   [
+    "¿Y tus padres?",
+    "Javi",
+    "And your parents?"
+   ],
+   [
+    "Mi madre es baja y un poco seria, pero muy amable. Mi padre es muy divertido.",
+    "Marta",
+    "My mother is short and a bit serious, but very kind. My father is really fun."
+   ],
+   [
+    "¿Y tus abuelos?",
+    "Javi",
+    "And your grandparents?"
+   ],
+   [
+    "Son mayores, pero son muy divertidos.",
+    "Marta",
+    "They're elderly, but they're great fun."
+   ]
+  ]
+ ],
+ [
+  "Lección 21: Ser vs estar",
+  [
+   [
+    "cansado / cansada",
+    "kahn-SAH-doh / -dah",
+    "tired (him / her)"
+   ],
+   [
+    "contento / contenta",
+    "kohn-TEN-toh / -tah",
+    "happy, pleased (him / her)"
+   ],
+   [
+    "nervioso / nerviosa",
+    "nehr-BYOH-soh / -sah",
+    "nervous (him / her)"
+   ],
+   [
+    "enfermo / enferma",
+    "ehn-FEHR-moh / -mah",
+    "ill, sick (him / her)"
+   ],
+   [
+    "ocupado / ocupada",
+    "oh-koo-PAH-doh / -dah",
+    "busy (him / her)"
+   ],
+   [
+    "triste",
+    "TREES-teh",
+    "sad"
+   ],
+   [
+    "mal",
+    "mahl",
+    "bad, not well"
+   ],
+   [
+    "fatal",
+    "fah-TAHL",
+    "awful, terrible"
+   ],
+   [
+    "hoy",
+    "oy",
+    "today"
+   ],
+   [
+    "Es serio, pero hoy está contento.",
+    "ehs SEH-ryoh, PEH-roh oy ehs-TAH kohn-TEN-toh",
+    "He's serious, but today he's happy."
+   ],
+   [
+    "¡Vaya!",
+    "BAH-yah",
+    "Oh no! / Oh dear!"
+   ],
+   [
+    "¡Que te mejores!",
+    "keh teh meh-HOH-rehs",
+    "Get well soon! (tú)"
+   ],
+   [
+    "¿no?",
+    "noh",
+    "isn't he? / right?"
+   ],
+   [
+    "Nochebuena",
+    "noh-cheh-BWEH-nah",
+    "Christmas Eve"
+   ]
+  ]
+ ],
+ [
+  "Lección 21: dialogue",
+  [
+   [
+    "¡Hola, Marta! ¿Cómo estás?",
+    "Javi",
+    "Hi, Marta! How are you?"
+   ],
+   [
+    "Uf, estoy cansada. ¡Mucho trabajo! ¿Y tú?",
+    "Marta",
+    "Phew, I'm tired. Lots of work! And you?"
+   ],
+   [
+    "Estoy contento. ¡Mañana es Nochebuena!",
+    "Javi",
+    "I'm happy. Tomorrow is Christmas Eve!"
+   ],
+   [
+    "¿Y tu hermano? ¿Está en Madrid?",
+    "Marta",
+    "And your brother? Is he in Madrid?"
+   ],
+   [
+    "Sí, pero está enfermo.",
+    "Javi",
+    "Yes, but he's ill."
+   ],
+   [
+    "¡Vaya! Tu hermano es muy serio, ¿no?",
+    "Marta",
+    "Oh no! Your brother is very serious, isn't he?"
+   ],
+   [
+    "Sí, es serio, pero hoy está nervioso: ¡conoce a la familia de su novia!",
+    "Javi",
+    "Yes, he's serious, but today he's nervous: he's meeting his girlfriend's family!"
+   ]
+  ]
+ ],
+ [
+  "Lección 22: Christmas in Spain and Week 4 review",
+  [
+   [
+    "la Navidad",
+    "lah nah-bee-DAHD",
+    "Christmas"
+   ],
+   [
+    "Nochevieja",
+    "noh-cheh-BYEH-hah",
+    "New Year's Eve"
+   ],
+   [
+    "los Reyes Magos",
+    "lohs REH-yehs MAH-gohs",
+    "the Three Kings (6 January)"
+   ],
+   [
+    "el regalo",
+    "ehl reh-GAH-loh",
+    "present, gift"
+   ],
+   [
+    "el turrón",
+    "ehl too-RROHN",
+    "turrón (Christmas nougat)"
+   ],
+   [
+    "las uvas",
+    "lahs OO-bahs",
+    "grapes"
+   ],
+   [
+    "el niño / la niña",
+    "ehl NEE-nyoh / lah NEE-nyah",
+    "child (boy / girl)"
+   ],
+   [
+    "¡Feliz Navidad!",
+    "feh-LEETH nah-bee-DAHD",
+    "Merry Christmas!"
+   ],
+   [
+    "¡Feliz Año Nuevo!",
+    "feh-LEETH AH-nyoh NWEH-boh",
+    "Happy New Year!"
+   ],
+   [
+    "cenar",
+    "theh-NAR",
+    "to have dinner"
+   ],
+   [
+    "cenamos",
+    "theh-NAH-mohs",
+    "we have dinner"
+   ],
+   [
+    "en casa de mis abuelos",
+    "ehn KAH-sah deh mees ah-BWEH-lohs",
+    "at my grandparents' house"
+   ],
+   [
+    "Somos quince.",
+    "SOH-mohs KEEN-theh",
+    "There are fifteen of us."
+   ],
+   [
+    "la comida",
+    "lah koh-MEE-dah",
+    "food; lunch"
+   ],
+   [
+    "siempre",
+    "SYEM-preh",
+    "always"
+   ],
+   [
+    "la tradición",
+    "lah trah-dee-THYOHN",
+    "tradition"
+   ]
+  ]
+ ],
+ [
+  "Lección 22: dialogue",
+  [
+   [
+    "En Nochebuena ceno con mi familia en casa de mis abuelos.",
+    "Marta",
+    "On Christmas Eve I have dinner with my family at my grandparents' house."
+   ],
+   [
+    "Somos quince. ¡Es muy divertido!",
+    "Marta",
+    "There are fifteen of us. It's great fun!"
+   ],
+   [
+    "Mi abuela es muy amable, pero en Nochebuena está nerviosa: ¡mucha comida!",
+    "Marta",
+    "My grandmother is very kind, but on Christmas Eve she's nervous: lots of food!"
+   ],
+   [
+    "Y siempre hay turrón.",
+    "Marta",
+    "And there's always turrón."
+   ],
+   [
+    "En Nochevieja comemos doce uvas: es la tradición.",
+    "Marta",
+    "On New Year's Eve we eat twelve grapes: it's the tradition."
+   ],
+   [
+    "Y en Reyes hay regalos para los niños.",
+    "Marta",
+    "And on Three Kings' Day there are presents for the children."
+   ],
+   [
+    "¿Y tú? ¿Cenas con tu familia en Navidad?",
+    "Marta",
+    "And you? Do you have dinner with your family at Christmas?"
+   ]
+  ]
+ ]
+];
+const synth = window.speechSynthesis;
+let voice = null;
+function pickVoice(){
+  if(!synth) return;
+  const vs = synth.getVoices();
+  voice = vs.find(v=>v.lang==="es-ES") || vs.find(v=>v.lang && v.lang.startsWith("es")) || null;
+  document.getElementById("warn").textContent = !vs.length ? "" :
+    (voice ? (voice.lang==="es-ES" ? "" : "No Spain voice found; using " + voice.lang + ".") : "No Spanish voice installed on this device.");
+}
+function say(text){
+  if(!synth) { document.getElementById("warn").textContent = "Audio isn't supported in this browser."; return Promise.resolve(); }
+  return new Promise(res=>{
+    const u = new SpeechSynthesisUtterance(text.replace(/[«»]/g,""));
+    u.lang = "es-ES"; if(voice) u.voice = voice;
+    u.rate = document.getElementById("slow").checked ? 0.6 : 0.9;
+    u.onend = res; u.onerror = res; synth.speak(u);
+  });
+}
+const root = document.getElementById("decks");
+decks.forEach(([title, cards])=>{
+  const h = document.createElement("h2"); h.textContent = title; root.appendChild(h);
+  cards.forEach(([es, sl, en])=>{
+    const d = document.createElement("div"); d.className = "card";
+    const b = document.createElement("button"); b.className = "play"; b.textContent = "▶"; b.setAttribute("aria-label","Play " + es);
+    b.onclick = ()=>{ synth && synth.cancel(); say(es); };
+    const e = document.createElement("div"); e.className = "es"; e.textContent = es;
+    const m = document.createElement("div"); m.className = "meta"; m.innerHTML = "<span></span> · <span class='en'></span>";
+    m.children[0].textContent = sl; m.children[1].textContent = en;
+    d.append(b, e, m); root.appendChild(d);
+  });
+});
+document.getElementById("hide").onchange = e => document.body.classList.toggle("hide-en", e.target.checked);
+document.getElementById("all").onclick = async ()=>{
+  if(!synth) return; synth.cancel();
+  for(const [, cards] of decks) for(const [es] of cards){ await say(es); await new Promise(r=>setTimeout(r, 2500)); }
+};
+pickVoice(); if(synth) synth.onvoiceschanged = pickVoice;
+</script>
+</body>
+</html>

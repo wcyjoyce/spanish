@@ -17,6 +17,7 @@ _One row per day practised. Feeds the dashboard heatmap._
 | 2026-12-15 | 54 | 2 |
 | 2026-12-16 | 49 | 2 |
 | 2026-12-17 | 52 | 2 |
+| 2026-12-19 | 30 | 1 |
 
 ## Topics covered
 | Date | Lesson | Topics | Notes |
@@ -37,6 +38,7 @@ _One row per day practised. Feeds the dashboard heatmap._
 | 2026-12-16 | Lección 14: *Para mí, para ti* | pronouns after *para/con*, *conmigo, contigo*, *café con leche*; café role-play ordering for the table | Dashboard lesson, 22 min, 4/5 |
 | 2026-12-17 | Lección 15: Question words | *quién, cuándo, por qué / porque*, question word first, accents; language-partner interview | Dashboard lesson, 24 min, 4/5 |
 | 2026-12-17 | Lección 16: Age and jobs | *tener* + *años*, *ser* + job (no *un/una*), *¿A qué te dedicas?*, 5 jobs, *Estoy en paro* | Dashboard lesson, 28 min, 4/5 |
+| 2026-12-19 | Lección 17: More regular verbs | *escuchar, leer, aprender, beber* in all six persons; Ana's text; times of day with *por*; *no… nada* | Dashboard lesson, 30 min, 4/5 |
 
 ## Vocabulary
 | Word / phrase | Sounds like | Meaning | First seen | Status (new / shaky / solid) |
@@ -155,11 +157,15 @@ _One row per day practised. Feeds the dashboard heatmap._
 | ¿Cuántos años tienes? · Tengo… años | KWAHN-tohs AH-nyohs… | How old are you? · I'm… | 2026-12-17 | solid |
 | ¿A qué te dedicas? · jobs (profesor/a, médico/a, enfermero/a, camarero/a, ingeniero/a) | ah keh teh deh-DEE-kahs… | What do you do? · jobs | 2026-12-17 | solid |
 | Estoy en paro | ehs-TOY ehn PAH-roh | I'm unemployed (Spain) | 2026-12-17 | new |
+| escuchar · leer · aprender · beber | ehs-koo-CHAR · leh-EHR · ah-pren-DEHR · beh-BEHR | to listen · to read · to learn · to drink | 2026-12-19 | shaky |
+| la música · el libro · el metro · mucho/a | MOO-see-kah · LEE-broh · MEH-troh · MOO-choh | music · book · metro · a lot of | 2026-12-19 | solid |
+| por la mañana · por la tarde · por la noche · a primera hora | por lah mah-NYAH-nah… | in the morning · afternoon · at night · first thing | 2026-12-19 | new |
+| no… nada · las noticias · los podcasts · buena idea | noh… NAH-dah · noh-TEE-thyahs… | (not) anything · the news · podcasts · good idea | 2026-12-19 | new |
 
 ## Recurring errors
 | Error | Natural version | Why | Times seen | Last seen | Status |
 |---|---|---|---|---|---|
-| ⚠️ **PATTERN: missing accents / ñ** (*si → sí*, *Como → Cómo*, *Espana → España*, *que → qué*, *dias → días*, *espanol → español*) | *Sí · ¿Cómo…? · España · ¿qué? · días · español* | accents and ñ change the word (*sí* = yes vs *si* = if; *cómo* = how vs *como* = like) | 27 | 2026-12-17 | **flagged (3+)**: (*dondé* again, *Cuàntos* with the wrong slant) still the top error (*dondé, Comó, número, sí, adiós, inglés, más*, and *mí* after *para*, *tí*, *cańa*). Practise typing them |
+| ⚠️ **PATTERN: missing accents / ñ** (*si → sí*, *Como → Cómo*, *Espana → España*, *que → qué*, *dias → días*, *espanol → español*) | *Sí · ¿Cómo…? · España · ¿qué? · días · español* | accents and ñ change the word (*sí* = yes vs *si* = if; *cómo* = how vs *como* = like) | 28 | 2026-12-19 | **flagged (3+)**: still the top error (*Comó* again, plus *dondé, Cuàntos, número, sí, adiós, inglés, más, mí, tí*). Practise typing them |
 | ⚠️ **PATTERN: missing opening ¿** (*Qué tal?*, *y tú?*, *Hablas español?*, *Cómo se llama?*, *tienen una llave?*) | *¿Qué tal? · ¿y tú? · ¿Hablas español?* | questions open with ¿ | 5 | 2026-12-07 | **flagged (3+)** |
 | ⚠️ **PATTERN: who charges whom** (*¿Te cobro?* for "can I pay?", *¿Les cobras?*, *¿Nos cobro?* to a shopkeeper) | *¿Me cobras? · ¿Te cobro? · ¿Nos cobra?* | the ending says who does it (-o I, -as you, -a usted); *me/te/nos* says who receives it | 4 | 2026-12-16 | **flagged (3+)**: *¿Me cobro?* to the waiter |
 | ⚠️ **PATTERN: number words mixed up** (*cinco* for *cuatro*, *cuatros*, *cinquenta*, *cuatro y siete* for 47) | *cuatro · cincuenta · cuarenta y siete* | *cuatro* (kw) vs *cinco* (th); *cuarenta* = 40; numbers never take -s | 4 | 2026-12-15 | **flagged (3+)** |
@@ -169,20 +175,26 @@ _One row per day practised. Feeds the dashboard heatmap._
 | *ser* for location (*¿Dónde es la biblioteca?*) | *¿Dónde está…?* | where something is = *estar* (Week 6) | 1 | 2026-12-17 | watch |
 | *por* for *para* (*El café es por mí*) | *El café es para mí.* | "for" someone or something = *para* | 1 | 2026-12-16 | watch |
 | *vuestro* for *nuestro* (our) | *nuestros cuadernos* | *nuestr-* = our; *vuestr-* = your (*vosotros*) | 1 | 2026-12-16 | watch |
+| *en* with times of day (*estudio en la tarde*) | *Estudio por la tarde.* | times of day take *por*: *por la mañana / tarde / noche* | 1 | 2026-12-19 | watch |
+| *algo* after *no* (*No escucho algo*) | *No escucho nada.* | Spanish uses a double negative: *no… nada* | 1 | 2026-12-19 | watch |
+| -ar ending on an -er verb (*¿Cómo aprendas?*) | *¿Cómo aprendes?* | -er verbs: tú ends in -es, not -as | 1 | 2026-12-19 | watch |
+| *cuánto* for *cómo* (*¿Cuánto aprendes inglés?*) | *¿Cómo aprendes inglés?* | *cómo* = how; *cuánto* = how much | 1 | 2026-12-19 | watch |
+| Wrong person about yourself (*lees libros* meaning "I read") | *Leo libros.* | about yourself = the yo form (-o) | 1 | 2026-12-19 | watch |
 | Plural of a consonant noun with -s (*los hotels*) | *los hoteles* | ends in a consonant → -es | 2 | 2026-12-15 | watch |
-| ⚠️ **PATTERN: gender and agreement** (*la tomate*, *un cerverza*, *muchos gracias*) | *el tomate · una cerveza · muchas gracias* | learn each noun with *el/la*; words around it match its gender | 10 | 2026-12-17 | **flagged (3+)**: now also possessives (*nuestros piso, mi amigas*) and *cuántos/cuántas* (*cuántos llaves, cuánto bolis*) |
+| ⚠️ **PATTERN: gender and agreement** (*la tomate*, *un cerverza*, *muchos gracias*) | *el tomate · una cerveza · muchas gracias* | learn each noun with *el/la*; words around it match its gender | 11 | 2026-12-19 | **flagged (3+)**: now *por la días* (*día* is masculine), possessives (*nuestros piso, mi amigas*) and *cuántos/cuántas* |
 | Wrong person of *tener* (*¿tienes…?* for "I have", *tienen* to *vosotros*) | *Tengo… · ¿Tenéis…?* | yo = *tengo*; *vosotros* = *tenéis* | 2 | 2026-12-07 | watch |
 | *vos* for *os* (*Vos llamáis*) | *Os llamáis* | Spain uses *os* with *vosotros*; *vos* is Latin American | 1 | 2026-12-04 | self-corrected |
 | *el* where *un* is meant (*¿tienes el boli?* for any pen) | *¿Tienes un boli?* | *un* = any one; *el* = a specific one | 1 | 2026-12-07 | watch |
 | French interference (*seize* for *seis*) | *seis* | *seize* is French 16 | 1 | 2026-12-04 | self-corrected |
 | ⚠️ **PATTERN: *tú*/*usted* verb swapped** (*¿Es de Madrid?*, *¿Habla inglés?* to a friend, *¿Dónde vive?* to Javi, *aquí tienes* to an older assistant) | *¿Eres de Madrid? · ¿Dónde vives? · Aquí tiene* | the *tú* form ends in -s; *usted* uses the *él* form | 6 | 2026-12-17 | **flagged (3+)**: also *tiene* to a friend and about yourself |
 | Sound-it-out: v said as English v (*jueves*), g before i as hard g (*Gibraltar*) | HWEH-behs · hee-bral-TAR | v = b; g before e/i = throaty h | 2 | 2026-12-03 | watch |
-| Spelling from English or sound (*tomato*, *questo*, *zapata*, *móbil*, *cerverza*) | *tomate · queso · zapato · móvil · cerveza* | Spanish spelling follows the sound; b and v sound the same, so learn which one a word uses | 8 | 2026-12-15 | **flagged (3+)**: also *móbil* again, *habitciones*, *vivmos*, *hota* for *jota* |
+| Spelling from English or sound (*tomato*, *questo*, *zapata*, *móbil*, *cerverza*) | *tomate · queso · zapato · móvil · cerveza* | Spanish spelling follows the sound; b and v sound the same, so learn which one a word uses | 9 | 2026-12-19 | **flagged (3+)**: also *eschucho*, *lememos/lemen* (dropping one e of *leer*) |
 | Answering *¿qué tal?* with *vale* | *Bien, gracias.* | *vale* confirms something; *bien* answers how you are | 1 | 2026-12-02 | self-corrected |
 | Letters swapped in a verb (*trajaba* for *trabaja*); *ello* for *ellos* | *trabaja · ellos* | stem *trabaj-* + ending; *ellos* keeps its -s | 1 | 2026-12-04 | watch |
 | *No problemo* | *Vale.* / *No pasa nada.* | *problemo* isn't Spanish | 1 | 2026-12-02 | self-corrected |
 
 ## Small wins 🎉
+- 2026-12-19: Four new verbs in all six persons, and a whole sentence on your own: *Cuando estudio, bebo café con leche y no escucho nada* 🎉
 - 2026-12-17: Two more lessons (52 min) and you went beyond the lesson: *quiero visitar España* and *Estoy en paro* used all on your own 🎉
 - 2026-12-16: Two lessons in one go (49 min)! *su apellido* with no hints, and *Para mí, un café con leche* ordered like a local 🎉
 - 2026-12-15: Week 2 finished! Two lessons in a day (54 min), a 5/5 gym role-play, a whole email address spelled in Spanish, and *Mi amigo y yo vivimos en Madrid y trabajamos en un hotel* built on your own 🎉
