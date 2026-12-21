@@ -1402,7 +1402,7 @@ function renderLesson(n, sec){
     h("div",{class:"card doc", html: l.html}));
 
   const msgs = h("div",{class:"msgs"});
-  const ta = h("textarea",{rows:"1", placeholder:"Type your answer (in Spanish when you can)…"});
+  const ta = h("textarea",{rows:"1", placeholder:"Type your answer"});
   const micBtn = h("button",{class:"iconbtn mic", title:"Speak in Spanish", "aria-label":"Dictate", html: MIC, style:"display:none"});
   const sendBtn = h("button",{class:"iconbtn", title:"Send", "aria-label":"Send", html: SEND, style:"background:var(--accent);color:var(--accent-ink);border-color:var(--accent)"});
   const audBtn = audioMenu();
