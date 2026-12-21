@@ -95,6 +95,7 @@ section > h2 .sub{font-size:.85rem;font-weight:400;color:var(--ink-3)}
 .lang-pop .aud-test{justify-content:center;font-size:.85rem}
 .lp-sep{height:1px;background:var(--line);margin:4px 2px}
 .pill.new{background:transparent;color:var(--ink);border-color:var(--ink)}
+.pill.part{background:var(--mid-bg);color:var(--warn);border-color:var(--warn)}
 .vc-head{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-bottom:12px}
 .vc-search{flex:1;min-width:160px;max-width:300px;height:36px;border:1px solid var(--line);border-radius:10px;background:var(--surface);color:var(--ink);font:inherit;font-size:.88rem;padding:0 10px}
 .vc-topics{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px}
@@ -811,6 +812,16 @@ function deckStatus(l, d){
   const v = d ? Object.entries(res).filter(([k]) => +k >= d.start && +k < d.start + d.count).map(([, x]) => x) : Object.values(res);
   return {rated: v.length, ok: v.filter(x => x === "ok").length, mid: v.filter(x => x === "mid").length, bad: v.filter(x => x === "bad").length};
 }
+function deckState(l, d){ // "Practised" only once every card in the deck has been rated
+  const r = deckStatus(l, d).rated, n = d ? d.count : l.deck.length;
+  return {rated: r, count: n, label: r >= n ? "done" : r > 0 ? "part" : "new"};
+}
+function deckBadge(st, open){
+  if (!open) return lockEl();
+  if (st.label === "done") return h("span",{class:"pill ok", html:CHECK + " Practised"});
+  if (st.label === "part") return h("span",{class:"pill part"}, "In progress");
+  return h("span",{class:"pill new"}, "New");
+}
 function renderHeatmap(S){
   const byDate = Object.fromEntries(S.practice.map(p => [p.date, p]));
   const start = parse(D.planStart), end = parse(D.planEnd);
@@ -922,11 +933,11 @@ function renderLessonCards(S){
     L.append(state === "locked" ? h("div",{class:"card item locked", "aria-disabled":"true"}, ...kids)
       : h("button",{class:"card item" + (state === "next" ? " next" : ""), onclick: () => go(`#/lesson/${l.n}`)}, ...kids));
     if (l.deck.length) subDecks(l).forEach((d, k) => {
-      const open = deckOpen(l), practised = deckStatus(l, d).rated > 0, many = subDecks(l).length > 1;
-      const badge = !open ? lockEl() : practised ? h("span",{class:"pill ok", html:CHECK + " Practised"}) : h("span",{class:"pill new"}, "New");
+      const open = deckOpen(l), st = deckState(l, d), many = subDecks(l).length > 1;
+      const badge = deckBadge(st, open);
       const fk = [h("div",{class:"top"}, h("span",{class:"num"}, `LECCIÓN ${l.n}`), badge),
         h("h3",{}, deckName(l, d)), h("p",{}, many ? `Deck ${k+1} of ${subDecks(l).length} · ${d.count} cards` : `${d.count} cards`),
-        h("div",{class:"foot"}, open ? h("span",{class:"btn"}, practised ? "Practise again ▸" : "Start ▸") : h("span",{}, `Start Lección ${l.n} to unlock`))];
+        h("div",{class:"foot"}, open ? h("span",{class:"btn"}, st.label === "done" ? "Practise again ▸" : st.label === "part" ? "Continue ▸" : "Start ▸") : h("span",{}, `Start Lección ${l.n} to unlock`))];
       F.append(open ? h("button",{class:"card item deck-item", "data-open":"1", onclick: () => go(`#/deck/${l.n}/${k+1}`)}, ...fk) : h("div",{class:"card item deck-item locked", "aria-disabled":"true"}, ...fk));
     });
   });
@@ -1056,8 +1067,7 @@ function enhanceDoc(l, doc){
     const cur = lessonsState().find(x => x.n === l.n) || l, open = deckOpen(cur);
     box.innerHTML = "";
     subDecks(l).forEach((d, k) => {
-      const practised = deckStatus(l, d).rated > 0;
-      const badge = !open ? lockEl() : practised ? h("span",{class:"pill ok", html:CHECK + " Practised"}) : h("span",{class:"pill new"}, "New");
+      const badge = deckBadge(deckState(l, d), open);
       const kids = [h("div",{class:"dm-top"}, h("span",{class:"num"}, `DECK ${k+1} · ${d.count} cards`), badge), h("div",{class:"dm-t"}, deckName(l, d))];
       box.append(open ? h("button",{class:"card deck-mini", onclick: () => go(`#/deck/${l.n}/${k+1}`)}, ...kids) : h("div",{class:"card deck-mini locked", "aria-disabled":"true", title:"Unlocks when you start the lesson"}, ...kids));
     });
@@ -1625,6 +1635,7 @@ function renderDeck(n, k){
   const allRes = isSaved ? {} : {...((live.cards["d"+n] || {}).results || {})}; // one results doc per lesson, keyed by card position
   const results = {}; l.deck.forEach((c, j) => { if (allRes[off + j]) results[j] = allRes[off + j]; });
   let i = 0, flipped = false, saveT = null, gen = 0;
+  { const rated = Object.keys(results).length; if (rated && rated < l.deck.length) i = l.deck.findIndex((c, j) => !results[j]); } // half-done deck: resume at the first unrated card
   const baseDeck = l.deck, baseTitle = isSaved ? l.deckTitle : `Lección ${n} · ${l.deckTitle}`;
   const titleEl = h("h1",{}, baseTitle);
   app.append(h("div",{class:"lv-top"}, backBtn(), titleEl, themeBtn()));
