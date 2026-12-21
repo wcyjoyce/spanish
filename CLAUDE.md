@@ -44,7 +44,7 @@ If learner-profile.md is not filled in, run the `onboarding` skill (`.claude/ski
 
 ## Keep lessons ahead of me (standing instruction)
 At the start of every session, and whenever I finish a lesson, run the `sync` skill:
-1. Sync from the dashboard: read the `lessons/`, `sessions/` and `practice/` collections, fill in session notes, update `progress/tracker.md`, and apply any new lesson feedback to `learner-profile.md` and the skills (tell me what changed).
+1. Sync from the dashboard: read the `lessons/`, `sessions/` and `practice/` collections, fill in session notes, update `progress/tracker.md`, review "Other words met" in `learning/vocabulary.md` and move any words that now fit a category, and apply any new lesson feedback to `learner-profile.md` and the skills (tell me what changed).
 2. If fewer than 2 unstarted lessons remain, run `build-week` for the next week, applying all feedback so far.
 3. Rebuild and republish the dashboard, then commit and push **without asking**.
 

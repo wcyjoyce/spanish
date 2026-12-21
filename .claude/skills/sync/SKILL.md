@@ -14,6 +14,7 @@ For every lesson that is `done` in the dashboard but still `**Done:** ☐` in it
 1. **Session notes** in the lesson file: `**Done:** ✅ <date> (<minutes> min, in the dashboard)`, wins, mistakes and corrections (said → natural, why), role-play rating, learner feedback (`Liked: · Improve: · Rating:`) and carry-over. Keep the learner's name and city out of repo files, and write about the learner with they/them.
 2. **`progress/tracker.md`:** practice log rows from `practice/` (date, minutes, lessons; replace estimates with the dashboard's numbers), a Topics-covered row per lesson, new vocabulary, recurring errors (raise counts, flag a pattern at 3+), and wins.
 3. **`learning/vocabulary.md`:** any words the session actually taught that aren't listed yet, with the lesson number.
+   Then **review "📦 Other words met"** (every time a lesson is finished): move each word that fits an existing category into it, and when 3+ leftover words share a topic, give them a new `##` category (emoji + name, optional `_note_` line). Only words with no clear home stay in Other. Tell the learner which words moved where.
 4. **Feedback:** apply each new `feedback.improve` / `liked` (and requests in a session's `carryOver`) to `learner-profile.md` ("How I learn best" + change log), the `lesson` and `build-week` skills, the dashboard tutor prompt (`tutorPrompt` in `dashboard/index.html`) and, where it changes the syllabus, `learning/plan.md`. Tell the learner exactly what changed.
 
 ## 2. Keep lessons ahead

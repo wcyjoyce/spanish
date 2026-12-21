@@ -63,6 +63,7 @@ Family is a whole category, so learn the set before you use it. It follows the -
 | **el abuelo** | **la abuela** | ah-BWEH-loh / -lah | grandfather / grandmother |
 | **el tío** | **la tía** | TEE-oh / TEE-ah | uncle / aunt |
 | **el primo** | **la prima** | PREE-moh / -mah | cousin (male / female) |
+| **el sobrino** | **la sobrina** | soh-BREE-noh / -nah | nephew / niece |
 
 **Group 2: two different words**
 | He | She | Sounds like | Meaning |
@@ -127,10 +128,27 @@ Deck: [2026-12-21_family](../flashcards/2026-12-21_family.md)
 
 ---
 
-## Session notes _(filled in after the lesson)_
-- **Done:** ☐
+## Session notes _(from the dashboard lesson, Mon 21 Dec 2026, 29 min)_
+- **Done:** ✅ 2026-12-21 (29 min, in the dashboard)
 - **Wins 🎉:**
+  - The new review warm-up worked: all three recall prompts (Lessons 13, 14 and 16) done, each one fixed on the retry
+  - Family words with possessives used correctly: *mi, mis, nuestro, nuestra, su*
+  - Masculine plural for mixed groups: *los padres, nuestros primos, dos sobrinos*
+  - Longer, connected sentences in the role-play and the 5-sentence family task
+  - Caught their own mistake in the sentence about nephews and nieces; *mayor / menor* placed correctly after the noun
 - **Mistakes and corrections:**
-- **Role-play rating:**
-- **Learner feedback:** Liked: · Improve: · Rating: _/5
-- **Carry-over to next lesson:**
+  - *¿comes mañana?* → **¿Comes conmigo mañana?** (the question needs *conmigo*)
+  - *Tengo … años. Es …* (about themselves) → **Tengo … años. Soy …** (about yourself = *soy*)
+  - *soy en paro* → **Estoy en paro** (fixed phrase with *estar*)
+  - *En mi familia, es mis padres, … y …* → **En mi familia, mis padres son … y …** (plural subject = *son*)
+  - *En mis familia* → **En mi familia** (*familia* is singular)
+  - *Mis padres y mi hermana somos médicos* → **Mis padres y mi hermana son médicos** (a "they" group = *son*)
+  - *Tienen dos y un años* → **[Name] tiene dos años, y [name] tiene un año.** (one *tiene* each; singular *año* after *un*)
+  - *tiene un años* → **tiene un año** (after *un*, singular)
+  - *No tengo, perro tengo dos* → **No tengo hijos, pero tengo dos sobrinos.** (*perro* = dog; *pero* = but)
+  - *cincueta y nueve* → **cincuenta y nueve** (don't drop the n)
+  - *un sobrino quiere se llama…* → **un sobrino, se llama…** (*quiere* doesn't belong)
+  - *Cómo se dice "niece/nephew" en inglés?* → **¿Cómo se dice "niece" en español?** (asking for the Spanish word = *en español*; opening ¿)
+- **Role-play rating:** 4/5 (tutor's rating)
+- **Learner feedback:** Liked: (none given) · Improve: (none given) · Rating: (none given). Afterwards: niece/nephew came up in the lesson, so *el sobrino / la sobrina* was added to the vocabulary, the lesson and the deck.
+- **Carry-over to next lesson:** Lesson 20 continues with family and people, so keep the family tree handy. Homework: (1) draw a simple family tree and name each person out loud with *mi/mis*; (2) write 5 sentences about one family member (name, age, job, where they live, who with). Review: *estoy en paro*, *son* with plural subjects, *un año* (singular).

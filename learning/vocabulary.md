@@ -55,6 +55,7 @@ _27 letters plus the letter pairs. Spanish spelling is phonetic: learn these and
 | ¡Buenas! | BWEH-nahs | Hi! (any time of day) | 2 |
 | ¡Hasta luego! | AHS-tah LWEH-goh | See you later (also used as plain "bye") | 2 |
 | ¡Hasta mañana! | AHS-tah mah-NYAH-nah | See you tomorrow | 2 |
+| Ha sido un placer | ah SEE-doh oon plah-THEHR | It's been a pleasure | 18 |
 
 ## 🙏 Politeness
 | Spanish | Sounds like | English | Lesson |
@@ -67,6 +68,7 @@ _27 letters plus the letter pairs. Spanish spelling is phonetic: learn these and
 | Perdona | pehr-DOH-nah | Excuse me / sorry (informal, *tú*) | 2 |
 | Perdone | pehr-DOH-neh | Excuse me / sorry (formal, *usted*) | 2 |
 | Muchas gracias | MOO-chahs GRAH-thyahs | Thank you very much (*gracias* is feminine plural) | 6 |
+| lo siento | loh SYEHN-toh | sorry | 11 |
 
 ## 🙋 Introductions
 | Spanish | Sounds like | English | Lesson |
@@ -270,7 +272,13 @@ _Who receives the action. They go right before the verb: *¿Me cobras?* = Will y
 | ¿verdad? | behr-DAHD | right? / isn't it? (tag at the end) | 7 |
 | pues… | pwehs | well… / so… (filler) | 18 |
 | bueno… | BWEH-noh | right… / OK then… (filler) | 18 |
+| a ver | ah BEHR | let's see… (while thinking) | 19 |
 | ¿Cómo aprendes español? | KOH-moh ah-PREN-dehs ehs-pah-NYOL | How do you learn Spanish? | 17 |
+| ¡Vaya! | BAH-yah | Oh no! / Oh dear! | 21 |
+| ¿no? | noh | isn't it? / right? (tag at the end) | 21 |
+| buena idea | BWEH-nah ee-DEH-ah | good idea | 17 |
+| interesante | een-teh-reh-SAHN-teh | interesting | 18 |
+| difícil | dee-FEE-theel | difficult | 18 |
 
 ## 🎒 Things
 | Spanish | Sounds like | English | Lesson |
@@ -285,6 +293,9 @@ _Who receives the action. They go right before the verb: *¿Me cobras?* = Will y
 | la tele | lah TEH-leh | TV (short for *la televisión*) | 10 |
 | el cuaderno | ehl kwah-DEHR-noh | notebook | 11 |
 | la mochila | lah moh-CHEE-lah | backpack | 11 |
+| la mesa | lah MEH-sah | the table | 1 |
+| el zapato | ehl thah-PAH-toh | shoe | 2 |
+| el teléfono | ehl teh-LEH-foh-noh | phone | 2 |
 
 ## 📞 Phone numbers and spelling
 | Spanish | Sounds like | English | Lesson |
@@ -335,6 +346,7 @@ _Jobs follow the masculine/feminine endings: -o → -a, -or → -ora; most -e wo
 | el colegio | ehl koh-LEH-hyoh | school (for children) | 19 |
 | la universidad | lah oo-nee-behr-see-DAHD | university | 19 |
 | la tienda | lah TYEHN-dah | shop | 19 |
+| desde casa / en casa | DEHS-deh KAH-sah / ehn KAH-sah | from home / at home: *Trabajo desde casa* (I work from home) | 19 |
 
 ### Not working
 | Spanish | Sounds like | English | Lesson |
@@ -371,18 +383,21 @@ _The masculine plural covers a mixed group: *los padres* = parents, *los hermano
 | el abuelo / la abuela | ehl ah-BWEH-loh / lah ah-BWEH-lah | grandfather / grandmother | 19 |
 | el tío / la tía | ehl TEE-oh / lah TEE-ah | uncle / aunt | 19 |
 | el primo / la prima | ehl PREE-moh / lah PREE-mah | cousin | 19 |
+| el sobrino / la sobrina | ehl soh-BREE-noh / lah soh-BREE-nah | nephew / niece | 19 |
 | el marido / la mujer | ehl mah-REE-doh / lah moo-HEHR | husband / wife (*mujer* also = woman) | 19 |
 | la familia | lah fah-MEE-lyah | family | 19 |
 | los padres | lohs PAH-drehs | parents | 19 |
 | mamá / papá | mah-MAH / pah-PAH | mum / dad | 19 |
 | ¿Tienes hermanos? | TYEH-nehs ehr-MAH-nohs | Do you have any brothers or sisters? | 19 |
 | Soy hijo único / hija única | soy EE-hoh OO-nee-koh / EE-hah OO-nee-kah | I'm an only child | 19 |
+| mayor / menor | mah-YOR / meh-NOR | older / younger (after the noun: *mi hermana mayor*) | 19 |
 | el niño / la niña | ehl NEE-nyoh / lah NEE-nyah | child (boy / girl) | 22 |
 | mis amigos · mi amiga | mees ah-MEE-gohs · mee ah-MEE-gah | my friends · my friend (female) | 5 |
 | mi novia / mi novio | mee NOH-byah / NOH-byoh | my girlfriend / my boyfriend | 8 |
 | el chico / la chica | ehl CHEE-koh / lah CHEE-kah | boy, guy / girl | 7 |
 | la gente | lah HEN-teh | people | 2 |
 | el / la turista | ehl / lah too-REES-tah | tourist | 18 |
+| el compañero / la compañera | ehl kohm-pah-NYEH-roh / lah kohm-pah-NYEH-rah | classmate, colleague | 18 |
 
 ## 🕐 Times of day
 _Times of day take *por*: *estudio por la tarde* (not *en la tarde*)._
@@ -412,6 +427,7 @@ _Adjectives go after the noun and match it: -o → -a (*alto / alta*), -e and co
 | alto / alta | AHL-toh / AHL-tah | tall | 20 |
 | bajo / baja | BAH-hoh / BAH-hah | short | 20 |
 | guapo / guapa | GWAH-poh / GWAH-pah | good-looking | 20 |
+| bonito / bonita | boh-NEE-toh / boh-NEE-tah | pretty, nice (for things and places) | 19 |
 | joven (pl. jóvenes) | HOH-behn (HOH-beh-nehs) | young | 20 |
 | mayor | mah-YOR | elderly (polite); older | 20 |
 
@@ -453,57 +469,72 @@ _How someone is right now uses *estar*: *Estoy cansado*, never *soy cansado*._
 | la tradición | lah trah-dee-THYOHN | tradition | 22 |
 | ¡Feliz Navidad! | feh-LEETH nah-bee-DAHD | Merry Christmas! | 22 |
 | ¡Feliz Año Nuevo! | feh-LEETH AH-nyoh NWEH-boh | Happy New Year! | 22 |
+| Somos quince | SOH-mohs KEEN-theh | There are fifteen of us | 22 |
+
+## 🌍 Countries and languages
+_Languages and nationalities are lowercase in Spanish: *hablo inglés*, *soy de España*._
+
+| Spanish | Sounds like | English | Lesson |
+|---|---|---|---|
+| España | ehs-PAH-nyah | Spain | 1 |
+| el país / los países | ehl pah-EES / lohs pah-EE-sehs | country / countries | 18 |
+| español | ehs-pah-NYOHL | Spanish | 4 |
+| inglés · francés · cantonés · chino | een-GLEHS · frahn-THEHS · kahn-toh-NEHS · CHEE-noh | English · French · Cantonese · Chinese (lowercase in Spanish) | 5 |
+
+## 🏠 Home and places
+| Spanish | Sounds like | English | Lesson |
+|---|---|---|---|
+| la casa | lah KAH-sah | the house | 1 |
+| la habitación | lah ah-bee-tah-THYOHN | the room | 1 |
+| el piso | ehl PEE-soh | flat (Spain) | 8 |
+| en casa de… | ehn KAH-sah deh | at…'s house | 22 |
+| la ciudad | lah thyoo-DAHD | city | 2 |
+| el hotel | ehl oh-TEHL | hotel | 2 |
+| el metro | ehl MEH-troh | metro, underground | 17 |
+
+## 📝 Personal details
+_The words on a form or a sign-up sheet._
+
+| Spanish | Sounds like | English | Lesson |
+|---|---|---|---|
+| el nombre | ehl NOHM-breh | first name | 13 |
+| el apellido | ehl ah-peh-YEE-doh | surname | 13 |
+| la dirección | lah dee-rek-THYOHN | address | 13 |
+| la calle | lah KAH-yeh | street | 13 |
+| el correo | ehl koh-RREH-oh | email | 13 |
+| la información | lah een-for-mah-THYOHN | information (-ción = feminine) | 7 |
+
+## 📅 When
+| Spanish | Sounds like | English | Lesson |
+|---|---|---|---|
+| hoy | oy | today | 21 |
+| mañana | mah-NYAH-nah | tomorrow | 14 |
+| ahora | ah-OH-rah | now | 18 |
+| siempre | SYEM-preh | always | 22 |
+| el día | ehl DEE-ah | day (masculine, despite the -a) | 7 |
+| el sábado | ehl SAH-bah-doh | Saturday | 15 |
+| tarde | TAR-deh | late | 8 |
+
+## 🔗 Linking and little words
+_Small words that join ideas or add detail. No accent on *donde* and *cuando* unless it's a question._
+
+| Spanish | Sounds like | English | Lesson |
+|---|---|---|---|
+| pero | PEH-roh | but | 1 |
+| para | PAH-rah | for | 14 |
+| también | tahm-BYEN | also, too (before the verb) | 18 |
+| donde | DOHN-deh | where (no accent when it isn't a question) | 18 |
+| cuando | KWAHN-doh | when (no accent when it isn't a question) | 15 |
+| solo | SOH-loh | only, just | 19 |
+| mucho / mucha | MOO-choh / MOO-chah | a lot of, lots of | 17 |
+| despacio | dehs-PAH-thyoh | slowly | 17 |
+| no… nada | noh… NAH-dah | (not) anything, nothing | 17 |
 
 ## 📦 Other words met
 _Words that don't have a topic yet. When a few share a topic, they move into a category of their own._
 
 | Spanish | Sounds like | English | Lesson |
 |---|---|---|---|
-| la habitación | lah ah-bee-tah-THYOHN | the room | 1 |
-| la casa | lah KAH-sah | the house | 1 |
-| la mesa | lah MEH-sah | the table | 1 |
-| España | ehs-PAH-nyah | Spain | 1 |
-| pero | PEH-roh | but | 1 |
 | el perro | ehl PEH-rroh | the dog | 1 |
-| el zapato | ehl thah-PAH-toh | shoe | 2 |
-| el hotel | ehl oh-TEHL | hotel | 2 |
-| la ciudad | lah thyoo-DAHD | city | 2 |
-| el teléfono | ehl teh-LEH-foh-noh | phone | 2 |
-| español | ehs-pah-NYOHL | Spanish | 4 |
-| la información | lah een-for-mah-THYOHN | information (-ción = feminine) | 7 |
-| inglés · francés · cantonés · chino | een-GLEHS · frahn-THEHS · kahn-toh-NEHS · CHEE-noh | English · French · Cantonese · Chinese (lowercase in Spanish) | 5 |
-| el día | ehl DEE-ah | day (masculine, despite the -a) | 7 |
-| el piso | ehl PEE-soh | flat (Spain) | 8 |
-| tarde | TAR-deh | late | 8 |
-| lo siento | loh SYEHN-toh | sorry | 11 |
-| el nombre | ehl NOHM-breh | first name | 13 |
-| el apellido | ehl ah-peh-YEE-doh | surname | 13 |
-| la dirección | lah dee-rek-THYOHN | address | 13 |
-| la calle | lah KAH-yeh | street | 13 |
-| el correo | ehl koh-RREH-oh | email | 13 |
-| para | PAH-rah | for | 14 |
-| mañana | mah-NYAH-nah | tomorrow | 14 |
-| el sábado | ehl SAH-bah-doh | Saturday | 15 |
-| el metro | ehl MEH-troh | metro, underground | 17 |
-| mucho / mucha | MOO-choh / MOO-chah | a lot of, lots of | 17 |
-| despacio | dehs-PAH-thyoh | slowly | 17 |
-| no… nada | noh… NAH-dah | (not) anything, nothing | 17 |
-| buena idea | BWEH-nah ee-DEH-ah | good idea | 17 |
-| cuando | KWAHN-doh | when (no accent when it isn't a question) | 15 |
-| solo | SOH-loh | only, just | 19 |
-| hoy | oy | today | 21 |
-| ¡Vaya! | BAH-yah | Oh no! / Oh dear! | 21 |
-| ¿no? | noh | isn't it? / right? (tag at the end) | 21 |
 | conoce a… | koh-NOH-theh ah | he/she is meeting… (from *conocer*) | 21 |
-| siempre | SYEM-preh | always | 22 |
-| en casa de… | ehn KAH-sah deh | at…'s house | 22 |
-| Somos quince | SOH-mohs KEEN-theh | There are fifteen of us | 22 |
-| también | tahm-BYEN | also, too (before the verb) | 18 |
-| donde | DOHN-deh | where (no accent when it isn't a question) | 18 |
-| ahora | ah-OH-rah | now | 18 |
-| difícil | dee-FEE-theel | difficult | 18 |
-| interesante | een-teh-reh-SAHN-teh | interesting | 18 |
-| el compañero / la compañera | ehl kohm-pah-NYEH-roh / lah kohm-pah-NYEH-rah | classmate, colleague | 18 |
-| el país / los países | ehl pah-EES / lohs pah-EE-sehs | country / countries | 18 |
 | solo / sola | SOH-loh / SOH-lah | alone | 18 |
-| Ha sido un placer | ah SEE-doh oon plah-THEHR | It's been a pleasure | 18 |
