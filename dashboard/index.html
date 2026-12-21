@@ -1279,9 +1279,16 @@ let autoplay = store.get("es-autoplay") === "1";
 // active lesson time: the timer pauses after 5 minutes with no activity and resumes on the next one
 const IDLE_MS = 5 * 60000;
 let lessonActivity = null, lessonSave = null;
-function stopTimer(){ if (timerId) clearInterval(timerId); timerId = null; if (lessonSave) lessonSave(); lessonActivity = null; lessonSave = null; }
+async function addPracticeMinutes(min){ // extra practice time (e.g. redoing a lesson) for today's heatmap square
+  const today = localToday(), x = live.practice[today] || {date: today, minutes: 0, lessons: 0};
+  live.practice[today] = {...x, minutes: (x.minutes || 0) + min};
+  if (!db) return;
+  try { const ref = db.doc("practice/" + today), p = await ref.get(), old = p.exists ? (p.data() || {}) : {};
+    await ref.set({date: today, minutes: (old.minutes || 0) + min, lessons: old.lessons || 0}); } catch(e) {}
+}
+function stopTimer(){ if (timerId) clearInterval(timerId); timerId = null; if (lessonSave) lessonSave(true); lessonActivity = null; lessonSave = null; }
 ["pointerdown","pointermove","keydown","wheel","touchstart","input","scroll"].forEach(ev => window.addEventListener(ev, () => { if (lessonActivity) lessonActivity(); }, {passive:true, capture:true}));
-window.addEventListener("pagehide", () => { if (lessonSave) lessonSave(); });
+window.addEventListener("pagehide", () => { if (lessonSave) lessonSave(true); });
 document.addEventListener("visibilitychange", () => { if (document.hidden && lessonSave) lessonSave(); });
 const chats = {}; // lesson n -> [{role, content, hidden, error}]
 function metBefore(n){
@@ -1382,9 +1389,13 @@ function renderLesson(n, sec){
   const activeKey = "es-lesson-active-" + n;
   let activeMs = store.get(activeKey) !== null && store.get(activeKey) !== "" ? +store.get(activeKey) : (started ? Math.min(Date.now() - started, 60 * 60000) : 0);
   let lastAct = Date.now(), lastTick = Date.now(), paused = false;
-  const save = () => { if (started && !l.done) store.set(activeKey, String(Math.round(activeMs))); };
+  // redoing a finished lesson: the time still counts in the heatmap (minutes added to today's practice; the lesson record is left alone)
+  let creditedMs = 0;
+  const creditRedo = final => { const owed = activeMs - creditedMs, min = final ? Math.round(owed / 60000) : Math.floor(owed / 60000);
+    if (min >= 1) { creditedMs += min * 60000; addPracticeMinutes(min); } };
+  const save = final => { if (!started) return; if (l.done) creditRedo(final === true); else store.set(activeKey, String(Math.round(activeMs))); };
   const show = () => { const t = Math.floor(activeMs / 1000);
-    timerEl.textContent = `${String(Math.floor(t/60)).padStart(2,"0")}:${String(t%60).padStart(2,"0")}` + (paused ? " · paused" : "");
+    timerEl.textContent = (l.done ? "↻ " : "") + `${String(Math.floor(t/60)).padStart(2,"0")}:${String(t%60).padStart(2,"0")}` + (paused ? " · paused" : "");
     timerEl.classList.toggle("paused", paused);
     timerEl.title = paused ? "Paused after 5 minutes with no activity. Move the mouse, scroll or type to carry on." : "Active lesson time (pauses after 5 minutes with no activity)"; };
   const tick = () => { if (!started) return;
@@ -1394,11 +1405,12 @@ function renderLesson(n, sec){
     const idle = now - lastAct >= IDLE_MS;
     if (idle !== paused) { paused = idle; save(); }
     show(); };
-  const startTimer = () => { if (l.done) return; if (!started) { started = Date.now(); store.set(startKey, String(started)); activeMs = 0;
+  const startTimer = () => { if (l.done && !started) { started = Date.now(); activeMs = 0; }
+    if (!started) { started = Date.now(); store.set(startKey, String(started)); activeMs = 0;
     live.starts["l" + n] = {n, startedAt: new Date(started).toISOString()};
     if (db) db.doc("starts/l" + n).set(live.starts["l" + n]).catch(() => {});
     if (refreshDecks) refreshDecks(); }
-    stopTimer(); lastAct = lastTick = Date.now(); paused = false; tick();
+    if (timerId) { clearInterval(timerId); timerId = null; } lastAct = lastTick = Date.now(); paused = false; tick();
     let saveAt = 0;
     timerId = setInterval(() => { tick(); if (Date.now() - saveAt > 5000) { saveAt = Date.now(); save(); } }, 1000);
     lessonSave = save;
@@ -1476,7 +1488,7 @@ function renderLesson(n, sec){
     const visible = convo.filter(m => !m.hidden);
     if (!visible.length && streamText == null) {
       msgs.append(h("div",{class:"empty-chat"}, h("div",{style:"font-size:1.6rem"},"👋"),
-        h("p",{}, l.done ? "You've finished this lesson. You can still practise with your tutor." : "Your tutor will take you through the lesson step by step: warm-up, new phrases, practice and a role-play."),
+        h("p",{}, l.done ? "You've finished this lesson. You can still practise with your tutor, and the time counts in your heatmap." : "Your tutor will take you through the lesson step by step: warm-up, new phrases, practice and a role-play."),
         h("button",{class:"btn", onclick: startLesson}, l.done ? "Practise again" : "▶ Start lesson")));
       return;
     }
