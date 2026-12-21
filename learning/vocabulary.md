@@ -132,6 +132,7 @@ _Drop -ar / -er / -ir and add the same endings every time: -o, -s, (none), -mos,
 | aprender | ah-pren-DEHR | to learn | aprendo · aprendes · aprende · aprendemos · aprendéis · aprenden |  | 17 |
 | beber | beh-BEHR | to drink | bebo · bebes · bebe · bebemos · bebéis · beben |  | 17 |
 | cenar | theh-NAR | to have dinner | ceno · cenas · cena · cenamos · cenáis · cenan |  | 22 |
+| practicar | prahk-tee-KAR | to practise | practico · practicas · practica · practicamos · practicáis · practican |  | 18 |
 
 ### Irregular verbs
 _The stem or the yo form changes (*tengo, quiero, soy*), so learn all six forms by heart._
@@ -319,27 +320,27 @@ _Jobs follow the masculine/feminine endings: -o → -a, -or → -ora; most -e wo
 | el enfermero / la enfermera | ehl ehn-fehr-MEH-roh / lah ehn-fehr-MEH-rah | nurse | 16 |
 | el camarero / la camarera | ehl kah-mah-REH-roh / lah kah-mah-REH-rah | waiter / waitress | 16 |
 | el ingeniero / la ingeniera | ehl een-heh-NYEH-roh / lah een-heh-NYEH-rah | engineer | 16 |
-| el cocinero / la cocinera | ehl koh-thee-NEH-roh / lah koh-thee-NEH-rah | cook, chef | 16 |
-| el abogado / la abogada | ehl ah-boh-GAH-doh / lah ah-boh-GAH-dah | lawyer | 16 |
-| el funcionario / la funcionaria | ehl foon-thyoh-NAH-ryoh / lah foon-thyoh-NAH-ryah | civil servant | 16 |
-| el dependiente / la dependienta | ehl deh-pehn-DYEHN-teh / lah deh-pehn-DYEHN-tah | shop assistant | 16 |
+| el cocinero / la cocinera | ehl koh-thee-NEH-roh / lah koh-thee-NEH-rah | cook, chef | 19 |
+| el abogado / la abogada | ehl ah-boh-GAH-doh / lah ah-boh-GAH-dah | lawyer | 19 |
+| el funcionario / la funcionaria | ehl foon-thyoh-NAH-ryoh / lah foon-thyoh-NAH-ryah | civil servant | 19 |
+| el dependiente / la dependienta | ehl deh-pehn-DYEHN-teh / lah deh-pehn-DYEHN-tah | shop assistant | 19 |
 | el / la estudiante | ehl / lah ehs-too-DYAHN-teh | student | 5 |
 
 ### Where people work
 | Spanish | Sounds like | English | Lesson |
 |---|---|---|---|
 | el hospital | ehl ohs-pee-TAHL | hospital | 16 |
-| el restaurante | ehl rehs-tow-RAHN-teh | restaurant | 16 |
-| la oficina | lah oh-fee-THEE-nah | office | 16 |
-| el colegio | ehl koh-LEH-hyoh | school (for children) | 16 |
-| la universidad | lah oo-nee-behr-see-DAHD | university | 16 |
-| la tienda | lah TYEHN-dah | shop | 16 |
+| el restaurante | ehl rehs-tow-RAHN-teh | restaurant | 19 |
+| la oficina | lah oh-fee-THEE-nah | office | 19 |
+| el colegio | ehl koh-LEH-hyoh | school (for children) | 19 |
+| la universidad | lah oo-nee-behr-see-DAHD | university | 19 |
+| la tienda | lah TYEHN-dah | shop | 19 |
 
 ### Not working
 | Spanish | Sounds like | English | Lesson |
 |---|---|---|---|
 | Estoy en paro | ehs-TOY ehn PAH-roh | I'm out of work | 16 |
-| Estoy jubilado / jubilada | ehs-TOY hoo-bee-LAH-doh / -dah | I'm retired | 16 |
+| Estoy jubilado / jubilada | ehs-TOY hoo-bee-LAH-doh / -dah | I'm retired | 19 |
 
 ## 🍽️ Food and drink
 | Spanish | Sounds like | English | Lesson |
@@ -497,3 +498,12 @@ _Words that don't have a topic yet. When a few share a topic, they move into a c
 | siempre | SYEM-preh | always | 22 |
 | en casa de… | ehn KAH-sah deh | at…'s house | 22 |
 | Somos quince | SOH-mohs KEEN-theh | There are fifteen of us | 22 |
+| también | tahm-BYEN | also, too (before the verb) | 18 |
+| donde | DOHN-deh | where (no accent when it isn't a question) | 18 |
+| ahora | ah-OH-rah | now | 18 |
+| difícil | dee-FEE-theel | difficult | 18 |
+| interesante | een-teh-reh-SAHN-teh | interesting | 18 |
+| el compañero / la compañera | ehl kohm-pah-NYEH-roh / lah kohm-pah-NYEH-rah | classmate, colleague | 18 |
+| el país / los países | ehl pah-EES / lohs pah-EE-sehs | country / countries | 18 |
+| solo / sola | SOH-loh / SOH-lah | alone | 18 |
+| Ha sido un placer | ah SEE-doh oon plah-THEHR | It's been a pleasure | 18 |

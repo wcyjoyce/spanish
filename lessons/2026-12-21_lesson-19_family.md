@@ -10,7 +10,7 @@
 ## A) Agenda
 
 **By the end of today you can:**
-1. Name the **10 most common family members**, male and female
+1. Catch up on the jobs added to Lesson 16, then name the **10 most common family members**, male and female
 2. Use the possessives from Lesson 13 with family: *mi madre, mis padres, nuestra abuela, su hermano*
 3. Know that the masculine plural covers a mixed group: *los padres* = parents, *los hermanos* = brothers and sisters
 4. Ask and answer ***¿Tienes hermanos?*** and talk about your family in 4–5 sentences
@@ -18,6 +18,23 @@
 ---
 
 ## B) Lesson summary
+
+### 0. 🔁 Catch-up: the jobs from the updated Lesson 16
+Lesson 16 got a bigger Jobs section after you'd finished it, so here are the words you haven't practised yet. The others (*profesor, médico, enfermero, camarero, ingeniero, estudiante*, *el hospital*, *Estoy en paro*) you already know.
+
+| He | She | Sounds like | Meaning | Where (*trabaja en…*) |
+|---|---|---|---|---|
+| **el cocinero** | **la cocinera** | koh-thee-NEH-roh / -rah | cook, chef | **un restaurante** (rehs-tow-RAHN-teh, restaurant) |
+| **el abogado** | **la abogada** | ah-boh-GAH-doh / -dah | lawyer | **una oficina** (oh-fee-THEE-nah, office) |
+| **el funcionario** | **la funcionaria** | foon-thyoh-NAH-ryoh / -ryah | civil servant (a job with the state) | **una oficina** |
+| **el dependiente** | **la dependienta** | deh-pehn-DYEHN-teh / -tah | shop assistant | **una tienda** (TYEHN-dah, shop) |
+
+Two more places: **el colegio** (koh-LEH-hyoh, school for children) and **la universidad** (oo-nee-behr-see-DAHD, university). And if someone has stopped working: **Estoy jubilado / jubilada** (hoo-bee-LAH-doh, I'm retired).
+
+**Quick recall:** say what each person does and where: a woman who cooks in a restaurant · a man who works for the state · a woman who sells clothes in a shop · a retired man (*estoy…*).
+<details><summary>Answers</summary>Es cocinera y trabaja en un restaurante. · Es funcionario y trabaja en una oficina. · Es dependienta y trabaja en una tienda. · Estoy jubilado.</details>
+
+The full set is in the [Lesson 16 flashcards](../flashcards/2026-12-18_age-jobs.md) (*Jobs* and *Where people work* decks).
 
 ### 1. In context: Marta's family photo
 Marta shows Javi a photo from home. They're friends, so it's *tú*. Just listen for now: every family word here is in section 2.

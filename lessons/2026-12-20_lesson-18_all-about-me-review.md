@@ -78,10 +78,27 @@ Deck: [2026-12-20_all-about-me-review](../flashcards/2026-12-20_all-about-me-rev
 
 ---
 
-## Session notes _(filled in after the lesson)_
-- **Done:** ☐
+## Session notes _(from the dashboard lesson, Mon 21 Dec 2026, 46 min)_
+- **Done:** ✅ 2026-12-21 (46 min, in the dashboard)
 - **Wins 🎉:**
+  - A full one-minute introduction (name, origin, where they live, job, age, why Spanish) with a question back
+  - *pues…* and *bueno…* used naturally while thinking and changing topic
+  - Long sentences with *porque* to explain why they're learning Spanish
+  - Possessives right first time: *mis llaves, nuestro piso, su perro, vuestros cuadernos*
+  - Questions with ¿ and accents: *¿Cuándo comes? ¿Por qué estudias inglés? ¿Quién es tu profesora?*
+  - *¿A qué se dedica?* (usted) for an older stranger; a rescue phrase when stuck; a polite *Hasta mañana, Carmen. Muchas gracias.*
 - **Mistakes and corrections:**
-- **Role-play rating:**
-- **Learner feedback:** Liked: · Improve: · Rating: _/5
-- **Carry-over to next lesson:**
+  - *Soy de…, y vivo aquí también en un piso* → **Soy de… y también vivo aquí, en un piso** (*también* goes before the verb)
+  - *porque querer visitar unas países quieres hablan español* → **porque quiero visitar países donde hablan español** (yo = *quiero*; no article; *donde* links the parts)
+  - *dondé trabajas?* → **¿dónde trabajas?** (accent on the first syllable, opening ¿)
+  - *¿Quieres tu hermano?* → **¿Quién es tu hermano?** (*quién* = who; *quieres* = you want)
+  - *Comes conmigo mañana?* → **¿Comes conmigo mañana?** (opening ¿)
+  - *Quiero un café con leche para mí, agua para ella…* → **Para mí, un café con leche; para ella, agua…** (start with *para*, drop the verb)
+  - *quiero practico* → **quiero practicar** (after *quiero*, the infinitive)
+  - *Comó se dice…?* → **¿Cómo se dice…?** (accent on the first syllable, opening ¿)
+  - *aprenden* (to *vosotros*) → **aprendéis** (*vosotros* = -éis)
+  - *leemo* → **leemos** (*nosotros* = -mos)
+- **Role-play rating:** 4/5 (tutor's rating)
+- **Self-scorecard:** possessives and *para mí / conmigo*: needs work · question words, jobs, new verbs: so-so · one-minute introduction: confident
+- **Learner feedback:** Liked: (none given) · Improve: no English translations in role-plays unless there are new words; start each lesson by revisiting the week's material, not "how are you?" · Rating: (none given)
+- **Carry-over to next lesson:** plural verb endings (*leemos, aprendéis*), *¿* and accents, possessives and *para mí*. Lesson 16 was rewritten after the learner finished it, so the added jobs get a catch-up at the start of Lesson 19. Homework: record the one-minute introduction as a baseline for Checkpoint 1 (2–3 Jan).

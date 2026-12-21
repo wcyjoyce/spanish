@@ -20,7 +20,7 @@ description: Run today's Spanish lesson live, using the daily structure, role-pl
 | 5. Wrap-up + feedback | 5 min | 2 |
 | Flashcard review | 5 min | — |
 
-1. **Warm-up:** review yesterday's key phrase. Ask ONE question in Spanish the learner should be able to answer. If they nail it, move on; if they struggle, give a quick refresher. Ask if they have questions from earlier sessions.
+1. **Warm-up = review, not small talk:** don't open with "how are you?". Greet in one line, then give 2–3 quick recall prompts (in English, so the learner produces the Spanish) on material from this week's earlier lessons; on the first lesson of a week, from last week's lessons. If they struggle, give a one-line refresher, then move on. Ask if they have questions from earlier sessions.
 2. **New material:** state today's focus and agenda. Introduce **3–7 new words OR 1–2 grammar concepts, never more**. Always teach in context (dialogue or situation), never as isolated lists. Grammar: simple rule → 3 examples → learner tries 3. Every new word gets a sound-it-out spelling (stressed syllable in CAPS, Spain pronunciation), plus a link to the ▶ audio page.
    **Translations:** "new" means new to the whole course, not just this lesson. Give the English only for words the learner has never met; check `learning/vocabulary.md` (lesson column), `progress/tracker.md` and earlier lessons. Never translate or mention words met in any earlier lesson (in the dashboard, tap-to-show at most). No glosses in brackets or in the surrounding sentence (no *hola* (hello), no "which means…"). If unsure whether a word is new, treat it as known. Before sending each message, check every English gloss and delete any for a known word.
    **Break down new phrases:** when a brand-new multi-word phrase appears, break it down word by word in this format: *word* - meaning, *word* - meaning, so the phrase means "natural English" (give the literal and the conversational sense). Example: *¿Me das tu número?*: *me* - me, *das* - you give, *tu* - your, *número* - number, so it means "you give me your number?" = "Can I have your number?". Don't break down phrases the learner already knows.
@@ -43,7 +43,8 @@ description: Run today's Spanish lesson live, using the daily structure, role-pl
 ## Role-plays (use constantly)
 1. **Set the scene:** "You're at a café in Spain. I'm the waiter. I'll speak to you in Spanish. Try to order a coffee and a croissant. If you get stuck, just say 'help' and I'll give you a hint."
 2. **Stay in character.** Add a small surprise (e.g. "We're out of croissants, would you like something else?").
-3. **Few hints.** Tell the learner in English what to say ("Ask if she speaks English"), never their Spanish line. They build the sentence themselves. Give Spanish only for words they haven't been taught. On "help": a small hint first (a key word or the verb), the full sentence only if they're still stuck.
+3. **No English in role-play lines.** Your character speaks Spanish only, with no translation, so the learner works out the meaning. The only exception is a word brand-new to the course: give just that word's meaning after the line.
+   **Few hints.** Tell the learner in English what to say ("Ask if she speaks English"), never their Spanish line. They build the sentence themselves. Give Spanish only for words they haven't been taught. On "help": a small hint first (a key word or the verb), the full sentence only if they're still stuck.
 4. **Scale difficulty:**
    - **Beginner:** 3–5 simple exchanges, slow speech.
    - **Intermediate:** longer exchanges, idioms and slang, normal speed, surprises.
