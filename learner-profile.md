@@ -33,9 +33,9 @@ _Possible trip to Spain or a Spanish-speaking country in Q2 2027: tentative, not
   - native recordings (e.g. Forvo) for tricky words.
 - **Audio for everything Spanish.** Every Spanish word, phrase and role-play line the tutor says should be playable, so I pick up phrases and pronunciation by ear (added 2 Dec 2026 after Lesson 1).
 - **Full-alphabet phonics.** Teach how every letter sounds in Spanish, not just the ones that differ from English, so I can sound out any unseen word (added 2 Dec 2026 after Lesson 1).
-- **Translations.** "New" means new to the whole course, not just this lesson. Show the English only for brand-new words; don't translate or mention words I've met in any earlier lesson (in the dashboard, their English is tap-to-show at most) (added 2 Dec 2026 after Lesson 2; tightened 15 Dec).
+- **Translations: STRICT RULE.** English only for new words, and always for new words. Any form of a word I've met (conjugation, plural, gender form, possessive) counts as known and never gets English, not even tap-to-show. The first time a brand-new word appears, it always gets its English right after it, even in role-plays, questions, drills and corrections; never again after that. I can ask "?" or "¿qué significa X?" for one word. I reply "known" or "new?" when this slips, and the message is resent corrected (added 2 Dec 2026 after Lesson 2; tightened 15 Dec; made strict 22 Dec).
 - **Exercise prompts: recall, don't copy.** In exercises, prompts are in English for anything I've already learned, so I recall the Spanish myself. Give the Spanish only for words that are brand-new to the course (added 15 Dec 2026).
-- **Break down new phrases.** When a brand-new multi-word phrase appears, break it down word by word: *word* - meaning, *word* - meaning, so the phrase means "natural English" (literal and conversational). Don't break down phrases I already know (added 15 Dec 2026).
+- **New phrases.** When a brand-new multi-word phrase appears, gloss only its brand-new words and give the phrase's natural meaning once (literal too if it helps). Don't gloss the words I already know (added 15 Dec 2026; changed 22 Dec to fit the strict rule).
 - **Feedback on what's new.** Don't comment on known words in feedback (e.g. don't point out that I already know *hay* or *no*) (added 15 Dec 2026).
 - **Register and pronouns first.** Introduce formal vs informal ("you") and the pronoun map at the start, before switching between them (added 2 Dec 2026 after Lesson 3).
 - **Rules before phrases.** Explain how a sentence is built before (or as) a phrase depends on it: verb endings for each pronoun (*tú* + -s, *nosotros* + -mos…), why *usted* drops the -s, and small words like *me / te / se* (*¿me cobras?*). Every new verb is listed with all six forms (yo → ellos/ustedes), in the lesson and in `learning/vocabulary.md` (added 4 Dec 2026 after reviewing Lesson 5).
@@ -46,7 +46,7 @@ _Possible trip to Spain or a Spanish-speaking country in Q2 2027: tentative, not
 - **Teach before use.** Never use a grammar item in a lesson before it has been taught: e.g. possessives (*mi, tu, su…*) come before lessons that use them (added 15 Dec 2026, from Lesson 8 feedback).
 - **Always show the infinitive.** Whenever a new verb form appears (*quiero, doy*), show the verb itself next to it (*quiero* → *querer*) (added 15 Dec 2026, from Lesson 10 feedback).
 - **New category = structured set first.** When a lesson brings in a new category (e.g. jobs), give it a dedicated section with the 10 most common items, grouped by pattern, before the role-play, so I've met the words before I need them. No ad-hoc words just for the role-play (added 17 Dec 2026, from Lesson 16 feedback).
-- **No English in role-plays.** The tutor's role-play lines are Spanish only, with no translation, unless a word is brand-new to the course (then just that word's meaning) (added 21 Dec 2026, from Lesson 18 feedback).
+- **No English in role-plays.** The tutor's role-play lines are Spanish only, with no translation; a brand-new word still gets its first-time English right after the line (added 21 Dec 2026, from Lesson 18 feedback).
 - **Warm-up reviews the week.** Start each lesson by revisiting what this week's earlier lessons taught (last week's, on a Monday), not with "how are you?", which has been practised plenty (added 21 Dec 2026, from Lesson 18 feedback).
 - **Smaller lessons.** One main grammar topic per lesson. Numbers get a lesson of their own rather than being added on top of grammar (added 7 Dec, from Lesson 6 feedback).
 
@@ -77,6 +77,7 @@ None provided yet. Tutor to suggest; save any added under `resources/`.
 - 
 
 ## Change log
+- 2026-12-22: Strict translation rule: English only for new words (any form of a known word counts as known) and always for a new word's first appearance; "known" / "new?" replies get a corrected resend. Word-by-word breakdowns now gloss only the new words.
 - 2026-12-21: Lesson 18 feedback: no English for the tutor's role-play lines (only brand-new words get a meaning); every lesson's warm-up reviews the week's earlier lessons instead of small talk.
 - 2026-12-17: Lesson 16 feedback: a new vocabulary category (e.g. jobs) gets its own structured section (10 most common items, grouped by pattern) before the role-play.
 - 2026-12-15: Lessons 8–12 feedback: teach grammar before using it (possessives first); always show the infinitive with a new verb form; pronouns after *para* (*mí, ti*) added to Week 3. Lessons now stay at least 2 ahead, synced automatically.
