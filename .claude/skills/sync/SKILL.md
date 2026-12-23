@@ -23,6 +23,6 @@ Count lessons with no `lessons/l<N>` doc in the dashboard and `**Done:** ☐` in
 ## 3. Publish and save
 1. `python3 dashboard/build.py`
 2. Check the page loads without errors (Playwright, mocked `window.claude`), including the new lessons.
-3. Publish `dashboard/index.html` to the dashboard URL with `Artifact` (same `url`, no `capabilities`).
+3. Update the dashboard from `dashboard/index.html`: with the `Artifact` tool (same `url`, no `capabilities`), or with the artifacts server's `publish_files` (slug `23b5c587-1e0b-4421-85cc-f07c7a02d952`, `index.html` only, base_version from `get_artifact`), whichever this session has.
 4. Commit and push to the working branch without asking. Commit messages end with the attribution lines from the session's instructions.
 5. Tell the learner: what synced, what changed in their profile/skills, and what's next (the next lesson and how many are ready).
