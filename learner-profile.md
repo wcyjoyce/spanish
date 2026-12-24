@@ -77,6 +77,7 @@ None provided yet. Tutor to suggest; save any added under `resources/`.
 - 
 
 ## Change log
+- 2026-12-23: Lesson 21 feedback (first-time English still missing): the cause was a dashboard bug, not the rule. The chat counted a new word as known as soon as it appeared, even with no English, and then hid the tutor's gloss that came right after. Fixed: a word only counts as known once its English has been shown, and the chat now adds the English itself if the tutor leaves it out for a listed new word.
 - 2026-12-22: Strict translation rule: English only for new words (any form of a known word counts as known) and always for a new word's first appearance; "known" / "new?" replies get a corrected resend. Word-by-word breakdowns now gloss only the new words.
 - 2026-12-21: Lesson 18 feedback: no English for the tutor's role-play lines (only brand-new words get a meaning); every lesson's warm-up reviews the week's earlier lessons instead of small talk.
 - 2026-12-17: Lesson 16 feedback: a new vocabulary category (e.g. jobs) gets its own structured section (10 most common items, grouped by pattern) before the role-play.

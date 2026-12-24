@@ -1,0 +1,503 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Week 5 Audio Cards</title>
+<style>
+  :root { --bg:#faf7f2; --card:#ffffff; --ink:#1f1b16; --muted:#6b6259; --accent:#c2410c; --line:#e7e0d6; }
+  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --bg:#171411; --card:#221e1a; --ink:#f3ede6; --muted:#a89f95; --accent:#fb923c; --line:#3a332c; } }
+  :root[data-theme="dark"] { --bg:#171411; --card:#221e1a; --ink:#f3ede6; --muted:#a89f95; --accent:#fb923c; --line:#3a332c; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  main { max-width:760px; margin:0 auto; padding:24px 16px 48px; }
+  h1 { font-size:1.6rem; margin:0 0 4px; }
+  h2 { font-size:1.05rem; margin:28px 0 10px; color:var(--accent); }
+  .sub { color:var(--muted); margin:0 0 16px; }
+  .bar { display:flex; flex-wrap:wrap; gap:12px; align-items:center; padding:12px; border:1px solid var(--line); border-radius:12px; background:var(--card); }
+  .bar label { display:flex; gap:6px; align-items:center; cursor:pointer; }
+  .warn { color:var(--accent); font-size:.9rem; }
+  .card { display:grid; grid-template-columns:auto 1fr; gap:4px 14px; align-items:center; padding:12px 14px; margin:8px 0; border:1px solid var(--line); border-radius:12px; background:var(--card); }
+  button.play { width:44px; height:44px; border-radius:50%; border:none; background:var(--accent); color:#fff; font-size:1rem; cursor:pointer; grid-row:span 2; }
+  .es { font-weight:600; font-size:1.1rem; }
+  .meta { color:var(--muted); font-size:.92rem; }
+  .hide-en .en { filter:blur(5px); }
+  .hide-en .card:hover .en, .hide-en .card:focus-within .en { filter:none; }
+  .playall { padding:8px 14px; border-radius:8px; border:1px solid var(--accent); background:transparent; color:var(--accent); cursor:pointer; font:inherit; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Semana 5: Audio Cards 🇪🇸</h1>
+  <p class="sub">Press ▶, listen, then say it out loud 3×. The voice is your browser's Spain Spanish (es-ES) voice.</p>
+  <div class="bar">
+    <label><input type="checkbox" id="slow"> Slow</label>
+    <label><input type="checkbox" id="hide"> Hide English (test yourself)</label>
+    <button class="playall" id="all">▶ Play all</button>
+    <span class="warn" id="warn"></span>
+  </div>
+  <div id="decks"></div>
+</main>
+<script>
+const decks = [
+ [
+  "Lección 23: Sounds, stress and numbers",
+  [
+   [
+    "la palabra",
+    "lah pah-LAH-brah",
+    "word"
+   ],
+   [
+    "en voz alta",
+    "ehn bohth AHL-tah",
+    "out loud"
+   ],
+   [
+    "otra vez",
+    "OH-trah behth",
+    "again"
+   ],
+   [
+    "¿Puedes leer las palabras en voz alta?",
+    "PWEH-dehs leh-EHR lahs pah-LAH-brahs ehn bohth AHL-tah",
+    "Can you read the words out loud?"
+   ],
+   [
+    "¿Puedes repetir otra vez, más despacio?",
+    "PWEH-dehs reh-peh-TEER OH-trah behth, mahs dehs-PAH-thyoh",
+    "Can you repeat it again, more slowly?"
+   ],
+   [
+    "catorce",
+    "kah-TOR-theh",
+    "14"
+   ],
+   [
+    "cuarenta",
+    "kwah-REN-tah",
+    "40"
+   ],
+   [
+    "quince",
+    "KEEN-theh",
+    "15"
+   ],
+   [
+    "cincuenta",
+    "theen-KWEN-tah",
+    "50"
+   ],
+   [
+    "sesenta",
+    "seh-SEN-tah",
+    "60"
+   ],
+   [
+    "setenta",
+    "seh-TEN-tah",
+    "70"
+   ],
+   [
+    "noventa",
+    "noh-BEN-tah",
+    "90"
+   ],
+   [
+    "dieciséis",
+    "dyeh-thee-SAYS",
+    "16"
+   ],
+   [
+    "cuarenta y siete",
+    "kwah-REN-tah ee SYEH-teh",
+    "47"
+   ],
+   [
+    "cincuenta y nueve",
+    "theen-KWEN-tah ee NWEH-beh",
+    "59"
+   ],
+   [
+    "cien",
+    "thyen",
+    "100"
+   ]
+  ]
+ ],
+ [
+  "Lección 23: dialogue",
+  [
+   [
+    "Hola, ¿qué tal? ¿Cómo te llamas?",
+    "Ana",
+    "Hi, how are you? What's your name?"
+   ],
+   [
+    "Me llamo Sam. ¿Cómo se escribe? Ese, a, eme.",
+    "Tú",
+    "My name's Sam. How do you spell it? S, A, M."
+   ],
+   [
+    "Muy bien. ¿Puedes leer las palabras en voz alta?",
+    "Ana",
+    "Very good. Can you read the words out loud?"
+   ],
+   [
+    "Sí, vale: cereza, jirafa, guitarra…",
+    "Tú",
+    "Yes, OK: cherry, giraffe, guitar…"
+   ],
+   [
+    "Otra vez, más despacio, por favor.",
+    "Ana",
+    "Again, more slowly, please."
+   ],
+   [
+    "¿Y los números? ¿Cuarenta y siete o cincuenta y siete?",
+    "Tú",
+    "And the numbers? Forty-seven or fifty-seven?"
+   ],
+   [
+    "Cuarenta y siete. ¡Muy bien!",
+    "Ana",
+    "Forty-seven. Very good!"
+   ]
+  ]
+ ],
+ [
+  "Lección 24: The verb machine",
+  [
+   [
+    "hablamos",
+    "ah-BLAH-mohs",
+    "we speak"
+   ],
+   [
+    "coméis",
+    "koh-MAYS",
+    "you all eat (vosotros)"
+   ],
+   [
+    "vivís",
+    "bee-BEES",
+    "you all live (vosotros)"
+   ],
+   [
+    "leemos",
+    "leh-EH-mohs",
+    "we read (keep the s!)"
+   ],
+   [
+    "aprendéis",
+    "ah-pren-DAYS",
+    "you all learn (vosotros)"
+   ],
+   [
+    "viven",
+    "BEE-behn",
+    "they live"
+   ],
+   [
+    "mis padres son médicos",
+    "mees PAH-drehs sohn MEH-dee-kohs",
+    "my parents are doctors"
+   ],
+   [
+    "mis padres están en Valencia",
+    "mees PAH-drehs ehs-TAHN ehn bah-LEN-thyah",
+    "my parents are in Valencia"
+   ],
+   [
+    "quiero practicar",
+    "KYEH-roh prahk-tee-KAR",
+    "I want to practise"
+   ],
+   [
+    "¿tenéis…?",
+    "teh-NAYS",
+    "do you (all) have…? (vosotros)"
+   ],
+   [
+    "¿queréis…?",
+    "keh-RAYS",
+    "do you (all) want…? (vosotros)"
+   ],
+   [
+    "sois",
+    "soys",
+    "you all are (vosotros, what you're like)"
+   ],
+   [
+    "visitar",
+    "bee-see-TAR",
+    "to visit"
+   ],
+   [
+    "el viaje",
+    "ehl BYAH-heh",
+    "trip, journey"
+   ],
+   [
+    "¡Buen viaje!",
+    "bwehn BYAH-heh",
+    "Have a good trip!"
+   ],
+   [
+    "viajo por España",
+    "BYAH-hoh por ehs-PAH-nyah",
+    "I travel around Spain"
+   ],
+   [
+    "Tengo muchas ganas.",
+    "TEN-goh MOO-chahs GAH-nahs",
+    "I'm really looking forward to it."
+   ]
+  ]
+ ],
+ [
+  "Lección 24: dialogue",
+  [
+   [
+    "¡Hola! Mañana viajo por Andalucía con mis padres.",
+    "Javi",
+    "Hi! Tomorrow I'm travelling around Andalusia with my parents."
+   ],
+   [
+    "¡Qué bien! ¿Estáis contentos?",
+    "Tú",
+    "How nice! Are you (all) happy?"
+   ],
+   [
+    "Sí, pero mis padres están un poco nerviosos. ¡Son muy serios!",
+    "Javi",
+    "Yes, but my parents are a bit nervous. They're very serious!"
+   ],
+   [
+    "¿Y qué queréis visitar?",
+    "Tú",
+    "And what do you (all) want to visit?"
+   ],
+   [
+    "Queremos visitar Sevilla y Granada. Tengo muchas ganas.",
+    "Javi",
+    "We want to visit Seville and Granada. I'm really looking forward to it."
+   ],
+   [
+    "¡Buen viaje, Javi!",
+    "Tú",
+    "Have a good trip, Javi!"
+   ]
+  ]
+ ],
+ [
+  "Lección 25: People and Nochevieja",
+  [
+   [
+    "mis abuelos son mayores",
+    "mees ah-BWEH-lohs sohn mah-YOH-rehs",
+    "my grandparents are elderly"
+   ],
+   [
+    "mis amigas son guapas e inteligentes",
+    "mees ah-MEE-gahs sohn GWAH-pahs eh een-teh-lee-HEN-tehs",
+    "my friends (women) are pretty and clever"
+   ],
+   [
+    "mi hermana es un poco seria",
+    "mee ehr-MAH-nah ehs oon POH-koh SEH-ryah",
+    "my sister is a bit serious"
+   ],
+   [
+    "¿Dónde están tus padres?",
+    "DOHN-deh ehs-TAHN toos PAH-drehs",
+    "Where are your parents?"
+   ],
+   [
+    "Mi hermano es serio, pero hoy está nervioso.",
+    "mee ehr-MAH-noh ehs SEH-ryoh, PEH-roh oy ehs-TAH nehr-BYOH-soh",
+    "My brother is serious, but today he's nervous."
+   ],
+   [
+    "las campanadas",
+    "lahs kahm-pah-NAH-dahs",
+    "the midnight chimes"
+   ],
+   [
+    "después",
+    "dehs-PWEHS",
+    "afterwards, then"
+   ],
+   [
+    "la persona / las personas",
+    "lah pehr-SOH-nah / lahs pehr-SOH-nahs",
+    "person / people"
+   ],
+   [
+    "cada",
+    "KAH-dah",
+    "each, every"
+   ],
+   [
+    "a las doce",
+    "ah lahs DOH-theh",
+    "at twelve (o'clock)"
+   ],
+   [
+    "rápido",
+    "RAH-pee-doh",
+    "fast"
+   ],
+   [
+    "el año que viene",
+    "ehl AH-nyoh keh BYEH-neh",
+    "next year"
+   ],
+   [
+    "¡Feliz Año!",
+    "feh-LEETH AH-nyoh",
+    "Happy New Year! (short)"
+   ]
+  ]
+ ],
+ [
+  "Lección 25: dialogue",
+  [
+   [
+    "En Nochevieja cenamos en familia.",
+    "Lucía",
+    "On New Year's Eve we have dinner as a family."
+   ],
+   [
+    "Después, muchas personas están en la Puerta del Sol, en Madrid.",
+    "Lucía",
+    "Afterwards, lots of people are in the Puerta del Sol, in Madrid."
+   ],
+   [
+    "A las doce hay campanadas: una uva con cada campanada.",
+    "Lucía",
+    "At twelve there are chimes: one grape with each chime."
+   ],
+   [
+    "¡Doce uvas muy rápido! Es difícil, pero muy divertido.",
+    "Lucía",
+    "Twelve grapes really fast! It's hard, but great fun."
+   ],
+   [
+    "Y después: ¡Feliz Año!",
+    "Lucía",
+    "And then: Happy New Year!"
+   ],
+   [
+    "¿Y tú? ¿Qué quieres para el año que viene?",
+    "Lucía",
+    "And you? What do you want for next year?"
+   ]
+  ]
+ ],
+ [
+  "Lección 26: Checkpoint 1",
+  [
+   [
+    "¿Cómo te llamas?",
+    "KOH-moh teh YAH-mahs",
+    "What's your name? (friend)"
+   ],
+   [
+    "¿De dónde eres?",
+    "deh DOHN-deh EH-rehs",
+    "Where are you from? (friend)"
+   ],
+   [
+    "¿Dónde vives?",
+    "DOHN-deh BEE-behs",
+    "Where do you live? (friend)"
+   ],
+   [
+    "¿A qué te dedicas?",
+    "ah keh teh deh-DEE-kahs",
+    "What do you do? (friend)"
+   ],
+   [
+    "¿Cuántos años tienes?",
+    "KWAHN-tohs AH-nyohs TYEH-nehs",
+    "How old are you? (friend)"
+   ],
+   [
+    "¿Tienes hermanos?",
+    "TYEH-nehs ehr-MAH-nohs",
+    "Do you have any brothers or sisters?"
+   ],
+   [
+    "Aprendo español porque…",
+    "ah-PREN-doh ehs-pah-NYOHL POR-keh",
+    "I'm learning Spanish because…"
+   ],
+   [
+    "pues…",
+    "pwehs",
+    "well… (while you think)"
+   ],
+   [
+    "sesenta y seis",
+    "seh-SEN-tah ee says",
+    "66"
+   ],
+   [
+    "setenta y seis",
+    "seh-TEN-tah ee says",
+    "76"
+   ],
+   [
+    "noventa y nueve",
+    "noh-BEN-tah ee NWEH-beh",
+    "99"
+   ],
+   [
+    "veintiuno",
+    "bayn-tee-OO-noh",
+    "21"
+   ]
+  ]
+ ]
+];
+const synth = window.speechSynthesis;
+let voice = null;
+function pickVoice(){
+  if(!synth) return;
+  const vs = synth.getVoices();
+  voice = vs.find(v=>v.lang==="es-ES") || vs.find(v=>v.lang && v.lang.startsWith("es")) || null;
+  document.getElementById("warn").textContent = !vs.length ? "" :
+    (voice ? (voice.lang==="es-ES" ? "" : "No Spain voice found; using " + voice.lang + ".") : "No Spanish voice installed on this device.");
+}
+function say(text){
+  if(!synth) { document.getElementById("warn").textContent = "Audio isn't supported in this browser."; return Promise.resolve(); }
+  return new Promise(res=>{
+    const u = new SpeechSynthesisUtterance(text.replace(/[«»]/g,""));
+    u.lang = "es-ES"; if(voice) u.voice = voice;
+    u.rate = document.getElementById("slow").checked ? 0.6 : 0.9;
+    u.onend = res; u.onerror = res; synth.speak(u);
+  });
+}
+const root = document.getElementById("decks");
+decks.forEach(([title, cards])=>{
+  const h = document.createElement("h2"); h.textContent = title; root.appendChild(h);
+  cards.forEach(([es, sl, en])=>{
+    const d = document.createElement("div"); d.className = "card";
+    const b = document.createElement("button"); b.className = "play"; b.textContent = "▶"; b.setAttribute("aria-label","Play " + es);
+    b.onclick = ()=>{ synth && synth.cancel(); say(es); };
+    const e = document.createElement("div"); e.className = "es"; e.textContent = es;
+    const m = document.createElement("div"); m.className = "meta"; m.innerHTML = "<span></span> · <span class='en'></span>";
+    m.children[0].textContent = sl; m.children[1].textContent = en;
+    d.append(b, e, m); root.appendChild(d);
+  });
+});
+document.getElementById("hide").onchange = e => document.body.classList.toggle("hide-en", e.target.checked);
+document.getElementById("all").onclick = async ()=>{
+  if(!synth) return; synth.cancel();
+  for(const [, cards] of decks) for(const [es] of cards){ await say(es); await new Promise(r=>setTimeout(r, 2500)); }
+};
+pickVoice(); if(synth) synth.onvoiceschanged = pickVoice;
+</script>
+</body>
+</html>

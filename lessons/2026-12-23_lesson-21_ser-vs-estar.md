@@ -101,10 +101,23 @@ Deck: [2026-12-23_ser-estar](../flashcards/2026-12-23_ser-estar.md)
 
 ---
 
-## Session notes _(filled in after the lesson)_
-- **Done:** ☐
+## Session notes _(from the dashboard lesson, Wed 23 Dec 2026, 36 min)_
+- **Done:** ✅ 2026-12-23 (36 min, in the dashboard)
 - **Wins 🎉:**
+  - All three review recalls right: *nuestra abuela, Mi hermana es alta y simpática, ¿tienes hermanos?*
+  - *estar* for feelings and places: *Estoy contenta, Mi abuela está enferma, Mis padres están en…*
+  - Every feeling adjective matched its gender (*cansada, nerviosa, ocupada*)
+  - *ser* and *estar* in one sentence: *Mi hermano es serio, pero hoy está nervioso*
+  - The ser/estar test applied in drills (*Mi tío es muy divertido, Mis primas son jóvenes*)
+  - Reasons with *porque*, including a longer sentence of their own; a natural *¡Vaya! ¡Que te mejores!* in the role-play
+  - Asked why *Nochebuena* had no English, which uncovered a dashboard bug (see below)
 - **Mistakes and corrections:**
-- **Role-play rating:**
-- **Learner feedback:** Liked: · Improve: · Rating: _/5
-- **Carry-over to next lesson:**
+  - *Soy contenta* → **Estoy contenta** (a feeling right now = *estar*)
+  - *Mis padres estamos en…* → **Mis padres están en…** (*mis padres* = they)
+  - *estoy occupada* → **estoy ocupada** (one c)
+  - *¿Dónde son tus abuelos?* → **¿Dónde están tus abuelos?** (where someone is = *estar*)
+  - *está contenta porque viaja en…* → **viaja por…** (travelling around a country = *por*)
+  - *con mis sobridos* → **con mis sobrinos** (n, not d)
+- **Role-play rating:** 5/5 (tutor's rating)
+- **Learner feedback:** Liked: (none given) · Improve: new words still weren't showing their English the first time they appeared; reinforce the rule · Rating: (none given). Root cause found and fixed in the dashboard (23 Dec): the chat page was hiding the tutor's first-time gloss when the new word had already appeared in the sentence before it. The page now also adds a missing gloss itself for any listed new word.
+- **Carry-over to next lesson:** homework: (1) three check-ins today saying how they feel and why, with *porque*; (2) three family pairs, each with one *ser* and one *estar* sentence. Watch *por* for travel and the spelling of *ocupada* and *sobrinos*.

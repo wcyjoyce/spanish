@@ -107,10 +107,25 @@ Deck: [2026-12-22_describing-people](../flashcards/2026-12-22_describing-people.
 
 ---
 
-## Session notes _(filled in after the lesson)_
-- **Done:** ☐
+## Session notes _(from the dashboard lesson, Wed 23 Dec 2026, 28 min)_
+- **Done:** ✅ 2026-12-23 (28 min, in the dashboard)
 - **Wins 🎉:**
+  - Review warm-up right first time: *mis padres, nuestra abuela, ¿tienes hermanos?*
+  - Built *¿Cómo es tu madre?* on their own and used it naturally
+  - Correct adjective endings for him and her (*serio / seria, baja, guapa, divertida*)
+  - Plural agreement across sentences, including *mis tías son amables* and *jóvenes* with its accent
+  - Spotted the tutor's own slip in the role-play (*¿Tu madre es alta? ¿O tu padre?*) and flagged a known phrase being re-taught
+  - Three descriptive sentences with *e* before *inteligentes* and correct plurals (*jóvenes, divertidos*)
 - **Mistakes and corrections:**
-- **Role-play rating:**
-- **Learner feedback:** Liked: · Improve: · Rating: _/5
-- **Carry-over to next lesson:**
+  - *muy sympatico* → **muy simpático** (i not y; accent on the third syllable from the end)
+  - *mi madres es muy amable* → **mi madre es muy amable** (one person, no -s)
+  - *son mayors* → **son mayores** (consonant ending + -es)
+  - *una poco seria* → **un poco seria** (*un poco* never changes)
+  - *mis amigas son guapa y inteligentes* → **mis amigas son guapas e inteligentes** (agreement; *y* → *e* before an "ee" sound)
+  - *mis tíos* (women only) → **mis tías**
+  - opposite of *alto*: *alta* → **bajo** (a different word, not the other gender)
+  - *Mi hermana es ni alta ni baja* → **Mi hermana no es ni alta ni baja, pero es muy guapa** (*ni… ni* is extra, not core)
+  - *soy seria y no maja* → **Soy seria, pero no soy maja** (repeat the verb after *no*; *pero* for contrast; minor)
+- **Role-play rating:** 4/5 (tutor's rating)
+- **Learner feedback:** Liked: (none given) · Improve: (none given) · Rating: (none given). In the lesson: don't re-teach known words such as *pero* and *un poco*.
+- **Carry-over to next lesson:** homework: (1) *alto, simpático, amable, joven* in all four forms, out loud, twice; (2) 4 sentences about a friend (name, age, job, two adjectives). *Ni… ni* and *bastante* came up unplanned: not core, leave for later.

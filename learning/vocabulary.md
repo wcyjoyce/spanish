@@ -135,6 +135,8 @@ _Drop -ar / -er / -ir and add the same endings every time: -o, -s, (none), -mos,
 | beber | beh-BEHR | to drink | bebo · bebes · bebe · bebemos · bebéis · beben |  | 17 |
 | cenar | theh-NAR | to have dinner | ceno · cenas · cena · cenamos · cenáis · cenan |  | 22 |
 | practicar | prahk-tee-KAR | to practise | practico · practicas · practica · practicamos · practicáis · practican |  | 18 |
+| viajar | byah-HAR | to travel (*por* = around a place) | viajo · viajas · viaja · viajamos · viajáis · viajan |  | 21 |
+| visitar | bee-see-TAR | to visit | visito · visitas · visita · visitamos · visitáis · visitan |  | 24 |
 
 ### Irregular verbs
 _The stem or the yo form changes (*tengo, quiero, soy*), so learn all six forms by heart._
@@ -196,6 +198,11 @@ _Who receives the action. They go right before the verb: *¿Me cobras?* = Will y
 | ¿Habla inglés? | AH-blah een-GLEHS | Do you speak English? (formal) | 4 |
 | ¿Cómo? | KOH-moh | Sorry, what? | 4 |
 | No sé | noh SEH | I don't know | 4 |
+| otra vez | OH-trah behth | again | 23 |
+| en voz alta | ehn bohth AHL-tah | out loud | 23 |
+| ¿Puedes leer…? | PWEH-dehs leh-EHR | Can you read…? | 23 |
+| la palabra | lah pah-LAH-brah | word | 23 |
+
 
 ## 🔢 Numbers
 | Spanish | Sounds like | English | Lesson |
@@ -398,6 +405,8 @@ _The masculine plural covers a mixed group: *los padres* = parents, *los hermano
 | la gente | lah HEN-teh | people | 2 |
 | el / la turista | ehl / lah too-REES-tah | tourist | 18 |
 | el compañero / la compañera | ehl kohm-pah-NYEH-roh / lah kohm-pah-NYEH-rah | classmate, colleague | 18 |
+| la persona / las personas | lah pehr-SOH-nah / lahs pehr-SOH-nahs | person / people (always feminine) | 25 |
+
 
 ## 🕐 Times of day
 _Times of day take *por*: *estudio por la tarde* (not *en la tarde*)._
@@ -439,6 +448,8 @@ _Adjectives go after the noun and match it: -o → -a (*alto / alta*), -e and co
 | serio / seria | SEH-ryoh / SEH-ryah | serious | 20 |
 | inteligente | een-teh-lee-HEN-teh | clever, intelligent | 20 |
 | amable | ah-MAH-bleh | kind | 20 |
+| majo / maja | MAH-hoh / MAH-hah | nice, lovely (very Spain) | 20 |
+| gracioso / graciosa | grah-THYOH-soh / -sah | funny, amusing | 21 |
 | ¿Cómo es…? | KOH-moh ehs | What's… like? | 20 |
 
 ## 😊 How you feel
@@ -455,6 +466,7 @@ _How someone is right now uses *estar*: *Estoy cansado*, never *soy cansado*._
 | mal | mahl | bad, not well | 21 |
 | fatal | fah-TAHL | awful, terrible | 21 |
 | ¡Que te mejores! | keh teh meh-HOH-rehs | Get well soon! | 21 |
+| solo / sola | SOH-loh / SOH-lah | alone | 18 |
 
 ## 🎄 Christmas in Spain
 | Spanish | Sounds like | English | Lesson |
@@ -470,6 +482,10 @@ _How someone is right now uses *estar*: *Estoy cansado*, never *soy cansado*._
 | ¡Feliz Navidad! | feh-LEETH nah-bee-DAHD | Merry Christmas! | 22 |
 | ¡Feliz Año Nuevo! | feh-LEETH AH-nyoh NWEH-boh | Happy New Year! | 22 |
 | Somos quince | SOH-mohs KEEN-theh | There are fifteen of us | 22 |
+| las campanadas | lahs kahm-pah-NAH-dahs | the midnight chimes (31 Dec) | 25 |
+| a las doce | ah lahs DOH-theh | at twelve (o'clock) | 25 |
+| el año que viene | ehl AH-nyoh keh BYEH-neh | next year | 25 |
+
 
 ## 🌍 Countries and languages
 _Languages and nationalities are lowercase in Spanish: *hablo inglés*, *soy de España*._
@@ -521,6 +537,7 @@ _Small words that join ideas or add detail. No accent on *donde* and *cuando* un
 | Spanish | Sounds like | English | Lesson |
 |---|---|---|---|
 | pero | PEH-roh | but | 1 |
+| e | eh | and (instead of *y* before an "ee" sound: *guapas e inteligentes*) | 20 |
 | para | PAH-rah | for | 14 |
 | también | tahm-BYEN | also, too (before the verb) | 18 |
 | donde | DOHN-deh | where (no accent when it isn't a question) | 18 |
@@ -529,6 +546,19 @@ _Small words that join ideas or add detail. No accent on *donde* and *cuando* un
 | mucho / mucha | MOO-choh / MOO-chah | a lot of, lots of | 17 |
 | despacio | dehs-PAH-thyoh | slowly | 17 |
 | no… nada | noh… NAH-dah | (not) anything, nothing | 17 |
+| después | dehs-PWEHS | afterwards, then | 25 |
+| cada | KAH-dah | each, every | 25 |
+| rápido | RAH-pee-doh | fast | 25 |
+
+
+## ✈️ Trips
+_Travelling around a place takes *por*: *viajo por España*._
+
+| Spanish | Sounds like | English | Lesson |
+|---|---|---|---|
+| el viaje | ehl BYAH-heh | trip, journey | 24 |
+| ¡Buen viaje! | bwehn BYAH-heh | Have a good trip! | 24 |
+| Tengo muchas ganas. | TEN-goh MOO-chahs GAH-nahs | I'm really looking forward to it. | 24 |
 
 ## 📦 Other words met
 _Words that don't have a topic yet. When a few share a topic, they move into a category of their own._
@@ -537,4 +567,3 @@ _Words that don't have a topic yet. When a few share a topic, they move into a c
 |---|---|---|---|
 | el perro | ehl PEH-rroh | the dog | 1 |
 | conoce a… | koh-NOH-theh ah | he/she is meeting… (from *conocer*) | 21 |
-| solo / sola | SOH-loh / SOH-lah | alone | 18 |
