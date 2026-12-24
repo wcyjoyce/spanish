@@ -32,7 +32,7 @@ Tap ▶ on each line. Javi (from Lesson 8) is on the phone with you.
 |---|---|---|---|
 | **viajar por…** | byah-HAR por | to travel around… | *viajar* (Lesson 21) + ***por*** = around, through a place. Not *en*: *viajo por España* |
 | **visitar** | bee-see-TAR | to visit | Regular -ar like *hablar*: *visito, visitas, visita, visitamos, visitáis, visitan*. Cognate of English *visit* |
-| **el viaje** | ehl BYAH-heh | trip, journey | From *viajar*. Masculine, despite the -e |
+| **el viaje** 🔁 | ehl BYAH-heh | trip, journey | Met in Lesson 22, no English needed now. From *viajar*. Masculine, despite the -e |
 | **¡Buen viaje!** | bwehn BYAH-heh | Have a good trip! | *buen* - good (*bueno* loses its -o before a masculine noun), *viaje* - trip |
 | **Tengo muchas ganas.** | TEN-goh MOO-chahs GAH-nahs | I'm really looking forward to it. | *tengo* - I have, *muchas* - a lot of, *ganas* - wish/desire, so "I have a lot of desire" = "I'm really looking forward to it" |
 

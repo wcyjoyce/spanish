@@ -260,6 +260,6 @@ _Light week: four review lessons, with 31 Dec and 1 Jan off. Each one rehearses 
 |---|---|---|---|---|---|
 | Mon 28 Dec | 🔁 Review | [Lección 23: Read it out loud: sounds, stress and numbers](../lessons/2026-12-28_lesson-23_sounds-numbers-check.md) | [sounds-numbers](../flashcards/2026-12-28_sounds-numbers.md) | Every letter and the 3 stress rules on unseen words; tricky numbers 0–100 | 3 phrases |
 | Tue 29 Dec | 🔁 Review | [Lección 24: The verb machine](../lessons/2026-12-29_lesson-24_verbs-check.md) | [verbs-check](../flashcards/2026-12-29_verbs-check.md) | Present tense for all six people; *ser, estar, tener, querer*; the five verb traps; *viajar por* | 1 verb + 3 phrases |
-| Wed 30 Dec | 🔁 Review | [Lección 25: People, ser and estar, and Nochevieja](../lessons/2026-12-30_lesson-25_people-nochevieja.md) | [people-nochevieja](../flashcards/2026-12-30_people-nochevieja.md) | Adjective agreement, *ser* vs *estar*, reading about *Nochevieja* | 7 words |
+| Wed 30 Dec | 🔁 Review | [Lección 25: People, ser and estar, and Nochevieja](../lessons/2026-12-30_lesson-25_people-nochevieja.md) | [people-nochevieja](../flashcards/2026-12-30_people-nochevieja.md) | Adjective agreement, *ser* vs *estar*, reading about *Nochevieja* | 6 words (+ *después* from L22) |
 | Sat 2 Jan (or Sun 3) | ✅ Checkpoint | [Lección 26: ✅ Checkpoint 1: Foundations](../lessons/2027-01-02_lesson-26_checkpoint-1.md) | [checkpoint-1](../flashcards/2027-01-02_checkpoint-1.md) | 20 unseen words aloud, one-minute introduction, numbers 0–100, Phase 1 scorecard | none |
 

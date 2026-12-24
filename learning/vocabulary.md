@@ -137,6 +137,7 @@ _Drop -ar / -er / -ir and add the same endings every time: -o, -s, (none), -mos,
 | practicar | prahk-tee-KAR | to practise | practico · practicas · practica · practicamos · practicáis · practican |  | 18 |
 | viajar | byah-HAR | to travel (*por* = around a place) | viajo · viajas · viaja · viajamos · viajáis · viajan |  | 21 |
 | visitar | bee-see-TAR | to visit | visito · visitas · visita · visitamos · visitáis · visitan |  | 24 |
+| pasar | pah-SAR | to come in (*¡Pasa!* friend / *¡Pase!* usted); to spend time | paso · pasas · pasa · pasamos · pasáis · pasan |  | 22 |
 
 ### Irregular verbs
 _The stem or the yo form changes (*tengo, quiero, soy*), so learn all six forms by heart._
@@ -546,7 +547,9 @@ _Small words that join ideas or add detail. No accent on *donde* and *cuando* un
 | mucho / mucha | MOO-choh / MOO-chah | a lot of, lots of | 17 |
 | despacio | dehs-PAH-thyoh | slowly | 17 |
 | no… nada | noh… NAH-dah | (not) anything, nothing | 17 |
-| después | dehs-PWEHS | afterwards, then | 25 |
+| ni | nee | nor; or (after *no*: *no tengo hermanos ni hermanas*) | 22 |
+| que | keh | who, that (no accent: *una hermana que se llama…*) | 22 |
+| después | dehs-PWEHS | afterwards, then | 22 |
 | cada | KAH-dah | each, every | 25 |
 | rápido | RAH-pee-doh | fast | 25 |
 
@@ -556,7 +559,7 @@ _Travelling around a place takes *por*: *viajo por España*._
 
 | Spanish | Sounds like | English | Lesson |
 |---|---|---|---|
-| el viaje | ehl BYAH-heh | trip, journey | 24 |
+| el viaje | ehl BYAH-heh | trip, journey | 22 |
 | ¡Buen viaje! | bwehn BYAH-heh | Have a good trip! | 24 |
 | Tengo muchas ganas. | TEN-goh MOO-chahs GAH-nahs | I'm really looking forward to it. | 24 |
 
@@ -566,4 +569,5 @@ _Words that don't have a topic yet. When a few share a topic, they move into a c
 | Spanish | Sounds like | English | Lesson |
 |---|---|---|---|
 | el perro | ehl PEH-rroh | the dog | 1 |
+| el gato | ehl GAH-toh | the cat | 22 |
 | conoce a… | koh-NOH-theh ah | he/she is meeting… (from *conocer*) | 21 |

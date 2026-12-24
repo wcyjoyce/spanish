@@ -110,8 +110,30 @@ Deck: [2026-12-26_christmas-review](../flashcards/2026-12-26_christmas-review.md
 
 ---
 
-## Session notes _(filled in after the lesson)_
-- **Done:** ☐
+## Session notes _(from the dashboard lesson, Thu 24 Dec 2026, 65 min)_
+- **Done:** ✅ 2026-12-24 (65 min, in the dashboard)
+- **Wins 🎉:**
+  - Warm-up on family, adjectives and *ser* vs *estar*, with every correction fixed on the second try
+  - All six forms of *cenar* typed, *ceno* and *cenamos* right first time
+  - Marta's text read and understood: *en casa de mis abuelos, quince, doce uvas*
+  - *Cenamos con mis abuelos en Nochebuena* written with every word right
+  - Week 4 review quiz done, with several old errors fixed on retry
+  - Kept the whole dinner role-play going, with *usted* used correctly and sentences of their own
+- **Mistakes and corrections:**
+  - *mis abuelos están jòvenes* → **Mis abuelos son jóvenes.** (what someone is like = *ser*; acute accent ó)
+  - *mi madre está seriosa, perro hoy está contenta* → **Mi madre es seria, pero hoy está contenta.** (character = *ser*; *seria*; *pero* has one r)
+  - *¡felix navidad!* → **¡Feliz Navidad!** (z, said "th")
+  - *No tengo hermanos, pero tengo una hermana mayor* → **Solo tengo una hermana mayor.** (*hermanos* includes sisters)
+  - *¿Tiene hermanos?* to a friend → **¿Tienes hermanos?**; *Tengo una hermana mayor se llama…* → **…mayor y se llama…** (link two ideas)
+  - *¿Comó es tu hermano?* → **¿Cómo es tu hermano?** (accent on the first syllable)
+  - *Mis padres son contentos* → **Mis padres están contentos.** (feelings = *estar*)
+  - *¿Comó estáis su familia?* → **¿Cómo está su familia?** (*usted* / *su familia* = *está*)
+  - *Muchas gracias para sus cenar* → **Muchas gracias por la cena.** (thanks for = *por*; the noun is *la cena*)
+  - *¡Feliz Nuevo Año!* → **¡Feliz Año Nuevo!** (noun first, then the adjective)
+- **Role-play rating:** 4/5 (tutor's rating)
+- **Learner feedback:** Liked: (none given) · Improve: (none given) · Rating: (none given)
+- **Carry-over to next lesson:** still to type the *que* sentence about their sister (*Tengo una hermana que se llama…*). *por* vs *para* comes properly later. Homework: a 30-second voice note wishing a Spanish friend *¡Feliz Navidad!*, or five lines like Marta's text about their own holiday dinner. Keep practising *cenar* in all six forms and *ser* vs *estar*.
+- **Words met here and taught again in Week 5:** *después* (Lesson 25) and *el viaje* (Lesson 24) were glossed in this lesson, so they now count as known.
 - **Wins 🎉:**
 - **Mistakes and corrections:**
 - **Role-play rating:**

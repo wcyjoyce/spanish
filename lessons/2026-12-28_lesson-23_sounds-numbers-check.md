@@ -15,6 +15,8 @@
 3. Ask someone to say something again, more slowly
 4. Get ready for **Checkpoint 1** (Sat 2 Jan): this lesson rehearses part 1 (20 unseen words) and part 3 (numbers)
 
+> 🔁 **Warm-up from Lesson 22:** type the sentence left over from last time, *Tengo una hermana que se llama…* (*que* = who), then say *¡Feliz Año Nuevo!* with the noun first.
+
 ---
 
 ## B) Lesson summary

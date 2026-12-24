@@ -31,7 +31,7 @@ Tap ▶ on each line, listen once without reading, then read along.
 | Word / phrase | Sounds like | Meaning | Notes |
 |---|---|---|---|
 | **las campanadas** | lahs kahm-pah-NAH-dahs | the (midnight) chimes | *la campanada* = one chime. In Spain, "the campanadas" = the 12 chimes at midnight on 31 Dec |
-| **después** | dehs-PWEHS | afterwards, then | Stress on the last syllable: the accent wins |
+| **después** 🔁 | dehs-PWEHS | afterwards, then | Met in Lesson 22, no English needed now. Stress on the last syllable: the accent wins |
 | **la persona / las personas** | lah pehr-SOH-nah | person / people | Always feminine, even for a man: *Juan es una persona amable* |
 | **cada** | KAH-dah | each, every | Never changes: *cada uva, cada campanada* |
 | **el año que viene** | ehl AH-nyoh keh BYEH-neh | next year | *el año* - the year, *que* - that, *viene* - comes, so "the year that comes" = "next year" (fixed phrase) |
