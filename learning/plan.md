@@ -97,7 +97,7 @@ _v3 (3 Dec 2026): from Week 2 the syllabus follows a general course, the way a r
 ### Phase 2: Everyday life, A1 → A2 (W6–W18)
 | Wk | Dates | Theme | G | V/S | Check |
 |---|---|---|---|---|---|
-| 6 | 4–10 Jan | **Where I live** | *estar* for location; *hay* vs *está*; prepositions of place | Home, rooms, the town (shops, places), *¿dónde está…?* | 🔁 |
+| 6 | 4–10 Jan | **Where I live** · 📚 [lessons + flashcards](#10-lesson--flashcard-index) | *estar* for location; *hay* vs *está*; prepositions of place | Home, rooms, the town (shops, places), *¿dónde está…?* | 🔁 |
 | 7 | 11–17 Jan | **My day** | Reflexive verbs (*me levanto*); telling the time | Daily routine, days of the week, how often | 🔁 |
 | 8 | 18–24 Jan | **What I want and can do** | Stem-changing verbs (e→ie, o→ue, e→i): *querer, poder, preferir* | Free time, abilities, saying what you'd like | 🔁 |
 | 9 | 25–31 Jan | **Likes and dislikes** | *gustar, encantar, parecer* (*me parece…*); *también / tampoco* | Hobbies, music, food opinions, agreeing | 📊 30 Jan |
@@ -187,6 +187,7 @@ Tell me which ones you adopt and I'll save them to `resources/`:
     - Phase 3 extended to W26; Phase 4 reordered around the priorities.
     - Tentative Q2 2027 trip noted (not a target).
   - 2026-12-02: Week 1 lessons and flashcards built and linked in section 10.
+  - 2026-12-27: Week 6 built (Lessons 27–32, *Where I live*): rooms of the home, *hay* vs *está*, 10 prepositions of place with *del*, places in town with a *barrio* reading, asking the way with *buscar*, and a review with a flat ad. Lesson 29 falls on *Día de Reyes* (6 Jan). Five Checkpoint 1 reading words were swapped after the tutor used them in Lesson 23.
   - 2026-12-23: Week 5 built (Lessons 23–26, light consolidation week): reading unseen words and numbers, the present-tense verb machine with the tracker's five verb traps, people and *ser* vs *estar* with *Nochevieja*, and ✅ Checkpoint 1 on Sat 2 Jan. Few new words (up to 7 a lesson); 31 Dec and 1 Jan off.
   - 2026-12-19: Week 4 built (Lessons 19–22, a light Christmas week): family, describing people, *ser* vs *estar*, Christmas in Spain. Each new category gets a structured set (up to 10 items, grouped by pattern) before the role-play, from Lesson 16 feedback; no new words just for a role-play; English only for words new to the course.
   - 2026-12-15: Week 3 built (Lessons 13–18) with Lessons 8–12 feedback: possessives moved up from Week 4 and taught first, before lessons use them; pronouns after *para* / *con* (*mí, ti, conmigo, contigo*) added; the infinitive is shown next to every new verb form. *parecer* joins *gustar* in Week 9. Lessons are now kept at least 2 ahead by the `sync` skill.
@@ -262,4 +263,17 @@ _Light week: four review lessons, with 31 Dec and 1 Jan off. Each one rehearses 
 | Tue 29 Dec | 🔁 Review | [Lección 24: The verb machine](../lessons/2026-12-29_lesson-24_verbs-check.md) | [verbs-check](../flashcards/2026-12-29_verbs-check.md) | Present tense for all six people; *ser, estar, tener, querer*; the five verb traps; *viajar por* | 1 verb + 3 phrases |
 | Wed 30 Dec | 🔁 Review | [Lección 25: People, ser and estar, and Nochevieja](../lessons/2026-12-30_lesson-25_people-nochevieja.md) | [people-nochevieja](../flashcards/2026-12-30_people-nochevieja.md) | Adjective agreement, *ser* vs *estar*, reading about *Nochevieja* | 6 words (+ *después* from L22) |
 | Sat 2 Jan (or Sun 3) | ✅ Checkpoint | [Lección 26: ✅ Checkpoint 1: Foundations](../lessons/2027-01-02_lesson-26_checkpoint-1.md) | [checkpoint-1](../flashcards/2027-01-02_checkpoint-1.md) | 20 unseen words aloud, one-minute introduction, numbers 0–100, Phase 1 scorecard | none |
+
+### Week 6 (4–10 Jan): Where I live
+_Phase 2 begins. One main grammar point a day: *hay* vs *está* (Tue) and prepositions with *del* (Wed). Mon and Thu each open a new vocabulary set with its own structured list first._
+**▶ Audio for the whole week:** [Week 6 audio cards](../flashcards/2027-01-04_week-06_audio.html)
+
+| Date | Day | Lesson | Flashcards | Focus | New items |
+|---|---|---|---|---|---|
+| Mon 4 Jan | New topic | [Lección 27: Mi casa: the rooms of your home](../lessons/2027-01-04_lesson-27_my-home.md) | [my-home](../flashcards/2027-01-04_my-home.md) | 10 rooms and spaces (structured set), *grande / pequeño*, *Mi piso tiene… / En mi piso hay…* | 8 rooms + 2 adjectives |
+| Tue 5 Jan | Grammar | [Lección 28: ¿Hay o está?](../lessons/2027-01-05_lesson-28_hay-or-esta.md) | [hay-or-esta](../flashcards/2027-01-05_hay-or-esta.md) | *hay* (something new) vs *está / están* (where a specific thing is); *ahí, allí, por aquí* | 1 grammar point + 3 words |
+| Wed 6 Jan | Speaking | [Lección 29: Encima, debajo, al lado](../lessons/2027-01-06_lesson-29_where-things-are.md) | [where-things-are](../flashcards/2027-01-06_where-things-are.md) | 10 prepositions of place (structured set), *de + el = del*; *Día de Reyes* | prepositions + *del* |
+| Thu 7 Jan | Reading | [Lección 30: Mi barrio: places in town](../lessons/2027-01-07_lesson-30_my-barrio.md) | [my-barrio](../flashcards/2027-01-07_my-barrio.md) | 10 places in town (structured set), Pablo's *barrio* text, *hay* + *está* together | 10 places |
+| Fri 8 Jan | Role-play | [Lección 31: ¿Dónde está? Asking the way](../lessons/2027-01-08_lesson-31_directions.md) | [directions](../flashcards/2027-01-08_directions.md) | *a la derecha / izquierda, todo recto, en la esquina*, *buscar* (all forms), asking a stranger | 1 verb + 5 phrases |
+| Sat 9 Jan (or Sun 10) | 🔁 Weekly review | [Lección 32: Mi casa y mi barrio](../lessons/2027-01-09_lesson-32_week-6-review.md) | [week-6-review](../flashcards/2027-01-09_week-6-review.md) | Flat ad reading, review quiz, one-minute talk, viewing-a-flat role-play, scorecard | *se alquila* |
 

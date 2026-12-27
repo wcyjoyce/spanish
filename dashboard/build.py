@@ -124,7 +124,8 @@ def render_md(text):
                     else:
                         merged.append(part)
                 if len(merged) > 1 and len(strip_md(merged[-1]).split()) <= 2:
-                    merged[-2] += " " + merged.pop()
+                    last = merged.pop()  # pop first: merged[-2] would point past the end after the pop
+                    merged[-1] += " " + last
                 parts = merged
                 html_parts = []
                 for part in parts:

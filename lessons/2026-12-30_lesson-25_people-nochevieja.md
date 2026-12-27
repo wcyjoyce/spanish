@@ -86,10 +86,26 @@ Deck: [2026-12-30_people-nochevieja](../flashcards/2026-12-30_people-nochevieja.
 
 ---
 
-## Session notes _(filled in after the lesson)_
-- **Done:** ☐
+## Session notes _(from the dashboard lesson, Sun 27 Dec 2026, 30 min)_
+- **Done:** ✅ 2026-12-27 (30 min, in the dashboard)
 - **Wins 🎉:**
+  - All three opening recall sentences right first time
+  - Understood the *Nochevieja* reading, including the nuance of *muy rápido*
+  - *quiero* + infinitive, two wishes joined in one sentence
+  - *mayores* and *Mis amigas son guapas e inteligentes* right after the fixes
+  - *es* for character, *está* for today: *Mis padres están en casa · Mi abuela está enferma hoy · ¿Cómo está tu hermano hoy?*
+  - *usted* and *su familia* right in the role-play, ending with *Estoy contenta de estar aquí con su familia*
 - **Mistakes and corrections:**
-- **Role-play rating:**
-- **Learner feedback:** Liked: · Improve: · Rating: _/5
-- **Carry-over to next lesson:**
+  - *quiero aprendo España* → **El año que viene quiero viajar por España y practicar mucho español.** (infinitive after *quiero*; *por*)
+  - *mis abuelos son mayors* → **mayores** (consonant + -es)
+  - *mis amigos son guapas y inteligentes* → **Mis amigas son guapas e inteligentes.** (*amigas* for women; *y* → *e*)
+  - *mi hermana está un poco seria* → **es un poco seria** (character = *ser*)
+  - *¿Qué es / está tu hermano?* → **¿Cómo es / está tu hermano?** (*cómo* = what… like / how)
+  - *Están un placer estar aquí* → **Es un placer estar aquí.** (*un placer* is singular)
+  - *tengo una hermano mayor se llama…* → **Tengo una hermana mayor que se llama…** (*hermana*; *que* links the two ideas)
+  - *[their sister] es en [a country]* → **está en…** (where someone is = *estar*)
+  - *¿Cómo estáis tu familia?* → **¿Cómo está su familia?** (*familia* is singular; *su* for *usted*)
+  - *contenta ser aquí con vosotra familia* → **Estoy contenta de estar aquí con su familia.**
+- **Role-play rating:** 4/5 (tutor's rating)
+- **Learner feedback:** Liked: (none given) · Improve: (none given) · Rating: (none given)
+- **Carry-over to next lesson:** homework: (1) describe three family members out loud, one *ser* and one *estar* sentence each; (2) three sentences about next year with *el año que viene* and *quiero* + infinitive. Keep working on *mayores* / -es plurals and *y* → *e*. Next: ✅ Checkpoint 1.

@@ -138,6 +138,7 @@ _Drop -ar / -er / -ir and add the same endings every time: -o, -s, (none), -mos,
 | viajar | byah-HAR | to travel (*por* = around a place) | viajo · viajas · viaja · viajamos · viajáis · viajan |  | 21 |
 | visitar | bee-see-TAR | to visit | visito · visitas · visita · visitamos · visitáis · visitan |  | 24 |
 | pasar | pah-SAR | to come in (*¡Pasa!* friend / *¡Pase!* usted); to spend time | paso · pasas · pasa · pasamos · pasáis · pasan |  | 22 |
+| buscar | boos-KAR | to look for (no word for "for": *busco una farmacia*) | busco · buscas · busca · buscamos · buscáis · buscan |  | 31 |
 
 ### Irregular verbs
 _The stem or the yo form changes (*tengo, quiero, soy*), so learn all six forms by heart._
@@ -148,6 +149,7 @@ _The stem or the yo form changes (*tengo, quiero, soy*), so learn all six forms 
 | estar | ehs-TAR | to be (location, how you are) | estoy · estás · está · estamos · estáis · están |  | 4 |
 | tener | teh-NEHR | to have | tengo · tienes · tiene · tenemos · tenéis · tienen |  | 7 |
 | querer | keh-REHR | to want (*quería* = I'd like, polite) | quiero · quieres · quiere · queremos · queréis · quieren |  | 11 |
+| empezar | em-peh-THAR | to start, begin (*e → ie*, like *querer*) | empiezo · empiezas · empieza · empezamos · empezáis · empiezan |  | 25 |
 | dar | dar | to give (*¿Me das…?* = can I have…?) | doy · das · da · damos · dais · dan |  | 9 |
 
 ### Reflexive verbs
@@ -283,6 +285,11 @@ _Who receives the action. They go right before the verb: *¿Me cobras?* = Will y
 | a ver | ah BEHR | let's see… (while thinking) | 19 |
 | ¿Cómo aprendes español? | KOH-moh ah-PREN-dehs ehs-pah-NYOL | How do you learn Spanish? | 17 |
 | ¡Vaya! | BAH-yah | Oh no! / Oh dear! | 21 |
+| ¡Claro! | KLAH-roh | Of course! | 23 |
+| ¡Me encanta! | meh ehn-KAHN-tah | I love it! | 27 |
+| ¡Qué bonito! | keh boh-NEE-toh | How nice! (about a thing or place) | 27 |
+| ¡Mira! | MEE-rah | Look! (to a friend) | 25 |
+| Es un placer. | ehs oon plah-THEHR | It's a pleasure. | 25 |
 | ¿no? | noh | isn't it? / right? (tag at the end) | 21 |
 | buena idea | BWEH-nah ee-DEH-ah | good idea | 17 |
 | interesante | een-teh-reh-SAHN-teh | interesting | 18 |
@@ -440,6 +447,8 @@ _Adjectives go after the noun and match it: -o → -a (*alto / alta*), -e and co
 | bonito / bonita | boh-NEE-toh / boh-NEE-tah | pretty, nice (for things and places) | 19 |
 | joven (pl. jóvenes) | HOH-behn (HOH-beh-nehs) | young | 20 |
 | mayor | mah-YOR | elderly (polite); older | 20 |
+| largo / larga | LAHR-goh / -gah | long (*pelo largo* = long hair; not "large", that's *grande*) | 24 |
+| viejo / vieja | BYEH-hoh / -hah | old (for things; for people, *mayor* is kinder) | 25 |
 
 ### Personality
 | Spanish | Sounds like | English | Lesson |
@@ -467,6 +476,7 @@ _How someone is right now uses *estar*: *Estoy cansado*, never *soy cansado*._
 | mal | mahl | bad, not well | 21 |
 | fatal | fah-TAHL | awful, terrible | 21 |
 | ¡Que te mejores! | keh teh meh-HOH-rehs | Get well soon! | 21 |
+| ¡Que se mejore! | keh seh meh-HOH-reh | Get well soon! (about him/her, or to *usted*) | 24 |
 | solo / sola | SOH-loh / SOH-lah | alone | 18 |
 
 ## 🎄 Christmas in Spain
@@ -494,20 +504,84 @@ _Languages and nationalities are lowercase in Spanish: *hablo inglés*, *soy de 
 | Spanish | Sounds like | English | Lesson |
 |---|---|---|---|
 | España | ehs-PAH-nyah | Spain | 1 |
+| Sudamérica | soo-dah-MEH-ree-kah | South America | 24 |
 | el país / los países | ehl pah-EES / lohs pah-EE-sehs | country / countries | 18 |
 | español | ehs-pah-NYOHL | Spanish | 4 |
 | inglés · francés · cantonés · chino | een-GLEHS · frahn-THEHS · kahn-toh-NEHS · CHEE-noh | English · French · Cantonese · Chinese (lowercase in Spanish) | 5 |
 
-## 🏠 Home and places
+## 🏠 Home and rooms
 | Spanish | Sounds like | English | Lesson |
 |---|---|---|---|
 | la casa | lah KAH-sah | the house | 1 |
 | la habitación | lah ah-bee-tah-THYOHN | the room | 1 |
 | el piso | ehl PEE-soh | flat (Spain) | 8 |
 | en casa de… | ehn KAH-sah deh | at…'s house | 22 |
+| el salón | ehl sah-LOHN | living room | 25 |
+| la cocina | lah koh-THEE-nah | kitchen | 27 |
+| el dormitorio | ehl dor-mee-TOH-ryoh | bedroom | 27 |
+| el aseo | ehl ah-SEH-oh | (small) toilet, WC | 27 |
+| el comedor | ehl koh-meh-DOR | dining room | 27 |
+| el pasillo | ehl pah-SEE-yoh | hallway, corridor | 27 |
+| la terraza | lah teh-RRAH-thah | terrace | 27 |
+| el balcón | ehl bahl-KOHN | balcony | 27 |
+| el jardín | ehl hahr-DEEN | garden | 27 |
+| grande | GRAHN-deh | big | 27 |
+| pequeño / pequeña | peh-KEH-nyoh / -nyah | small | 27 |
+| se alquila | seh ahl-KEE-lah | for rent (on signs and ads) | 32 |
+
+## 📍 Where things are
+_Where something specific is takes *estar*: *El baño está al lado de la cocina*. Something new takes *hay*: *Hay un baño*. *De* + *el* = *del*: *cerca del metro*._
+
+### Here and there
+| Spanish | Sounds like | English | Lesson |
+|---|---|---|---|
+| ahí | ah-EE | there (near you) | 28 |
+| allí | ah-YEE | over there | 28 |
+| por aquí | por ah-KEE | around here, nearby | 28 |
+
+### Prepositions of place
+| Spanish | Sounds like | English | Lesson |
+|---|---|---|---|
+| encima de | ehn-THEE-mah deh | on, on top of | 29 |
+| debajo de | deh-BAH-hoh deh | under | 29 |
+| dentro de | DEHN-troh deh | inside | 29 |
+| fuera de | FWEH-rah deh | outside | 29 |
+| al lado de | ahl LAH-doh deh | next to | 29 |
+| delante de | deh-LAHN-teh deh | in front of | 29 |
+| detrás de | deh-TRAHS deh | behind | 29 |
+| enfrente de | ehn-FREHN-teh deh | opposite, facing | 29 |
+| cerca de | THEHR-kah deh | near | 29 |
+| lejos de | LEH-hohs deh | far from | 29 |
+| entre… y… | EHN-treh… ee… | between… and… | 29 |
+
+### Directions
+| Spanish | Sounds like | English | Lesson |
+|---|---|---|---|
+| a la derecha | ah lah deh-REH-chah | on the right | 31 |
+| a la izquierda | ah lah eeth-KYEHR-dah | on the left | 31 |
+| todo recto | TOH-doh REHK-toh | straight on | 31 |
+| en la esquina | ehn lah ehs-KEE-nah | on the corner | 31 |
+| segundo / segunda | seh-GOON-doh / -dah | second | 31 |
+
+## 🏘️ Around town
+_Places in a neighbourhood. In Spain people say *el súper* for the supermarket and *el bar* for any café-bar._
+
+| Spanish | Sounds like | English | Lesson |
+|---|---|---|---|
+| el barrio | ehl BAH-rryoh | neighbourhood, area | 30 |
 | la ciudad | lah thyoo-DAHD | city | 2 |
 | el hotel | ehl oh-TEHL | hotel | 2 |
 | el metro | ehl MEH-troh | metro, underground | 17 |
+| el supermercado | ehl soo-pehr-mehr-KAH-doh | supermarket (*el súper*) | 30 |
+| la farmacia | lah fahr-MAH-thyah | chemist's, pharmacy | 30 |
+| el banco | ehl BAHN-koh | bank; bench | 30 |
+| la panadería | lah pah-nah-deh-REE-ah | bakery | 30 |
+| el bar | ehl bahr | bar, café | 30 |
+| la estación | lah ehs-tah-THYOHN | station | 30 |
+| el parque | ehl PAHR-keh | park | 30 |
+| la plaza | lah PLAH-thah | square | 30 |
+| la biblioteca | lah bee-blyoh-TEH-kah | library | 30 |
+| cerrado / cerrada | theh-RRAH-doh / -dah | closed | 31 |
 
 ## 📝 Personal details
 _The words on a form or a sign-up sheet._
@@ -552,6 +626,9 @@ _Small words that join ideas or add detail. No accent on *donde* and *cuando* un
 | después | dehs-PWEHS | afterwards, then | 22 |
 | cada | KAH-dah | each, every | 25 |
 | rápido | RAH-pee-doh | fast | 25 |
+| primero | pree-MEH-roh | first (*primero… después…*) | 24 |
+| casi | KAH-see | almost | 25 |
+| ya | yah | already; now | 25 |
 
 
 ## ✈️ Trips

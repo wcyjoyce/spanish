@@ -32,7 +32,7 @@ Three parts, then a scorecard. Do each part **out loud first**, then type it. Do
 
 ### Part 1: read 20 unseen words aloud
 Read each word out loud, apply the letter sounds and the 3 stress rules (Lesson 23), then check. Meanings are in the answers, for interest only: you don't need to learn them.
-1. murciélago · 2. zanahoria · 3. quiosco · 4. reloj · 5. corazón · 6. vaca · 7. niñera · 8. general · 9. árbol · 10. lápiz · 11. ratón · 12. felicidad · 13. fácil · 14. jirafa · 15. hielo · 16. yogur · 17. pingüino · 18. examen · 19. cereza · 20. guitarra
+1. murciélago · 2. zanahoria · 3. quiosco · 4. reloj · 5. corazón · 6. vaca · 7. niñera · 8. general · 9. árbol · 10. lápiz · 11. ratón · 12. felicidad · 13. fácil · 14. jabón · 15. hielo · 16. yogur · 17. cigüeña · 18. éxito · 19. cebolla · 20. carretera
 
 <details><summary>Answers (stress in capitals)</summary>
 
@@ -51,13 +51,13 @@ Read each word out loud, apply the letter sounds and the 3 stress rules (Lesson 
 | 11 | ratón | rrah-TOHN | accent wins; rolled r at the start | mouse |
 | 12 | felicidad | feh-lee-thee-DAHD | consonant → last; c + i = th | happiness |
 | 13 | fácil | FAH-theel | accent wins | easy |
-| 14 | jirafa | hee-RAH-fah | vowel → second-to-last; j = throaty h | giraffe |
+| 14 | jabón | hah-BOHN | accent wins; j = throaty h | soap |
 | 15 | hielo | YEH-loh | vowel → second-to-last; silent h, so *hie-* sounds like "ye" | ice |
 | 16 | yogur | yoh-GOOR | consonant → last; y = "y" as in *yes* | yogurt |
-| 17 | pingüino | peen-GWEE-noh | gü = gw | penguin |
-| 18 | examen | ehk-SAH-mehn | n → second-to-last | exam |
-| 19 | cereza | theh-REH-thah | c + e and z = th | cherry |
-| 20 | guitarra | gee-TAH-rrah | silent u in *gu*; rolled rr | guitar |
+| 17 | cigüeña | thee-GWEH-nyah | vowel → second-to-last; c + i = th; gü = gw; ñ = ny | stork |
+| 18 | éxito | EHK-see-toh | accent wins; x = ks | success (not "exit") |
+| 19 | cebolla | theh-BOH-yah | vowel → second-to-last; c + e = th; ll = y | onion |
+| 20 | carretera | kah-rreh-TEH-rah | vowel → second-to-last; rolled rr | road |
 </details>
 
 Some of these were practice words in Lesson 23: if you remembered them, great, but read every one as if it were new.

@@ -103,10 +103,21 @@ Deck: [2026-12-28_sounds-numbers](../flashcards/2026-12-28_sounds-numbers.md)
 
 ---
 
-## Session notes _(filled in after the lesson)_
-- **Done:** ☐
+## Session notes _(from the dashboard lesson, Fri 25 Dec 2026, 24 min)_
+- **Done:** ✅ 2026-12-25 (24 min, in the dashboard)
 - **Wins 🎉:**
+  - Three earlier sentences recalled and typed right: *Tengo dos hermanos y una hermana · Mi amiga es alta y simpática · Mi hermano es serio, pero hoy está cansado*
+  - *¿Puedes leer la palabra en voz alta?* right first time, and the full rescue request *¿Puedes repetir la palabra otra vez, más despacio, por favor?*
+  - Hard sounds well done: hard g and rolled rr in *guitarra*, *ll* in *lluvia*, *gü* in *pingüino*
+  - The three stress rules applied correctly to *animal, música, examen*
+  - Every tricky number pair right (*catorce/cuarenta, quince/cincuenta, sesenta/setenta*), and 31–100 built correctly (*cuarenta y siete, cincuenta y nueve, setenta y seis, noventa y nueve, cien*)
+  - Role-play: gave a phone number and age, and told 47 from 57 after asking for a slower repeat in Spanish
 - **Mistakes and corrections:**
-- **Role-play rating:**
-- **Learner feedback:** Liked: · Improve: · Rating: _/5
-- **Carry-over to next lesson:**
+  - *lluvia* in three syllables (yoo-beh-ah) → **YOO-byah** (*i* + *a* glide into one syllable)
+  - Stress not marked on *guitarra*, *pingüino* → **ghee-TAH-rrah, peen-GWEE-noh** (ends in a vowel → second-to-last)
+  - *ex-AH-men* → **ek-SAH-men** (the x starts the next syllable)
+  - Answered "say you're happy" with *¿Está correcto?* → **Estoy contenta.**
+  - Letter names said the English way → **jota** (j), **i griega** (y)
+- **Role-play rating:** 4/5 (tutor's rating)
+- **Learner feedback:** Liked: (none given) · Improve: (none given) · Rating: (none given)
+- **Carry-over to next lesson:** say and type *¿Puedes repetir otra vez, más despacio, por favor?* on their own; *voz* (voice) vs *vez* (time). Homework: read 10 Spanish menu, sign or song words aloud and name the stress rule; write down 10 numbers heard, 5 in words. The tutor used five of the Checkpoint 1 reading words (*cereza, jirafa, guitarra, pingüino, examen*), so the Checkpoint now uses five other unseen words.

@@ -97,10 +97,24 @@ Deck: [2026-12-29_verbs-check](../flashcards/2026-12-29_verbs-check.md)
 
 ---
 
-## Session notes _(filled in after the lesson)_
-- **Done:** ☐
+## Session notes _(from the dashboard lesson, Sat 26 Dec 2026, 38 min)_
+- **Done:** ✅ 2026-12-26 (38 min, in the dashboard)
 - **Wins 🎉:**
+  - 47 and 68 said and typed right; stress fixed in *teléfono*
+  - All six forms of *visitar* (including *visitáis*) and *leer* (*leemos*)
+  - *vosotros* forms right: *estáis, tenéis, queréis*
+  - *quiero visitar Granada*, *queremos visitar Sevilla y Granada*: infinitive after *querer*
+  - *Estoy cansada, pero mi hermana está contenta*; *Mis padres están nerviosos hoy* after the fix
+  - Role-play questions all right: *¿Estáis contentos? ¿Qué queréis visitar? ¿Dónde viajáis?*, plus *quiero viajar por Sudamérica* with *por*, a natural *¡Vaya!* and *¡Buen viaje!*
 - **Mistakes and corrections:**
-- **Role-play rating:**
-- **Learner feedback:** Liked: · Improve: · Rating: _/5
-- **Carry-over to next lesson:**
+  - *teh-LEH-FON-no* → **teh-LEH-foh-noh** (only the accented syllable is strong)
+  - *aprendamos, queramos* → **aprendemos, queremos** (-er verbs: *nosotros* = -emos)
+  - *seis* for *vosotros* of *ser* → **sois**
+  - *ellos son* in the *estar* table → **están**
+  - *Mis padres son nerviosos* → **Mis padres están nerviosos hoy** (feelings = *estar*)
+  - *quiero viajar (South America)* → **quiero viajar por Sudamérica** (*por* + the Spanish place name)
+  - *¡Que te mejores!* / *¡Que se mejores!* about Pablo → **¡Que se mejore!** (talking about him: *se*, no -s)
+  - *Lucia* → **Lucía**; *Seville* → **Sevilla**
+- **Role-play rating:** 4/5 (tutor's rating)
+- **Learner feedback:** Liked: (none given) · Improve: (none given) · Rating: (none given)
+- **Carry-over to next lesson:** the five trouble spots: -emos for -er *nosotros*, *sois*, *están*, *por* after *viajar*, *se mejore*. Homework: a 30-second verb sprint (one -ar, one -er, one -ir verb, all six forms, twice) and a four-sentence dream-trip paragraph (where, with whom, what to visit, how they feel).
