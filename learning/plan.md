@@ -187,6 +187,7 @@ Tell me which ones you adopt and I'll save them to `resources/`:
     - Phase 3 extended to W26; Phase 4 reordered around the priorities.
     - Tentative Q2 2027 trip noted (not a target).
   - 2026-12-02: Week 1 lessons and flashcards built and linked in section 10.
+  - 2026-12-27: ✅ Checkpoint 1 passed on 27 Dec, six days early (introduction ✅, numbers 15/15, read-aloud score to confirm). Phase 1 complete; the December progress report stays on 2–3 Jan.
   - 2026-12-27: Week 6 built (Lessons 27–32, *Where I live*): rooms of the home, *hay* vs *está*, 10 prepositions of place with *del*, places in town with a *barrio* reading, asking the way with *buscar*, and a review with a flat ad. Lesson 29 falls on *Día de Reyes* (6 Jan). Five Checkpoint 1 reading words were swapped after the tutor used them in Lesson 23.
   - 2026-12-23: Week 5 built (Lessons 23–26, light consolidation week): reading unseen words and numbers, the present-tense verb machine with the tracker's five verb traps, people and *ser* vs *estar* with *Nochevieja*, and ✅ Checkpoint 1 on Sat 2 Jan. Few new words (up to 7 a lesson); 31 Dec and 1 Jan off.
   - 2026-12-19: Week 4 built (Lessons 19–22, a light Christmas week): family, describing people, *ser* vs *estar*, Christmas in Spain. Each new category gets a structured set (up to 10 items, grouped by pattern) before the role-play, from Lesson 16 feedback; no new words just for a role-play; English only for words new to the course.

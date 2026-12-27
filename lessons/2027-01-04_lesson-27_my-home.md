@@ -15,6 +15,8 @@
 3. Say if a room is big or small, with the adjective agreeing (*grande*, *pequeño / pequeña*)
 4. Show someone round your home on a video call
 
+> 🔁 **Warm-up from Checkpoint 1:** first, ask for the read-aloud score from Checkpoint 1. If it was under 16/20, re-read these words: *murciélago, zanahoria, quiosco, reloj, corazón, cigüeña, cebolla, carretera*. Then one quick sentence each with *mi / tu / su*, *para mí* and *conmigo*.
+
 ---
 
 ## B) Lesson summary

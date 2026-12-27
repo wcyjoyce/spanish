@@ -107,11 +107,24 @@ Deck: [2027-01-02_checkpoint-1](../flashcards/2027-01-02_checkpoint-1.md)
 
 ---
 
-## Session notes _(filled in after the lesson)_
-- **Done:** ☐
+## Session notes _(from the dashboard lesson, Sun 27 Dec 2026, 21 min)_
+- **Done:** ✅ 2026-12-27 (21 min, in the dashboard), six days before the planned date
 - **Wins 🎉:**
+  - Read all 20 unseen words aloud and checked them against the answers
+  - A full one-minute introduction: name, origin, where they live, job, age, family, why they're learning, how they feel, a *bueno…* to think, and a question back
+  - All 10 numbers from 14 to 100 written in words, and 5/5 spoken numbers written as digits
+  - *Viajo por España* after one fix; *está / están* for location; *Mis padres son altos, pero mi hermana es un poco seria*
+  - *que* used to link two ideas after the correction
+  - Role-play with Carlos in *tú*: two family questions, asked him to slow down, and read a phone number back digit by digit and in words
+  - Self-rated 8 of 11 Phase 1 skills as confident
 - **Mistakes and corrections:**
-- **Role-play rating:**
-- **Checkpoint 1 results:** Read aloud: _/20 · Introduction: ✅/🟡/❌ · Numbers: _/15
-- **Learner feedback:** Liked: · Improve: · Rating: _/5
-- **Carry-over to next lesson:**
+  - *viajo en España* → **Viajo por España.** (travelling around a place = *por*)
+  - *Mis parents están en…* → **Mis padres están en…** (Spanish word, not English)
+  - *Tengo una hermana mayor se llama…* → **Tengo una hermana mayor que se llama…** (or two sentences)
+  - *…hermana mayor quién se llama…* → **…que se llama…** (*quién* only in questions)
+  - *aprendo españa* → **Aprendo español.** (*España* = the country, *español* = the language)
+  - *Perdone, ¿puedes repetir…?* to Carlos → **Perdona, ¿puedes repetir…?** (*tú*: *perdona*; *usted*: *perdone*)
+- **Role-play rating:** 5/5 (tutor's rating)
+- **Checkpoint 1 results:** Read aloud: all 20 read and self-checked, no number given (confirm the score) · Introduction: ✅ · Numbers: 15/15 · Phase 1 self-rating: 8 of 11 skills confident; still getting there: *ser* vs *estar*, possessives, *para mí* / *conmigo*
+- **Learner feedback:** Liked: (none given) · Improve: (none given) · Rating: (none given)
+- **Carry-over to next lesson:** confirm the read-aloud score; if it was under 16/20, replay *murciélago, zanahoria, quiosco, reloj, corazón, cigüeña, cebolla, carretera*. Keep *perdona* (tú) vs *perdone* (usted) straight. Homework: re-record the one-minute introduction and write 3 lines on what they can do, what's hard and how they feel. Next: Phase 2, Week 6 *Where I live*.

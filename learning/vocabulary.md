@@ -288,6 +288,7 @@ _Who receives the action. They go right before the verb: *¿Me cobras?* = Will y
 | ¡Claro! | KLAH-roh | Of course! | 23 |
 | ¡Me encanta! | meh ehn-KAHN-tah | I love it! | 27 |
 | ¡Qué bonito! | keh boh-NEE-toh | How nice! (about a thing or place) | 27 |
+| seguro / segura | seh-GOO-roh / -rah | sure (*¿Estás seguro?*) | 26 |
 | ¡Mira! | MEE-rah | Look! (to a friend) | 25 |
 | Es un placer. | ehs oon plah-THEHR | It's a pleasure. | 25 |
 | ¿no? | noh | isn't it? / right? (tag at the end) | 21 |
@@ -629,6 +630,7 @@ _Small words that join ideas or add detail. No accent on *donde* and *cuando* un
 | primero | pree-MEH-roh | first (*primero… después…*) | 24 |
 | casi | KAH-see | almost | 25 |
 | ya | yah | already; now | 25 |
+| ese / esa | EH-seh / EH-sah | that (one) | 26 |
 
 
 ## ✈️ Trips
