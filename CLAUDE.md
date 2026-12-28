@@ -19,7 +19,7 @@ When my proficiency level or learning preferences change, update learner-profile
 | Path | What goes there | Filename pattern |
 |---|---|---|
 | `learner-profile.md` | Who I am: level, goals, preferences | (single file) |
-| `learning/` | Learning plan and weekly schedule; `vocabulary.md` is every word and phrase taught so far, by category | `YYYY-MM-DD-plan.md`, `YYYY-MM-DD-week.md`, `vocabulary.md` |
+| `learning/` | Learning plan and weekly schedule (`plan.md`, live; `2026-12-01-plan.md`, the original for reference); `vocabulary.md` is every word and phrase taught so far, by category | `YYYY-MM-DD-plan.md`, `YYYY-MM-DD-week.md`, `vocabulary.md` |
 | `lessons/` | Lesson agenda, summary, homework, flashcard link, session notes | `YYYY-MM-DD_lesson-NN_<topic>.md` |
 | `flashcards/` | Study cards per lesson + weekly ▶ audio page | `YYYY-MM-DD_<topic>.md`, `YYYY-MM-DD_week-NN_audio.html` |
 | `progress/` | Progress reports | `YYYY-MM-DD-progress.md` |
@@ -48,8 +48,12 @@ At the start of every session, and whenever I finish a lesson, run the `sync` sk
 2. If fewer than 2 unstarted lessons remain, run `build-week` for the next week, applying all feedback so far.
 3. Rebuild and republish the dashboard, then commit and push **without asking**.
 
+## At every checkpoint (standing instruction)
+When I reach a checkpoint (✅ Checkpoint 1–3, ★ Milestone 1), run the `checkpoint-review` skill: review my progress and adjust the learning plan and schedule (move it earlier if I'm ahead, later only if I agree). Move the schedule **only at a checkpoint**. The heatmap and plan in the dashboard follow `learning/plan.md` section 11. The original plan stays in `learning/2026-12-01-plan.md` for reference.
+
 ## Skills
 - `onboarding`: build or refresh the learner profile and level check
 - `build-week`: create the next week's lessons, flashcards and audio page, and link them in the plan
 - `lesson`: run today's lesson live (daily flow, role-plays, corrections, writing review, culture)
+- `checkpoint-review`: at each checkpoint, review progress and adjust the plan and schedule
 - `sync`: sync finished dashboard lessons, keep at least 2 lessons ready, republish, commit and push

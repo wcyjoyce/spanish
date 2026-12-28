@@ -3,7 +3,7 @@
 **Week 5** (Foundations: consolidation, light week)
 **Time:** ≈ 45 min focused
 **In short:** ✅ Checkpoint 1 · 20 unseen words aloud · one-minute introduction · numbers 0–100
-**Plan:** [Week 5 in learning/plan.md](../learning/plan.md#10-lesson--flashcard-index) · **Flashcards:** [2027-01-02_checkpoint-1](../flashcards/2027-01-02_checkpoint-1.md) · **▶ Audio:** [Week 5 audio cards](../flashcards/2026-12-28_week-05_audio.html)
+**Plan:** [Week 5 in learning/plan.md](../learning/plan.md#10-lesson--flashcard-index) · **Flashcards:** [2026-12-26_checkpoint-1](../flashcards/2026-12-26_checkpoint-1.md) · **▶ Audio:** [Week 5 audio cards](../flashcards/2026-12-21_week-05_audio.html)
 
 ---
 
@@ -103,7 +103,7 @@ Then compare with your recording from the Lesson 18 homework: what's new since t
 ---
 
 ## D) Flashcards
-Deck: [2027-01-02_checkpoint-1](../flashcards/2027-01-02_checkpoint-1.md)
+Deck: [2026-12-26_checkpoint-1](../flashcards/2026-12-26_checkpoint-1.md)
 
 ---
 

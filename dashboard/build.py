@@ -25,12 +25,22 @@ def strip_md(s):
     return re.sub(r"[*_`]", "", s).strip()
 
 
-def week_start(n):
-    return PLAN_START if n == 1 else dt.date(2026, 12, 7) + dt.timedelta(days=7 * (n - 2))
+SHIFTS = []  # [(from_week, days_earlier)] from plan.md section 11, filled in below
 
 
-def week_end(n):
-    return dt.date(2026, 12, 6) if n == 1 else week_start(n) + dt.timedelta(days=6)
+def shift_days(n):
+    return sum(d for w, d in SHIFTS if n >= w)
+
+
+def week_start(n, orig=False):
+    s = PLAN_START if n == 1 else dt.date(2026, 12, 7) + dt.timedelta(days=7 * (n - 2))
+    return s if orig else s - dt.timedelta(days=shift_days(n))
+
+
+def week_end(n, orig=False):
+    if n == 1:
+        return dt.date(2026, 12, 6) - (dt.timedelta(0) if orig else dt.timedelta(days=shift_days(1)))
+    return week_start(n, orig) + dt.timedelta(days=6)
 
 
 def table_rows(section):
@@ -194,6 +204,21 @@ daily_goal = (round(float(m[1]) * 60) if m[2].startswith("h") else int(float(m[1
 
 # ---------- plan: phases + weeks ----------
 plan = read("learning/plan.md")
+# ---------- checkpoint reviews: schedule changes (section 11) ----------
+changes = []
+for r in table_rows(section(plan, r"^## 11\.")):
+    cm = re.search(r"(Checkpoint|Milestone) (\d)", r[0]) if r else None
+    sm = re.search(r"Weeks? (\d+)\D{1,3}\d*\s*moved (\d+) days? (earlier|later)", r[-1]) if r else None
+    rm = re.search(r"(\d{1,2}) (\w{3})", r[2]) if cm and len(r) > 2 else None
+    if not cm:
+        continue
+    code = ("CP" if cm[1] == "Checkpoint" else "M") + cm[2]
+    reached = dt.date(2026 if MONTHS[rm[2]] == 12 else 2027, MONTHS[rm[2]], int(rm[1])).isoformat() if rm else None
+    days = (int(sm[2]) * (1 if sm[3] == "earlier" else -1)) if sm else 0
+    if sm:
+        SHIFTS.append((int(sm[1]), days))
+    changes.append({"code": code, "reached": reached, "pace": strip_md(r[3]) if len(r) > 3 else "",
+                    "change": strip_md(r[-1]), "fromWeek": int(sm[1]) if sm else None, "days": days})
 weekly = section(plan, r"^## 5\.")
 phases, weeks = [], []
 for block in re.split(r"^### ", weekly, flags=re.M)[1:]:
@@ -210,6 +235,7 @@ for block in re.split(r"^### ", weekly, flags=re.M)[1:]:
         n = int(r[0])
         weeks.append({"n": n, "phase": num, "dates": r[1],
                       "start": week_start(n).isoformat(), "end": week_end(n).isoformat(),
+                      "origStart": week_start(n, True).isoformat(), "origEnd": week_end(n, True).isoformat(),
                       "theme": strip_md(r[2].split("·")[0]), "grammar": strip_md(r[3]),
                       "vocab": strip_md(r[4]), "check": strip_md(r[5]) if len(r) > 5 else ""})
 
@@ -231,9 +257,13 @@ for r in ms_rows:
         date = dt.date(2026 if mo == 12 else 2027, mo, int(dm[1]))
     elif wk:
         date = dt.date.fromisoformat(wk["end"])
+    ch = next((c for c in changes if c["code"] == code and c["reached"]), None)
+    if ch:  # reached: show it on the day it was reached
+        date = dt.date.fromisoformat(ch["reached"])
     milestones.append({"code": code, "kind": kind, "name": re.sub(r"^[✅★]\s*", "", name),
                        "date": date.isoformat() if date else None, "criteria": strip_md(r[2]),
-                       "week": wk["n"] if wk else None})
+                       "week": wk["n"] if wk else None, "reached": bool(ch),
+                       "change": ch["change"] if ch else "", "days": ch["days"] if ch else 0})
 milestones.sort(key=lambda x: x["date"] or "9999")
 
 # ---------- lessons + flashcards ----------
@@ -352,6 +382,7 @@ data = {
     "today": dt.date.today().isoformat(),
     "planStart": PLAN_START.isoformat(),
     "planEnd": weeks[-1]["end"] if weeks else None,
+    "scheduleChanges": changes,
     "language": language,
     "assessed": assessed,
     "vocabulary": vocabulary,

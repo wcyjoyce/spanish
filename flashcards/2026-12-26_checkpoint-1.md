@@ -1,6 +1,6 @@
 # Flashcards: Checkpoint 1 (Lección 26)
 
-**Date:** 2027-01-02 · **Lesson:** [Lección 26: ✅ Checkpoint 1: Foundations](../lessons/2027-01-02_lesson-26_checkpoint-1.md) · **▶ Audio:** [Week 5 audio cards](2026-12-28_week-05_audio.html)
+**Date:** 2026-12-26 · **Lesson:** [Lección 26: ✅ Checkpoint 1: Foundations](../lessons/2026-12-26_lesson-26_checkpoint-1.md) · **▶ Audio:** [Week 5 audio cards](2026-12-21_week-05_audio.html)
 
 **How to use:** cover the right-hand columns, then say the answer **out loud** before checking. Mark each card ✅ (got it), 🟡 (shaky) or ❌ (missed).
 

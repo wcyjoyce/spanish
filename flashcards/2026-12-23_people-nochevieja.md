@@ -1,6 +1,6 @@
 # Flashcards: People and Nochevieja (Lección 25)
 
-**Date:** 2026-12-30 · **Lesson:** [Lección 25: People, ser and estar, and Nochevieja](../lessons/2026-12-30_lesson-25_people-nochevieja.md) · **▶ Audio:** [Week 5 audio cards](2026-12-28_week-05_audio.html)
+**Date:** 2026-12-23 · **Lesson:** [Lección 25: People, ser and estar, and Nochevieja](../lessons/2026-12-23_lesson-25_people-nochevieja.md) · **▶ Audio:** [Week 5 audio cards](2026-12-21_week-05_audio.html)
 
 **How to use:** cover the right-hand columns, then say the answer **out loud** before checking. Mark each card ✅ (got it), 🟡 (shaky) or ❌ (missed).
 

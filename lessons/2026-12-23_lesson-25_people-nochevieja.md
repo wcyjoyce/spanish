@@ -3,7 +3,7 @@
 **Week 5** (Foundations: consolidation, light week)
 **Time:** ≈ 40 min focused + 15 min passive listening
 **In short:** describing people with agreement · *ser* vs *estar* review · *Nochevieja* and *las campanadas*
-**Plan:** [Week 5 in learning/plan.md](../learning/plan.md#10-lesson--flashcard-index) · **Flashcards:** [2026-12-30_people-nochevieja](../flashcards/2026-12-30_people-nochevieja.md) · **▶ Audio:** [Week 5 audio cards](../flashcards/2026-12-28_week-05_audio.html)
+**Plan:** [Week 5 in learning/plan.md](../learning/plan.md#10-lesson--flashcard-index) · **Flashcards:** [2026-12-23_people-nochevieja](../flashcards/2026-12-23_people-nochevieja.md) · **▶ Audio:** [Week 5 audio cards](../flashcards/2026-12-21_week-05_audio.html)
 
 ---
 
@@ -82,7 +82,7 @@ Tap ▶ on each line, listen once without reading, then read along.
 ---
 
 ## D) Flashcards
-Deck: [2026-12-30_people-nochevieja](../flashcards/2026-12-30_people-nochevieja.md)
+Deck: [2026-12-23_people-nochevieja](../flashcards/2026-12-23_people-nochevieja.md)
 
 ---
 

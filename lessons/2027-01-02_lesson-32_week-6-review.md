@@ -3,7 +3,7 @@
 **Week 6** (Where I live)
 **Time:** ≈ 45 min focused + 15 min passive listening
 **In short:** 🔁 rooms, *hay* vs *está*, prepositions · reading a flat ad · role-play: viewing a flat
-**Plan:** [Week 6 in learning/plan.md](../learning/plan.md#10-lesson--flashcard-index) · **Flashcards:** [2027-01-09_week-6-review](../flashcards/2027-01-09_week-6-review.md) · **▶ Audio:** [Week 6 audio cards](../flashcards/2027-01-04_week-06_audio.html)
+**Plan:** [Week 6 in learning/plan.md](../learning/plan.md#10-lesson--flashcard-index) · **Flashcards:** [2027-01-02_week-6-review](../flashcards/2027-01-02_week-6-review.md) · **▶ Audio:** [Week 6 audio cards](../flashcards/2026-12-28_week-06_audio.html)
 
 ---
 
@@ -73,7 +73,7 @@ Talk for one minute without stopping (*pues…, bueno…* to think). Cover: what
 ---
 
 ## D) Flashcards
-Deck: [2027-01-09_week-6-review](../flashcards/2027-01-09_week-6-review.md)
+Deck: [2027-01-02_week-6-review](../flashcards/2027-01-02_week-6-review.md)
 
 ---
 

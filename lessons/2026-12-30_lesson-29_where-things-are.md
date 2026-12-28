@@ -3,7 +3,7 @@
 **Week 6** (Where I live)
 **Time:** ≈ 40 min focused + 15 min passive listening
 **In short:** 10 prepositions of place · *de + el = del* · *Día de Reyes*
-**Plan:** [Week 6 in learning/plan.md](../learning/plan.md#10-lesson--flashcard-index) · **Flashcards:** [2027-01-06_where-things-are](../flashcards/2027-01-06_where-things-are.md) · **▶ Audio:** [Week 6 audio cards](../flashcards/2027-01-04_week-06_audio.html)
+**Plan:** [Week 6 in learning/plan.md](../learning/plan.md#10-lesson--flashcard-index) · **Flashcards:** [2026-12-30_where-things-are](../flashcards/2026-12-30_where-things-are.md) · **▶ Audio:** [Week 6 audio cards](../flashcards/2026-12-28_week-06_audio.html)
 
 ---
 
@@ -70,6 +70,8 @@ You've already seen the same thing with ***a + el = al*** in *al lado*.
 <details><summary>Answers</summary>1. del 2. de la 3. del 4. de la</details>
 
 ### 4. 🌍 Culture: *el Día de Reyes* (6 January)
+_Coming up next week: this lesson now falls a week before Reyes, so it's a preview._
+
 In Spain, the big present day for children is traditionally **6 January**, not Christmas. On the night of the 5th, *los Reyes Magos* (the Three Wise Men) bring presents, and there are huge parades, *las cabalgatas*, in every town. Children leave their shoes by the door or the window, and in the morning the presents are next to them: ***al lado de los zapatos***. Then everyone eats ***el roscón de Reyes***, a ring-shaped cake with a little figure hidden inside. Whoever finds it is "king" for the day!
 
 > 🗣️ **Real Spain:** on 6 January you'll hear *¿Qué te han traído los Reyes?* (What did the Kings bring you?). You don't need to say it yet; just enjoy recognising *Reyes*.
@@ -90,7 +92,7 @@ In Spain, the big present day for children is traditionally **6 January**, not C
 ---
 
 ## D) Flashcards
-Deck: [2027-01-06_where-things-are](../flashcards/2027-01-06_where-things-are.md)
+Deck: [2026-12-30_where-things-are](../flashcards/2026-12-30_where-things-are.md)
 
 ---
 

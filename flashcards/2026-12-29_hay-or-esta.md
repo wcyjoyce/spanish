@@ -1,6 +1,6 @@
 # Flashcards: Hay or está (Lección 28)
 
-**Date:** 2027-01-05 · **Lesson:** [Lección 28: ¿Hay o está? Saying where things are](../lessons/2027-01-05_lesson-28_hay-or-esta.md) · **▶ Audio:** [Week 6 audio cards](2027-01-04_week-06_audio.html)
+**Date:** 2026-12-29 · **Lesson:** [Lección 28: ¿Hay o está? Saying where things are](../lessons/2026-12-29_lesson-28_hay-or-esta.md) · **▶ Audio:** [Week 6 audio cards](2026-12-28_week-06_audio.html)
 
 **How to use:** cover the right-hand columns, then say the answer **out loud** before checking. Mark each card ✅ (got it), 🟡 (shaky) or ❌ (missed).
 

@@ -1,6 +1,6 @@
 # Flashcards: Directions (Lección 31)
 
-**Date:** 2027-01-08 · **Lesson:** [Lección 31: ¿Dónde está? Asking the way](../lessons/2027-01-08_lesson-31_directions.md) · **▶ Audio:** [Week 6 audio cards](2027-01-04_week-06_audio.html)
+**Date:** 2027-01-01 · **Lesson:** [Lección 31: ¿Dónde está? Asking the way](../lessons/2027-01-01_lesson-31_directions.md) · **▶ Audio:** [Week 6 audio cards](2026-12-28_week-06_audio.html)
 
 **How to use:** cover the right-hand columns, then say the answer **out loud** before checking. Mark each card ✅ (got it), 🟡 (shaky) or ❌ (missed).
 

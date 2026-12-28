@@ -1,6 +1,6 @@
 # Flashcards: Where things are (Lección 29)
 
-**Date:** 2027-01-06 · **Lesson:** [Lección 29: Encima, debajo, al lado: prepositions of place](../lessons/2027-01-06_lesson-29_where-things-are.md) · **▶ Audio:** [Week 6 audio cards](2027-01-04_week-06_audio.html)
+**Date:** 2026-12-30 · **Lesson:** [Lección 29: Encima, debajo, al lado: prepositions of place](../lessons/2026-12-30_lesson-29_where-things-are.md) · **▶ Audio:** [Week 6 audio cards](2026-12-28_week-06_audio.html)
 
 **How to use:** cover the right-hand columns, then say the answer **out loud** before checking. Mark each card ✅ (got it), 🟡 (shaky) or ❌ (missed).
 

@@ -3,7 +3,7 @@
 **Week 6** (Where I live)
 **Time:** ≈ 40 min focused + 15 min passive listening
 **In short:** 10 places in town · reading about a Madrid *barrio* · *hay* / *está* + prepositions together
-**Plan:** [Week 6 in learning/plan.md](../learning/plan.md#10-lesson--flashcard-index) · **Flashcards:** [2027-01-07_my-barrio](../flashcards/2027-01-07_my-barrio.md) · **▶ Audio:** [Week 6 audio cards](../flashcards/2027-01-04_week-06_audio.html)
+**Plan:** [Week 6 in learning/plan.md](../learning/plan.md#10-lesson--flashcard-index) · **Flashcards:** [2026-12-31_my-barrio](../flashcards/2026-12-31_my-barrio.md) · **▶ Audio:** [Week 6 audio cards](../flashcards/2026-12-28_week-06_audio.html)
 
 ---
 
@@ -86,7 +86,7 @@ Tap ▶ on each line, listen once without reading, then read along.
 ---
 
 ## D) Flashcards
-Deck: [2027-01-07_my-barrio](../flashcards/2027-01-07_my-barrio.md)
+Deck: [2026-12-31_my-barrio](../flashcards/2026-12-31_my-barrio.md)
 
 ---
 

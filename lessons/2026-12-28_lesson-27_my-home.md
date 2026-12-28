@@ -3,7 +3,7 @@
 **Week 6** (Where I live)
 **Time:** ≈ 40 min focused + 15 min passive listening
 **In short:** rooms of the home · *grande* / *pequeño* · describing your flat with *tener* and *hay*
-**Plan:** [Week 6 in learning/plan.md](../learning/plan.md#10-lesson--flashcard-index) · **Flashcards:** [2027-01-04_my-home](../flashcards/2027-01-04_my-home.md) · **▶ Audio:** [Week 6 audio cards](../flashcards/2027-01-04_week-06_audio.html)
+**Plan:** [Week 6 in learning/plan.md](../learning/plan.md#10-lesson--flashcard-index) · **Flashcards:** [2026-12-28_my-home](../flashcards/2026-12-28_my-home.md) · **▶ Audio:** [Week 6 audio cards](../flashcards/2026-12-28_week-06_audio.html)
 
 ---
 
@@ -90,7 +90,7 @@ After *no hay*, Spanish usually drops *un/una*: *No hay jardín. No hay balcón.
 ---
 
 ## D) Flashcards
-Deck: [2027-01-04_my-home](../flashcards/2027-01-04_my-home.md)
+Deck: [2026-12-28_my-home](../flashcards/2026-12-28_my-home.md)
 
 ---
 

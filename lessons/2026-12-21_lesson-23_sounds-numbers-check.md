@@ -3,7 +3,7 @@
 **Week 5** (Foundations: consolidation, light week)
 **Time:** ≈ 40 min focused + 15 min passive listening
 **In short:** reading unseen words aloud · stress rules · numbers 0–100
-**Plan:** [Week 5 in learning/plan.md](../learning/plan.md#10-lesson--flashcard-index) · **Flashcards:** [2026-12-28_sounds-numbers](../flashcards/2026-12-28_sounds-numbers.md) · **▶ Audio:** [Week 5 audio cards](../flashcards/2026-12-28_week-05_audio.html)
+**Plan:** [Week 5 in learning/plan.md](../learning/plan.md#10-lesson--flashcard-index) · **Flashcards:** [2026-12-21_sounds-numbers](../flashcards/2026-12-21_sounds-numbers.md) · **▶ Audio:** [Week 5 audio cards](../flashcards/2026-12-21_week-05_audio.html)
 
 ---
 
@@ -99,7 +99,7 @@ Tap ▶ on each line. Ana is a teacher at a language school; she uses *tú* with
 ---
 
 ## D) Flashcards
-Deck: [2026-12-28_sounds-numbers](../flashcards/2026-12-28_sounds-numbers.md)
+Deck: [2026-12-21_sounds-numbers](../flashcards/2026-12-21_sounds-numbers.md)
 
 ---
 

@@ -3,7 +3,7 @@
 **Week 5** (Foundations: consolidation, light week)
 **Time:** ≈ 40 min focused + 15 min passive listening
 **In short:** present tense endings (-ar, -er, -ir) · *ser, estar, tener, querer* · *viajar por*, *¡Buen viaje!*
-**Plan:** [Week 5 in learning/plan.md](../learning/plan.md#10-lesson--flashcard-index) · **Flashcards:** [2026-12-29_verbs-check](../flashcards/2026-12-29_verbs-check.md) · **▶ Audio:** [Week 5 audio cards](../flashcards/2026-12-28_week-05_audio.html)
+**Plan:** [Week 5 in learning/plan.md](../learning/plan.md#10-lesson--flashcard-index) · **Flashcards:** [2026-12-22_verbs-check](../flashcards/2026-12-22_verbs-check.md) · **▶ Audio:** [Week 5 audio cards](../flashcards/2026-12-21_week-05_audio.html)
 
 ---
 
@@ -93,7 +93,7 @@ Take the verb, remove **-ar / -er / -ir**, add the ending for the person. The en
 ---
 
 ## D) Flashcards
-Deck: [2026-12-29_verbs-check](../flashcards/2026-12-29_verbs-check.md)
+Deck: [2026-12-22_verbs-check](../flashcards/2026-12-22_verbs-check.md)
 
 ---
 

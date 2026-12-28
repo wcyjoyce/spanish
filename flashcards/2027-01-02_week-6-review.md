@@ -1,6 +1,6 @@
 # Flashcards: Week 6 review (Lección 32)
 
-**Date:** 2027-01-09 · **Lesson:** [Lección 32: Mi casa y mi barrio: 🔁 Week 6 review](../lessons/2027-01-09_lesson-32_week-6-review.md) · **▶ Audio:** [Week 6 audio cards](2027-01-04_week-06_audio.html)
+**Date:** 2027-01-02 · **Lesson:** [Lección 32: Mi casa y mi barrio: 🔁 Week 6 review](../lessons/2027-01-02_lesson-32_week-6-review.md) · **▶ Audio:** [Week 6 audio cards](2026-12-28_week-06_audio.html)
 
 **How to use:** cover the right-hand columns, then say the answer **out loud** before checking. Mark each card ✅ (got it), 🟡 (shaky) or ❌ (missed).
 

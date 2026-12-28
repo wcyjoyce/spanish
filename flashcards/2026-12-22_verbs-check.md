@@ -1,6 +1,6 @@
 # Flashcards: The verb machine (Lección 24)
 
-**Date:** 2026-12-29 · **Lesson:** [Lección 24: The verb machine: every ending, every person](../lessons/2026-12-29_lesson-24_verbs-check.md) · **▶ Audio:** [Week 5 audio cards](2026-12-28_week-05_audio.html)
+**Date:** 2026-12-22 · **Lesson:** [Lección 24: The verb machine: every ending, every person](../lessons/2026-12-22_lesson-24_verbs-check.md) · **▶ Audio:** [Week 5 audio cards](2026-12-21_week-05_audio.html)
 
 **How to use:** cover the right-hand columns, then say the answer **out loud** before checking. Mark each card ✅ (got it), 🟡 (shaky) or ❌ (missed).
 

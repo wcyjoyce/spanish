@@ -3,7 +3,7 @@
 **Week 6** (Where I live)
 **Time:** ≈ 40 min focused + 15 min passive listening
 **In short:** *a la derecha / izquierda · todo recto* · *buscar* (all forms) · asking a stranger the way
-**Plan:** [Week 6 in learning/plan.md](../learning/plan.md#10-lesson--flashcard-index) · **Flashcards:** [2027-01-08_directions](../flashcards/2027-01-08_directions.md) · **▶ Audio:** [Week 6 audio cards](../flashcards/2027-01-04_week-06_audio.html)
+**Plan:** [Week 6 in learning/plan.md](../learning/plan.md#10-lesson--flashcard-index) · **Flashcards:** [2027-01-01_directions](../flashcards/2027-01-01_directions.md) · **▶ Audio:** [Week 6 audio cards](../flashcards/2026-12-28_week-06_audio.html)
 
 ---
 
@@ -80,7 +80,7 @@ Regular -ar, like *hablar*. No word for "for" after it: *Busco una farmacia* = I
 ---
 
 ## D) Flashcards
-Deck: [2027-01-08_directions](../flashcards/2027-01-08_directions.md)
+Deck: [2027-01-01_directions](../flashcards/2027-01-01_directions.md)
 
 ---
 

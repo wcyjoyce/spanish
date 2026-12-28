@@ -1,6 +1,6 @@
 # Flashcards: Sounds and numbers (Lección 23)
 
-**Date:** 2026-12-28 · **Lesson:** [Lección 23: Read it out loud: sounds, stress and numbers](../lessons/2026-12-28_lesson-23_sounds-numbers-check.md) · **▶ Audio:** [Week 5 audio cards](2026-12-28_week-05_audio.html)
+**Date:** 2026-12-21 · **Lesson:** [Lección 23: Read it out loud: sounds, stress and numbers](../lessons/2026-12-21_lesson-23_sounds-numbers-check.md) · **▶ Audio:** [Week 5 audio cards](2026-12-21_week-05_audio.html)
 
 **How to use:** cover the right-hand columns, then say the answer **out loud** before checking. Mark each card ✅ (got it), 🟡 (shaky) or ❌ (missed).
 
