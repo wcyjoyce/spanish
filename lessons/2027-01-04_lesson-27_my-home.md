@@ -94,10 +94,22 @@ Deck: [2027-01-04_my-home](../flashcards/2027-01-04_my-home.md)
 
 ---
 
-## Session notes _(filled in after the lesson)_
-- **Done:** ☐
+## Session notes _(from the dashboard lesson, Mon 28 Dec 2026, 25 min)_
+- **Done:** ✅ 2026-12-28 (25 min, in the dashboard)
 - **Wins 🎉:**
+  - Agreement right in *mis amigos son simpáticos* and *la cocina es pequeña*
+  - The right article for all ten rooms, including *la habitación* and *el dormitorio*; five-room recall with no errors, giving both words for bedroom
+  - *¿Quieres comer conmigo mañana?* on the second try
+  - Asked Javi a question unprompted in the role-play, with a correct *no hay balcón ni terraza*
+  - Picked up the natural bar order *Para mí, un café con leche, por favor*
 - **Mistakes and corrections:**
-- **Role-play rating:**
-- **Learner feedback:** Liked: · Improve: · Rating:
-- **Carry-over to next lesson:**
+  - *el habitación* → **la habitación** (-ción words are feminine)
+  - *el domitorio* → **el dormitorio** (dor-mi-to-rio)
+  - *la cocina es pequeño* → **la cocina es pequeña** (agrees with *cocina*)
+  - *mi piso es mucho pequeño* → **muy pequeño** (*muy* before an adjective)
+  - *¿comes conmigo mañana?* → **¿Quieres comer conmigo mañana?** (inviting = *quieres* + infinitive)
+  - *quiero un café con leche* → **Para mí, un café con leche, por favor** (how people order in Spain)
+  - *dormes en el salón* → **duermes en el salón** (*dormir*: o → ue)
+- **Role-play rating:** 4/5 (tutor's rating)
+- **Learner feedback:** Liked: (none given) · Improve: (none given) · Rating: (none given)
+- **Carry-over to next lesson:** review *la habitación*, *duermes*, *pequeña* and *muy pequeño*. The Checkpoint 1 read-aloud score still wasn't recorded. Homework: a spoken home tour (each room plus one sentence) and "my home in 4 lines" with *No hay…*.

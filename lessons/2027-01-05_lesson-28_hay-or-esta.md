@@ -15,6 +15,8 @@
 3. Point with *aquí* (here), *ahí* (there, near you) and *allí* (over there)
 4. Ask for something "around here": *¿Hay un baño por aquí?*
 
+> 🔁 **Warm-up from Lesson 27:** say *la habitación*, then *La cocina es muy pequeña* and *¿Dónde duermes?* (*dormir*: o → ue). Ask once more for the Checkpoint 1 read-aloud score (out of 20).
+
 ---
 
 ## B) Lesson summary

@@ -24,6 +24,7 @@ _One row per day practised. Feeds the dashboard heatmap._
 | 2026-12-25 | 24 | 1 |
 | 2026-12-26 | 38 | 1 |
 | 2026-12-27 | 51 | 2 |
+| 2026-12-28 | 25 | 1 |
 
 ## Topics covered
 | Date | Lesson | Topics | Notes |
@@ -54,6 +55,7 @@ _One row per day practised. Feeds the dashboard heatmap._
 | 2026-12-26 | Lección 24: The verb machine (🔁) | present tense for all six people, *ser, estar, tener, querer*, the five verb traps, *visitar*, *viajar por*, *¡Buen viaje!*, *Tengo muchas ganas* | Dashboard lesson, 38 min, 4/5 |
 | 2026-12-27 | Lección 25: People, *ser* and *estar*, and *Nochevieja* (🔁) | adjective agreement, *ser* vs *estar*, *Nochevieja* reading (*las campanadas, cada, a las doce, el año que viene*), dinner role-play with *usted* | Dashboard lesson, 30 min, 4/5 |
 | 2026-12-27 | Lección 26: ✅ Checkpoint 1: Foundations | 20 unseen words aloud, one-minute introduction, numbers 0–100, phone-number role-play, Phase 1 scorecard | Dashboard lesson, 21 min, 5/5. Numbers 15/15, introduction ✅, read-aloud score to confirm; 8 of 11 Phase 1 skills confident |
+| 2026-12-28 | Lección 27: Mi casa: rooms of the home | 10 rooms and spaces with *el / la*, *grande / pequeño*, *Mi piso tiene… / En mi piso hay…*, video-call home tour | Dashboard lesson, 25 min, 4/5 |
 
 ## Vocabulary
 | Word / phrase | Sounds like | Meaning | First seen | Status (new / shaky / solid) |
@@ -192,6 +194,7 @@ _One row per day practised. Feeds the dashboard heatmap._
 | la palabra · en voz alta · otra vez · ¿Puedes leer…? · jota · i griega | pah-LAH-brah · bohth AHL-tah · OH-trah behth… | word · out loud · again · Can you read…? · j · y | 2026-12-25 | new |
 | visitar · ¡Buen viaje! · Tengo muchas ganas · viajar por… · ¡Que se mejore! · primero · largo | bee-see-TAR · bwehn BYAH-heh… | to visit · Have a good trip! · I'm really looking forward to it · to travel around · Get well soon (him/her) · first · long | 2026-12-26 | new |
 | las campanadas · la persona · cada · a las doce · el año que viene · rápido · casi · ya · mira · el salón · viejo · Es un placer | kahm-pah-NAH-dahs · pehr-SOH-nah… | the chimes · person · each · at twelve · next year · fast · almost · already · look · living room · old · It's a pleasure | 2026-12-27 | new |
+| la cocina · el dormitorio · el aseo · el comedor · el pasillo · la terraza · el balcón · el jardín · grande · pequeño · el estudio · dormir (duermes) | koh-THEE-nah · dor-mee-TOH-ryoh… | kitchen · bedroom · WC · dining room · hallway · terrace · balcony · garden · big · small · studio flat · to sleep | 2026-12-28 | new |
 | no… nada · las noticias · los podcasts · buena idea | noh… NAH-dah · noh-TEE-thyahs… | (not) anything · the news · podcasts · good idea | 2026-12-19 | new |
 
 ## Recurring errors
@@ -212,6 +215,10 @@ _One row per day practised. Feeds the dashboard heatmap._
 | *en* for travelling around a place (*viaja en…*) | *viaja por…* | travelling around a country or region = *por* | 4 | 2026-12-27 | **flagged (3+)**; *quiero viajar (South America)*, *quiero aprendo España* → *viajar por*; *viajo en España* again |
 | *y* before an "ee" sound (*guapas y inteligentes*) | *guapas e inteligentes* | *y* becomes *e* before *i-* / *hi-* | 2 | 2026-12-27 | watch |
 | *por* / *para* mixed up (*El café es por mí*, *gracias para la cena*) | *El café es para mí · Gracias por la cena.* | for someone = *para*; thanks for something = *por* | 2 | 2026-12-24 | watch (taught properly later) |
+| *mucho* before an adjective (*mucho pequeño*) | *muy pequeño* | *muy* + adjective; *mucho* + noun or after a verb | 1 | 2026-12-28 | watch |
+| Stem change missed (*dormes*) | *duermes* | *dormir* o → ue (like *querer* e → ie), except *nosotros / vosotros* | 1 | 2026-12-28 | watch |
+| Inviting with a plain verb (*¿comes conmigo?*) | *¿Quieres comer conmigo?* | invite with *¿Quieres* + infinitive? | 1 | 2026-12-28 | watch |
+| *Quiero…* to order in a bar | *Para mí, un café con leche, por favor.* | *Para mí…* (or *Me pones…*) sounds natural in Spain | 1 | 2026-12-28 | watch |
 | *España* for *español* (*aprendo españa*) | *Aprendo español.* | *España* = the country; *español* = the language | 1 | 2026-12-27 | watch |
 | *te* for someone you're talking about (*¡Que te mejores!* about Pablo) | *¡Que se mejore!* | talking about him/her: *se* + no -s; to a friend: *te mejores* | 1 | 2026-12-26 | watch |
 | Two ideas with no *que* / *y* (*Tengo una hermana mayor se llama…*) | *Tengo una hermana mayor que se llama…* | *que* = who/that joins the two parts | 4 | 2026-12-27 | **flagged (3+)**: *que* joins two ideas; *quién* only in questions; *…mayor se llama…*, *quién* for *que* |
@@ -230,19 +237,20 @@ _One row per day practised. Feeds the dashboard heatmap._
 | *también* after the verb (*vivo aquí también*) | *también vivo aquí* | *también* usually goes right before the verb | 1 | 2026-12-21 | watch |
 | *quieres* for *quién es* (*¿Quieres tu hermano?*) | *¿Quién es tu hermano?* | *quién* = who; *quieres* = you want | 2 | 2026-12-21 | watch: also *un sobrino quiere se llama* (stray *quiere*) |
 | Plural of a consonant noun with -s (*los hotels*) | *los hoteles* | ends in a consonant → -es | 4 | 2026-12-27 | **flagged (3+)**: adjectives too (*mayors* → *mayores*); *mayors* again |
-| ⚠️ **PATTERN: gender and agreement** (*la tomate*, *un cerverza*, *muchos gracias*) | *el tomate · una cerveza · muchas gracias* | learn each noun with *el/la*; words around it match its gender | 18 | 2026-12-27 | **flagged (3+)**: now adjectives with plural nouns (*mis amigas son guapa*), *mi madres*, *una poco*; *seriosa* → *seria*; *mis amigos son guapas*, *una hermano* |
+| ⚠️ **PATTERN: gender and agreement** (*la tomate*, *un cerverza*, *muchos gracias*) | *el tomate · una cerveza · muchas gracias* | learn each noun with *el/la*; words around it match its gender | 20 | 2026-12-28 | **flagged (3+)**: now adjectives with plural nouns (*mis amigas son guapa*), *mi madres*, *una poco*; *seriosa* → *seria*; *mis amigos son guapas*, *una hermano*; *el habitación*, *la cocina es pequeño* |
 | Wrong person of *tener* (*¿tienes…?* for "I have", *tienen* to *vosotros*) | *Tengo… · ¿Tenéis…?* | yo = *tengo*; *vosotros* = *tenéis* | 2 | 2026-12-07 | watch |
 | *vos* for *os* (*Vos llamáis*) | *Os llamáis* | Spain uses *os* with *vosotros*; *vos* is Latin American | 1 | 2026-12-04 | self-corrected |
 | *el* where *un* is meant (*¿tienes el boli?* for any pen) | *¿Tienes un boli?* | *un* = any one; *el* = a specific one | 1 | 2026-12-07 | watch |
 | French interference (*seize* for *seis*) | *seis* | *seize* is French 16 | 1 | 2026-12-04 | self-corrected |
 | ⚠️ **PATTERN: *tú*/*usted* verb swapped** (*¿Es de Madrid?*, *¿Habla inglés?* to a friend, *¿Dónde vive?* to Javi, *aquí tienes* to an older assistant) | *¿Eres de Madrid? · ¿Dónde vives? · Aquí tiene* | the *tú* form ends in -s; *usted* uses the *él* form | 10 | 2026-12-27 | **flagged (3+)**: also *tiene* to a friend and about yourself; *¿Tiene hermanos?* to a friend; *¿Cómo estáis su familia?* → *está*; *¿Cómo estáis tu familia?* → *¿Cómo está su familia?*; *Perdone, ¿puedes…?* to a friend → *Perdona* |
 | Sound-it-out: v said as English v (*jueves*), g before i as hard g (*Gibraltar*) | HWEH-behs · hee-bral-TAR | v = b; g before e/i = throaty h | 4 | 2026-12-27 | watch; stress and syllables: *lluvia* (2 syllables), *e-XA-men*, *teléfono* |
-| Spelling from English or sound (*tomato*, *questo*, *zapata*, *móbil*, *cerverza*) | *tomate · queso · zapato · móvil · cerveza* | Spanish spelling follows the sound; b and v sound the same, so learn which one a word uses | 13 | 2026-12-24 | **flagged (3+)**: also *eschucho*, *lememos/lemen* (dropping one e of *leer*); *felix* → *feliz* |
+| Spelling from English or sound (*tomato*, *questo*, *zapata*, *móbil*, *cerverza*) | *tomate · queso · zapato · móvil · cerveza* | Spanish spelling follows the sound; b and v sound the same, so learn which one a word uses | 14 | 2026-12-28 | **flagged (3+)**: also *eschucho*, *lememos/lemen* (dropping one e of *leer*); *felix* → *feliz*; *domitorio* → *dormitorio* |
 | Answering *¿qué tal?* with *vale* | *Bien, gracias.* | *vale* confirms something; *bien* answers how you are | 1 | 2026-12-02 | self-corrected |
 | Letters swapped in a verb (*trajaba* for *trabaja*); *ello* for *ellos* | *trabaja · ellos* | stem *trabaj-* + ending; *ellos* keeps its -s | 1 | 2026-12-04 | watch |
 | *No problemo* | *Vale.* / *No pasa nada.* | *problemo* isn't Spanish | 1 | 2026-12-02 | self-corrected |
 
 ## Small wins 🎉
+- 2026-12-28: Phase 2 started! Every room with the right *el / la*, and a natural *no hay balcón ni terraza* in the role-play 🎉
 - 2026-12-27: ✅ Checkpoint 1 passed six days early! A full one-minute introduction in Spanish, 15/15 on numbers, and a 5/5 role-play. Phase 1 done 🎉
 - 2026-12-27: Three lessons in three days over Christmas (92 min)! Every *vosotros* question right in the travel role-play, and *Estoy contenta de estar aquí con su familia* to finish Lesson 25 🎉
 - 2026-12-24: Week 4 finished with a 65-minute lesson! A whole Christmas dinner role-play with *usted*, and *Cenamos con mis abuelos en Nochebuena* written perfectly 🎉

@@ -150,6 +150,7 @@ _The stem or the yo form changes (*tengo, quiero, soy*), so learn all six forms 
 | tener | teh-NEHR | to have | tengo · tienes · tiene · tenemos · tenéis · tienen |  | 7 |
 | querer | keh-REHR | to want (*quería* = I'd like, polite) | quiero · quieres · quiere · queremos · queréis · quieren |  | 11 |
 | empezar | em-peh-THAR | to start, begin (*e → ie*, like *querer*) | empiezo · empiezas · empieza · empezamos · empezáis · empiezan |  | 25 |
+| dormir | dor-MEER | to sleep (*o → ue*) | duermo · duermes · duerme · dormimos · dormís · duermen |  | 27 |
 | dar | dar | to give (*¿Me das…?* = can I have…?) | doy · das · da · damos · dais · dan |  | 9 |
 
 ### Reflexive verbs
@@ -526,6 +527,7 @@ _Languages and nationalities are lowercase in Spanish: *hablo inglés*, *soy de 
 | la terraza | lah teh-RRAH-thah | terrace | 27 |
 | el balcón | ehl bahl-KOHN | balcony | 27 |
 | el jardín | ehl hahr-DEEN | garden | 27 |
+| el estudio | ehl ehs-TOO-dyoh | studio flat | 27 |
 | grande | GRAHN-deh | big | 27 |
 | pequeño / pequeña | peh-KEH-nyoh / -nyah | small | 27 |
 | se alquila | seh ahl-KEE-lah | for rent (on signs and ads) | 32 |
