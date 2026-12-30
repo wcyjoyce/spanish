@@ -418,6 +418,11 @@ footer{margin-top:40px;color:var(--ink-3);font-size:.8rem;text-align:center}
 .verb-bar .vb-desc::before{content:" · "}
 .saved-bar .btn{flex:none;white-space:nowrap}
 .fc .fc-inf{font-size:2rem}
+.dir-pick{display:grid;gap:10px;max-width:440px;margin:6px auto 0;width:100%}
+.dir-pick button{display:flex;flex-direction:column;align-items:flex-start;gap:2px;text-align:left;padding:14px 16px;border:1px solid var(--line);border-radius:12px;background:var(--surface);color:var(--ink);cursor:pointer;font:inherit}
+.dir-pick button:hover,.dir-pick button.last{border-color:var(--accent)}
+.dir-pick b{font-size:1rem}
+.dir-pick span{font-size:.82rem;color:var(--ink-3)}
 .fc-forms{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(3,auto);grid-auto-flow:column;gap:6px 18px;width:100%;max-width:420px;margin:4px auto 2px;text-align:left}
 .fc-forms .vf{font-size:1rem}
 .fc .q{font-size:1.35rem;font-weight:600;letter-spacing:-.01em}
@@ -1847,10 +1852,31 @@ ${talk.map(m => (m.role === "user" ? "LEARNER: " : "TUTOR: ") + m.content).join(
 
 /* =================== FLASHCARDS VIEW =================== */
 let deckKeys = null;
+const MIX_DIRS = [["es","Spanish → English","Cards show the Spanish; you give the English"],["en","English → Spanish","Cards show the English; you give the Spanish"],["mix","Mix","A mix of both; you answer in the other language"]];
+let mixDir = null; // chosen each time you open All verbs / All nouns
+const enPrompt = t => String(t).split(" · ")[0].replace(/\s*\([^)]*\)/g, "").replace(/^the\s+(?!\()/i, "").trim(); // English side: no hints that give the Spanish away
+function withDir(cards, dir){ // tag each card with the side it shows first: "es" or "en"
+  if (dir !== "mix") return cards.map(c => ({...c, _dir: dir}));
+  const half = cards.map((c, j) => j % 2 ? "en" : "es").sort(() => Math.random() - .5);
+  return cards.map((c, j) => ({...c, _dir: half[j]}));
+}
 function renderDeck(n, k){
   const S = stateNow();
   const isNouns = n === "nouns", isVerbs = n === "verbs" || isNouns, isSaved = n === "saved" || isVerbs;
-  const mixRound = () => isNouns ? nounRound() : verbRound();
+  const mixRound = () => withDir(isNouns ? nounRound() : verbRound(), mixDir);
+  if (isVerbs && !mixDir) { // ask which way to practise first
+    busy = true;
+    const app = $("app"); app.innerHTML = "";
+    const last = localStorage.getItem("es-mix-dir") || "es";
+    app.append(h("div",{class:"lv-top"}, backBtn(), h("h1",{}, isNouns ? "🎒 All nouns" : "🧩 All verbs"), themeBtn()),
+      h("div",{class:"fc-wrap" + (isNouns ? " mix-n" : " mix-v")}, h("div",{class:"card fc", style:"cursor:default"},
+        h("div",{class:"q"}, "How do you want to practise?"),
+        h("div",{class:"dir-pick"}, MIX_DIRS.map(([d, t, sub]) => h("button",{class: d === last ? "last" : null, onclick: () => {
+          mixDir = d; try { localStorage.setItem("es-mix-dir", d); } catch(e) {} renderDeck(n, k); }}, h("b",{}, t), h("span",{}, sub)))))));
+    const again = location.hash, reset = () => { if (location.hash !== again) { mixDir = null; window.removeEventListener("hashchange", reset); } };
+    window.addEventListener("hashchange", reset);
+    return;
+  }
   const lesson = isSaved ? null : S.lessons.find(x => x.n === n);
   if (!isSaved && (!lesson || !deckOpen(lesson) || !lesson.deck.length)) { go("#/"); return; }
   const sd = isSaved ? null : (subDecks(lesson)[(k || 1) - 1] || subDecks(lesson)[0]), off = sd ? sd.start : 0;
@@ -1916,7 +1942,8 @@ Reply with JSON only: {"cards":[{"front":"","back":"","sounds":"","context":""}]
           h("div",{class:"s"}, `✅ ${ok} known · 🟡 ${mid} shaky · ❌ ${bad} missed`),
           h("div",{class:"small muted"}, `Missed and shaky ${isNouns ? "nouns" : "verbs"}, and ones you haven't seen for a while, come up more often.`),
           h("div",{style:"display:flex;gap:8px;margin-top:8px;flex-wrap:wrap;justify-content:center"},
-            h("button",{class:"btn", onclick: () => setDeck(mixRound(), 0)}, "🔀 New mix"))));
+            h("button",{class:"btn", onclick: () => setDeck(mixRound(), 0)}, "🔀 New mix"),
+            h("button",{class:"btn ghost", onclick: () => { mixDir = null; renderDeck(n, k); }}, "Change direction"))));
         return;
       }
       wrap.append(dots, h("div",{class:"card fc", style:"cursor:default"}, h("div",{style:"font-size:2rem"},"🎉"), h("div",{class:"q"}, gen ? "¡Muy bien! New cards finished" : isSaved ? "¡Muy bien! Bookmarked cards done" : "¡Muy bien! Deck finished"),
@@ -1938,14 +1965,19 @@ Reply with JSON only: {"cards":[{"front":"","back":"","sounds":"","context":""}]
         ? [h("div",{class:"a"}, c.forms[0]), h("div",{class:"small muted"}, c.back + (c.lesson ? ` · Lección ${c.lesson}` : "")),
            c.forms.length > 1 ? h("div",{class:"fc-forms", style:`grid-template-rows:repeat(${Math.ceil(c.forms.length / 2)},auto)`}, c.forms.map((f, j) => h("button",{class:"vf", title:"Play " + f, onclick: e => { e.stopPropagation(); say(f); }}, h("i",{}, NF_WHO[j]), f))) : null,
            h("span",{class:"btn ghost", role:"button", onclick: e => { e.stopPropagation(); c.forms.length > 1 ? sayAll(c.forms) : say(c.forms[0]); }}, c.forms.length > 1 ? "▶ Hear all" : "▶ Listen")]
-        : [h("div",{class:"small muted"}, `Noun ${i+1} of ${l.deck.length}`), h("div",{class:"q fc-inf"}, c.front),
+        : c._dir === "en"
+        ? [h("div",{class:"small muted"}, `Noun ${i+1} of ${l.deck.length} · English → Spanish`), h("div",{class:"q fc-inf"}, enPrompt(c.back)),
+           h("div",{class:"small muted"}, c.forms.length > 2 ? "Say it in Spanish with el or la, and its plural, then tap to check" : "Say it in Spanish with el or la, then tap to check")]
+        : [h("div",{class:"small muted"}, `Noun ${i+1} of ${l.deck.length}` + (mixDir === "mix" ? " · Spanish → English" : "")), h("div",{class:"q fc-inf"}, c.front),
            h("div",{class:"small muted"}, c.forms.length > 2 ? "Say it with el or la, what it means and its plural, then tap to check" : "Say it with el or la and what it means, then tap to check")])
       : c._verb
       ? (flipped
         ? [h("div",{class:"a"}, c.front), h("div",{class:"small muted"}, c.back + (c.lesson ? ` · Lección ${c.lesson}` : "")),
            h("div",{class:"fc-forms"}, c.forms.map((f, j) => h("button",{class:"vf", title:"Play " + f, onclick: e => { e.stopPropagation(); say(f); }}, h("i",{}, VF_WHO[j]), f))),
            h("span",{class:"btn ghost", role:"button", onclick: e => { e.stopPropagation(); sayAll(c.forms); }}, "▶ Hear all six")]
-        : [h("div",{class:"small muted"}, `Verb ${i+1} of ${l.deck.length}`), h("div",{class:"q fc-inf"}, c.front), h("div",{class:"small muted"}, "Say what it means and all six forms out loud, then tap to check")])
+        : c._dir === "en"
+        ? [h("div",{class:"small muted"}, `Verb ${i+1} of ${l.deck.length} · English → Spanish`), h("div",{class:"q fc-inf"}, enPrompt(c.back)), h("div",{class:"small muted"}, "Say the Spanish verb and all six forms out loud, then tap to check")]
+        : [h("div",{class:"small muted"}, `Verb ${i+1} of ${l.deck.length}` + (mixDir === "mix" ? " · Spanish → English" : "")), h("div",{class:"q fc-inf"}, c.front), h("div",{class:"small muted"}, "Say what it means and all six forms out loud, then tap to check")])
       : flipped
       ? [h("div",{class:"small muted"}, c.front), h("div",{class:"a"}, c.back), c.sounds ? h("div",{class:"s"}, c.sounds) : null, c.context ? h("div",{class:"c"}, c.context) : null,
          c.say ? h("span",{class:"btn ghost", role:"button", onclick: e => { e.stopPropagation(); say(c.say); }}, "▶ Listen") : null]
