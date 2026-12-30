@@ -138,10 +138,24 @@ def render_md(text):
                     merged[-1] += " " + last
                 parts = merged
                 html_parts = []
+                spoken_all = []
                 for part in parts:
                     spoken = re.sub(r"\([^)]*\)", "", strip_md(part)).strip()
+                    spoken_all.append(spoken)
                     btn = f'<button class="say" data-say="{_html.escape(spoken, quote=True)}" aria-label="Play">▶</button> ' if spoken else ""
                     html_parts.append(btn + _inline(part))
+                who = strip_md(m2[1]).strip().lower()
+                if who not in ("tú", "tu", "you"):
+                    # role-play character line: one ▶ for the whole line first (listen before reading),
+                    # then the words, with a ▶ after each sentence (none when it's a single sentence)
+                    whole = " ".join(x for x in spoken_all if x)
+                    big = f'<button class="say say-line" data-say="{_html.escape(whole, quote=True)}" aria-label="Play the whole line">▶</button>'
+                    if len(parts) > 1:
+                        words = " ".join(_inline(part) + (f' <button class="say sm" data-say="{_html.escape(sp, quote=True)}" aria-label="Play">▶</button>' if sp else "")
+                                         for part, sp in zip(parts, spoken_all))
+                    else:
+                        words = _inline(parts[0]) if parts else ""
+                    return f'<span class="rp-line">{_inline(label)}{big}<span class="rp-words">{words}{tr}</span></span>'
                 return _inline(label) + " ".join(html_parts) + tr
             out.append("<blockquote>" + "<br>".join(_bq(x) for x in buf if x) + "</blockquote>")
             continue
