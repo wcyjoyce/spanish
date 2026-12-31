@@ -46,6 +46,7 @@ _27 letters plus the letter pairs. Spanish spelling is phonetic: learn these and
 |---|---|---|---|
 | ¡Hola! | OH-lah | Hi / hello | 1 |
 | ¿Qué tal? | keh TAHL | How's it going? | 1 |
+| ¡Bienvenido! / ¡Bienvenida! | byehm-beh-NEE-doh / -dah | Welcome! (to a man / woman) | 28 |
 | Bien, gracias. ¿Y tú? | byen GRAH-thyahs, ee TOO | Fine, thanks. And you? | 1 |
 | Muy bien | mwee byen | Very well | 1 |
 | ¡Adiós! | ah-DYOHS | Bye | 1 |
@@ -151,6 +152,7 @@ _The stem or the yo form changes (*tengo, quiero, soy*), so learn all six forms 
 | querer | keh-REHR | to want (*quería* = I'd like, polite) | quiero · quieres · quiere · queremos · queréis · quieren |  | 11 |
 | empezar | em-peh-THAR | to start, begin (*e → ie*, like *querer*) | empiezo · empiezas · empieza · empezamos · empezáis · empiezan |  | 25 |
 | dormir | dor-MEER | to sleep (*o → ue*) | duermo · duermes · duerme · dormimos · dormís · duermen |  | 27 |
+| encontrar | ehn-kohn-TRAR | to find (*o → ue*, like *dormir*) | encuentro · encuentras · encuentra · encontramos · encontráis · encuentran |  | 29 |
 | dar | dar | to give (*¿Me das…?* = can I have…?) | doy · das · da · damos · dais · dan |  | 9 |
 
 ### Reflexive verbs
@@ -307,10 +309,12 @@ _Who receives the action. They go right before the verb: *¿Me cobras?* = Will y
 | el baño | ehl BAH-nyoh | bathroom | 10 |
 | la silla | lah SEE-yah | chair | 10 |
 | el wifi | ehl WEE-fee | wifi (said "wee-fee") | 10 |
+| la contraseña | lah kohn-trah-SEH-nyah | password | 28 |
 | la tele | lah TEH-leh | TV (short for *la televisión*) | 10 |
 | el cuaderno | ehl kwah-DEHR-noh | notebook | 11 |
 | la mochila | lah moh-CHEE-lah | backpack | 11 |
 | la mesa | lah MEH-sah | the table | 1 |
+| la taza | lah TAH-thah | cup, mug | 29 |
 | el zapato | ehl thah-PAH-toh | shoe | 2 |
 | el teléfono | ehl teh-LEH-foh-noh | phone | 2 |
 
@@ -538,6 +542,7 @@ _Where something specific is takes *estar*: *El baño está al lado de la cocina
 ### Here and there
 | Spanish | Sounds like | English | Lesson |
 |---|---|---|---|
+| aquí | ah-KEE | here | 28 |
 | ahí | ah-EE | there (near you) | 28 |
 | allí | ah-YEE | over there | 28 |
 | por aquí | por ah-KEE | around here, nearby | 28 |
@@ -556,6 +561,7 @@ _Where something specific is takes *estar*: *El baño está al lado de la cocina
 | cerca de | THEHR-kah deh | near | 29 |
 | lejos de | LEH-hohs deh | far from | 29 |
 | entre… y… | EHN-treh… ee… | between… and… | 29 |
+| del (de + el) | dehl | of the (*al lado del salón*) | 29 |
 
 ### Directions
 | Spanish | Sounds like | English | Lesson |

@@ -90,10 +90,18 @@ Deck: [2026-12-29_hay-or-esta](../flashcards/2026-12-29_hay-or-esta.md)
 
 ---
 
-## Session notes _(filled in after the lesson)_
-- **Done:** ☐
+## Session notes _(from the dashboard lesson, Tue 29 Dec 2026, 13 min)_
+- **Done:** ✅ 2026-12-29 (13 min, in the dashboard)
 - **Wins 🎉:**
+  - *hay* vs *está / están* right in the gap exercise and in their own sentences
+  - In the role-play: *hay* for new things (wifi, terrace), *está / están* for where specific things are
+  - *aquí, ahí, allí* and *por aquí* used correctly
+  - A natural *Perdone, ¿hay un baño por aquí?*
 - **Mistakes and corrections:**
-- **Role-play rating:**
-- **Learner feedback:** Liked: · Improve: · Rating:
-- **Carry-over to next lesson:**
+  - *¿dondé duermes?* → **¿Dónde duermes?** (accent on the stressed first syllable)
+  - *está ahi* → **está ahí** (stressed last syllable needs the accent)
+  - *hay does dormitorios* → **hay dos dormitorios** (spelling slip)
+  - *en el mesa* → **en la mesa** (*mesa* is feminine)
+- **Role-play rating:** 5/5 (tutor's rating)
+- **Learner feedback:** Liked: (none given) · Improve: (none given) · Rating: (none given)
+- **Carry-over to next lesson:** homework: say where five things are in the living room and what there is or isn't; write 3 pairs of sentences about home saying the same thing with *hay* and with *está*. (The Checkpoint 1 read-aloud score still wasn't recorded; it's no longer needed now that the review is done.)

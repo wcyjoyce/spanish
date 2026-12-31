@@ -15,6 +15,8 @@
 3. Say what there is near your home and where it is: *Hay una farmacia enfrente de mi piso*
 4. Ask *¿Hay un… por aquí?* and understand the answer
 
+> 🔁 **Warm-up from Lessons 28–29:** say where three things in your room are, with a different preposition each (*encima de, debajo de, al lado del…*). Watch *está* (one thing) vs *están* (two or more). Then ask a friend where their phone is with **tu**: *¿Dónde está tu móvil?*
+
 ---
 
 ## B) Lesson summary

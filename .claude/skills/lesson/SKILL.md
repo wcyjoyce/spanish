@@ -60,6 +60,7 @@ description: Run today's Spanish lesson live, using the daily structure, role-pl
 5. Give 3 corrected sentences to rewrite as practice.
 
 ## Cultural context
+- In role-plays, check every learner line against the character's register (tú: *tu / tus, perdona*; usted: *su / sus, perdone*) and verb agreement (*está / están*), and correct straight after that turn (added 31 Dec 2026, from Lesson 29).
 - Explain phrases with cultural weight. Teach formal vs informal register early: the wrong register is often worse than bad grammar.
 - Cover gestures, customs and social norms when they're relevant (*dos besos*, Spain's meal times, greeting when entering shops).
 - Always flag where textbook Spanish differs from what people actually say in Spain.

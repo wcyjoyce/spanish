@@ -96,10 +96,21 @@ Deck: [2026-12-30_where-things-are](../flashcards/2026-12-30_where-things-are.md
 
 ---
 
-## Session notes _(filled in after the lesson)_
-- **Done:** ☐
+## Session notes _(from the dashboard lesson, Wed 30 Dec 2026, 52 min)_
+- **Done:** ✅ 2026-12-30 (52 min, in the dashboard)
 - **Wins 🎉:**
+  - *estar* for location in typed sentences: *El baño está en el pasillo.*
+  - Built *Mi móvil está dentro de mi mochila* and *El baño está detrás de la puerta* without copying
+  - *de + el = del* right every time, including in the quick drill
+  - *encima de, dentro de, detrás de, al lado de, entre… y…* correct in the role-play
 - **Mistakes and corrections:**
-- **Role-play rating:**
-- **Learner feedback:** Liked: · Improve: · Rating:
-- **Carry-over to next lesson:**
+  - *el baño es en el pasillo* → **está en el pasillo** (location = *estar*)
+  - *mis llaves está…* → **mis llaves están…** (plural subject, plural verb)
+  - *Su regalo están…* → **Su regalo está…** (singular subject, singular verb)
+  - *Sus llaves… su mochila* / *¿dónde está su móvil?* to Lucía → **tus llaves… tu mochila / tu móvil** (a friend: *tú* → *tu / tus*)
+  - Thanks with no reply → **De nada.**
+  - *regado* → **regalo** (spelling)
+  - One answer didn't match the prompt (bedroom instead of bathroom); the structure *entre… y…* was right
+- **Role-play rating:** 4/5 (tutor's rating). The tutor missed the *su → tu* slip at first and only fixed it later.
+- **Learner feedback:** Liked: (none given) · Improve: (none given) · Rating: (none given)
+- **Carry-over to next lesson:** *está / están* agreement; *tú / tu* with friends. Homework: hide-and-seek (phone, keys, pen, a different preposition each) and 3 sentences about home with near, far and opposite.
