@@ -149,7 +149,7 @@ def render_md(text):
                     # role-play character line: one ▶ for the whole line first (listen before reading),
                     # then the words, with a ▶ after each sentence (none when it's a single sentence)
                     whole = " ".join(x for x in spoken_all if x)
-                    big = f'<button class="say say-line" data-say="{_html.escape(whole, quote=True)}" aria-label="Play the whole line">▶</button>'
+                    big = f'<button class="say say-line" data-say="{_html.escape(whole, quote=True)}" aria-label="Play the whole line" title="Play the whole line"><svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 1l7 4-7 4z" fill="currentColor"/></svg></button>'
                     if len(parts) > 1:
                         words = " ".join(_inline(part) + (f' <button class="say sm" data-say="{_html.escape(sp, quote=True)}" aria-label="Play">▶</button>' if sp else "")
                                          for part, sp in zip(parts, spoken_all))
