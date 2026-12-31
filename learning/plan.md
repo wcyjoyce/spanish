@@ -98,7 +98,7 @@ _v3 (3 Dec 2026): from Week 2 the syllabus follows a general course, the way a r
 | Wk | Dates | Theme | G | V/S | Check |
 |---|---|---|---|---|---|
 | 6 | 28 Dec – 3 Jan | **Where I live** · 📚 [lessons + flashcards](#10-lesson--flashcard-index) | *estar* for location; *hay* vs *está*; prepositions of place | Home, rooms, the town (shops, places), *¿dónde está…?* | 📊 3 Jan |
-| 7 | 4–10 Jan | **My day** | Reflexive verbs (*me levanto*); telling the time | Daily routine, days of the week, how often | 🔁 |
+| 7 | 4–10 Jan | **My day** · 📚 [lessons + flashcards](#10-lesson--flashcard-index) | Reflexive verbs (*me levanto*); telling the time | Daily routine, days of the week, how often | 🔁 |
 | 8 | 11–17 Jan | **What I want and can do** | Stem-changing verbs (e→ie, o→ue, e→i): *querer, poder, preferir* | Free time, abilities, saying what you'd like | 🔁 |
 | 9 | 18–24 Jan | **Likes and dislikes** | *gustar, encantar, parecer* (*me parece…*); *también / tampoco* | Hobbies, music, food opinions, agreeing | 🔁 |
 | 10 | 25–31 Jan | **Food and eating** | Irregular *yo* forms (*hago, pongo, salgo*); quantities | Meals and Spain's meal times; a café or restaurant as the practice setting | 📊 30 Jan |
@@ -193,6 +193,7 @@ Tell me which ones you adopt and I'll save them to `resources/`:
     - Phase 3 extended to W26; Phase 4 reordered around the priorities.
     - Tentative Q2 2027 trip noted (not a target).
   - 2026-12-02: Week 1 lessons and flashcards built and linked in section 10.
+  - 2027-01-01: Week 7 built (Lessons 33–38, *My day*): days of the week, telling the time as its own lesson, reflexive verbs with the morning routine, a normal day with *volver / acostarse*, how often, and a review. Written tasks no longer ask for *pues / bueno* (Lesson 32 feedback).
   - 2026-12-28: Checkpoint review rule added (section 11). Checkpoint 1 review: 6 days ahead, so Weeks 5–31, Checkpoints 2–3 and both milestones moved 1 week earlier. Original plan saved as `2026-12-01-plan.md`.
   - 2026-12-27: ✅ Checkpoint 1 passed on 27 Dec, six days early (introduction ✅, numbers 15/15, read-aloud score to confirm). Phase 1 complete; the December progress report stays on 2–3 Jan.
   - 2026-12-27: Week 6 built (Lessons 27–32, *Where I live*): rooms of the home, *hay* vs *está*, 10 prepositions of place with *del*, places in town with a *barrio* reading, asking the way with *buscar*, and a review with a flat ad. Lesson 29 falls on *Día de Reyes* (6 Jan). Five Checkpoint 1 reading words were swapped after the tutor used them in Lesson 23.
@@ -284,6 +285,19 @@ _Phase 2 begins. One main grammar point a day: *hay* vs *está* (Tue) and prepos
 | Thu 31 Dec | Reading | [Lección 30: Mi barrio: places in town](../lessons/2026-12-31_lesson-30_my-barrio.md) | [my-barrio](../flashcards/2026-12-31_my-barrio.md) | 10 places in town (structured set), Pablo's *barrio* text, *hay* + *está* together | 10 places |
 | Fri 1 Jan | Role-play | [Lección 31: ¿Dónde está? Asking the way](../lessons/2027-01-01_lesson-31_directions.md) | [directions](../flashcards/2027-01-01_directions.md) | *a la derecha / izquierda, todo recto, en la esquina*, *buscar* (all forms), asking a stranger | 1 verb + 5 phrases |
 | Sat 2 Jan (or Sun 3) | 🔁 Weekly review | [Lección 32: Mi casa y mi barrio](../lessons/2027-01-02_lesson-32_week-6-review.md) | [week-6-review](../flashcards/2027-01-02_week-6-review.md) | Flat ad reading, review quiz, one-minute talk, viewing-a-flat role-play, scorecard | *se alquila* |
+
+### Week 7 (4–10 Jan): My day
+_Two short sets first (days of the week, then telling the time in a lesson of its own), then reflexive verbs with the morning routine on *Día de Reyes*. Written tasks never ask for *pues / bueno* (Lesson 32 feedback). Sunday 10 Jan is the rest day._
+**▶ Audio for the whole week:** [Week 7 audio cards](../flashcards/2027-01-04_week-07_audio.html)
+
+| Date | Day | Lesson | Flashcards | Focus | New items |
+|---|---|---|---|---|---|
+| Mon 4 Jan | New topic | [Lección 33: Los días de la semana](../lessons/2027-01-04_lesson-33_days-of-the-week.md) | [days-of-the-week](../flashcards/2027-01-04_days-of-the-week.md) | The 7 days (structured set), *el lunes* vs *los lunes*, *de lunes a viernes*, *el fin de semana*, *descansar* | days + 1 concept |
+| Tue 5 Jan | Numbers (time) | [Lección 34: ¿Qué hora es? Telling the time](../lessons/2027-01-05_lesson-34_telling-the-time.md) | [telling-the-time](../flashcards/2027-01-05_telling-the-time.md) | *Es la una / Son las dos*, *y cuarto, y media, menos cuarto*, *¿A qué hora…?*, 24-hour times in Spain | time + *la clase* |
+| Wed 6 Jan | Grammar | [Lección 35: Me levanto: my morning routine](../lessons/2027-01-06_lesson-35_my-morning.md) | [my-morning](../flashcards/2027-01-06_my-morning.md) | Reflexive verbs (*me, te, se…*), 6 morning verbs (structured set), *el Día de Reyes* | 1 concept + 6 verbs |
+| Thu 7 Jan | Reading | [Lección 36: Un día normal](../lessons/2027-01-07_lesson-36_a-normal-day.md) | [a-normal-day](../flashcards/2027-01-07_a-normal-day.md) | Lucía's day, *volver* and *acostarse* (o → ue), *primero, luego, después*, *hasta* | 2 verbs + 3 words |
+| Fri 8 Jan | Role-play | [Lección 37: ¿Con qué frecuencia?](../lessons/2027-01-08_lesson-37_how-often.md) | [how-often](../flashcards/2027-01-08_how-often.md) | *todos los días, a menudo, a veces, nunca*, *una vez / dos veces a la semana*, street-survey role-play | 5 phrases |
+| Sat 9 Jan | 🔁 Weekly review | [Lección 38: Mi día](../lessons/2027-01-09_lesson-38_week-7-review.md) | [week-7-review](../flashcards/2027-01-09_week-7-review.md) | Pablo's week, review quiz, one-minute talk, language-exchange role-play, scorecard | none |
 
 
 ## 11. Checkpoint reviews and schedule changes

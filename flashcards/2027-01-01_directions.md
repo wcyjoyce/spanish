@@ -10,7 +10,7 @@
 | 1 | on the right | **a la derecha** | ah lah deh-REH-chah | *la segunda calle a la derecha* | |
 | 2 | on the left | **a la izquierda** | ah lah eeth-KYEHR-dah | *a la izquierda* | |
 | 3 | straight on | **todo recto** | TOH-doh REHK-toh | *Está todo recto.* | |
-| 4 | on the corner | **en la esquina** | ehn lah ehs-KEE-nah | *Está en la esquina.* | |
+| 4 | at the corner | **en la esquina** | ehn lah ehs-KEE-nah | *Está en la esquina.* | |
 | 5 | second (street) | **segundo / segunda** | seh-GOON-doh / -dah | *la segunda calle* | |
 | 6 | the first street | **la primera calle** | lah pree-MEH-rah KAH-yeh | *primero* → *primera* | |
 | 7 | closed | **cerrado / cerrada** | theh-RRAH-doh / -dah | *La farmacia está cerrada.* | |

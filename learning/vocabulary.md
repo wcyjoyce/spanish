@@ -140,6 +140,10 @@ _Drop -ar / -er / -ir and add the same endings every time: -o, -s, (none), -mos,
 | visitar | bee-see-TAR | to visit | visito · visitas · visita · visitamos · visitáis · visitan |  | 24 |
 | pasar | pah-SAR | to come in (*¡Pasa!* friend / *¡Pase!* usted); to spend time | paso · pasas · pasa · pasamos · pasáis · pasan |  | 22 |
 | buscar | boos-KAR | to look for (no word for "for": *busco una farmacia*) | busco · buscas · busca · buscamos · buscáis · buscan |  | 31 |
+| ayudar | ah-yoo-DAR | to help (*¿Le puedo ayudar?*) | ayudo · ayudas · ayuda · ayudamos · ayudáis · ayudan |  | 31 |
+| alquilar | ahl-kee-LAR | to rent | alquilo · alquilas · alquila · alquilamos · alquiláis · alquilan |  | 32 |
+| descansar | dehs-kahn-SAR | to rest | descanso · descansas · descansa · descansamos · descansáis · descansan |  | 33 |
+| desayunar | deh-sah-yoo-NAR | to have breakfast | desayuno · desayunas · desayuna · desayunamos · desayunáis · desayunan |  | 35 |
 
 ### Irregular verbs
 _The stem or the yo form changes (*tengo, quiero, soy*), so learn all six forms by heart._
@@ -153,6 +157,8 @@ _The stem or the yo form changes (*tengo, quiero, soy*), so learn all six forms 
 | empezar | em-peh-THAR | to start, begin (*e → ie*, like *querer*) | empiezo · empiezas · empieza · empezamos · empezáis · empiezan |  | 25 |
 | dormir | dor-MEER | to sleep (*o → ue*) | duermo · duermes · duerme · dormimos · dormís · duermen |  | 27 |
 | encontrar | ehn-kohn-TRAR | to find (*o → ue*, like *dormir*) | encuentro · encuentras · encuentra · encontramos · encontráis · encuentran |  | 29 |
+| poder | poh-DEHR | can, to be able to (*o → ue*; *¿Puedo ver…?* = can I see…?) | puedo · puedes · puede · podemos · podéis · pueden |  | 32 |
+| volver | bohl-BEHR | to come back, go back (*o → ue*) | vuelvo · vuelves · vuelve · volvemos · volvéis · vuelven |  | 36 |
 | dar | dar | to give (*¿Me das…?* = can I have…?) | doy · das · da · damos · dais · dan |  | 9 |
 
 ### Reflexive verbs
@@ -162,6 +168,12 @@ _A small word before the verb matches the person (*me, te, se, nos, os, se*): *m
 |---|---|---|---|---|---|
 | llamarse | yah-MAR-seh | to be called (lit. to call oneself) | me llamo · te llamas · se llama · nos llamamos · os llamáis · se llaman | regular | 6 |
 | dedicarse | deh-dee-KAR-seh | to do for a living | me dedico · te dedicas · se dedica · nos dedicamos · os dedicáis · se dedican | regular | 16 |
+| despertarse | dehs-pehr-TAR-seh | to wake up (*e → ie*) | me despierto · te despiertas · se despierta · nos despertamos · os despertáis · se despiertan | irregular | 35 |
+| levantarse | leh-bahn-TAR-seh | to get up | me levanto · te levantas · se levanta · nos levantamos · os levantáis · se levantan | regular | 35 |
+| ducharse | doo-CHAR-seh | to have a shower | me ducho · te duchas · se ducha · nos duchamos · os ducháis · se duchan | regular | 35 |
+| lavarse (los dientes) | lah-BAR-seh | to wash; to brush (your teeth) | me lavo · te lavas · se lava · nos lavamos · os laváis · se lavan | regular | 35 |
+| arreglarse | ah-rreh-GLAR-seh | to get ready | me arreglo · te arreglas · se arregla · nos arreglamos · os arregláis · se arreglan | regular | 35 |
+| acostarse | ah-kohs-TAR-seh | to go to bed (*o → ue*) | me acuesto · te acuestas · se acuesta · nos acostamos · os acostáis · se acuestan | irregular | 36 |
 
 ### Fixed-form verbs
 _The verb itself barely changes: *hay* never changes, and with *gustar* only the small word changes (*me gusta, te gusta*)._
@@ -247,6 +259,7 @@ _Who receives the action. They go right before the verb: *¿Me cobras?* = Will y
 | ochenta | oh-CHEN-tah | 80 | 9 |
 | noventa | noh-BEN-tah | 90 | 9 |
 | cien | thyen | 100 | 9 |
+| novecientos | noh-beh-THYEN-tohs | 900 | 32 |
 
 ## 🛍️ Shopping and paying
 | Spanish | Sounds like | English | Lesson |
@@ -286,6 +299,7 @@ _Who receives the action. They go right before the verb: *¿Me cobras?* = Will y
 | pues… | pwehs | well… / so… (filler) | 18 |
 | bueno… | BWEH-noh | right… / OK then… (filler) | 18 |
 | a ver | ah BEHR | let's see… (while thinking) | 19 |
+| Me alegro. | meh ah-LEH-groh | I'm glad. | 32 |
 | ¿Cómo aprendes español? | KOH-moh ah-PREN-dehs ehs-pah-NYOL | How do you learn Spanish? | 17 |
 | ¡Vaya! | BAH-yah | Oh no! / Oh dear! | 21 |
 | ¡Claro! | KLAH-roh | Of course! | 23 |
@@ -422,8 +436,8 @@ _The masculine plural covers a mixed group: *los padres* = parents, *los hermano
 | la persona / las personas | lah pehr-SOH-nah / lahs pehr-SOH-nahs | person / people (always feminine) | 25 |
 
 
-## 🕐 Times of day
-_Times of day take *por*: *estudio por la tarde* (not *en la tarde*)._
+## 🕐 Times of day and telling the time
+_Times of day take *por*: *estudio por la tarde* (not *en la tarde*). With a clock time it's *de*: *a las ocho de la mañana*. One o'clock is singular (*es la una*), the rest plural (*son las dos*)._
 
 | Spanish | Sounds like | English | Lesson |
 |---|---|---|---|
@@ -432,6 +446,16 @@ _Times of day take *por*: *estudio por la tarde* (not *en la tarde*)._
 | por la noche | por lah NOH-cheh | at night | 17 |
 | a primera hora | ah pree-MEH-rah OH-rah | first thing (in the morning) | 17 |
 | el tiempo | ehl TYEM-poh | time | 17 |
+| ¿Qué hora es? | keh OH-rah ehs | What time is it? | 34 |
+| Es la una. | ehs lah OO-nah | It's one o'clock. | 34 |
+| Son las dos. | sohn lahs dohs | It's two o'clock. | 34 |
+| y cuarto | ee KWAR-toh | quarter past | 34 |
+| y media | ee MEH-dyah | half past | 34 |
+| menos cuarto | MEH-nohs KWAR-toh | quarter to | 34 |
+| en punto | ehn POON-toh | o'clock exactly | 34 |
+| ¿A qué hora…? | ah keh OH-rah | (At) what time…? | 34 |
+| a las… / a la una | ah lahs / ah lah OO-nah | at… o'clock / at one | 34 |
+| de la mañana / de la tarde / de la noche | deh lah mah-NYAH-nah… | am / pm / at night (with a clock time) | 34 |
 
 ## 🎧 Reading and listening
 | Spanish | Sounds like | English | Lesson |
@@ -534,7 +558,10 @@ _Languages and nationalities are lowercase in Spanish: *hablo inglés*, *soy de 
 | el estudio | ehl ehs-TOO-dyoh | studio flat | 27 |
 | grande | GRAHN-deh | big | 27 |
 | pequeño / pequeña | peh-KEH-nyoh / -nyah | small | 27 |
+| nuevo / nueva | NWEH-boh / -bah | new | 30 |
+| práctico / práctica | PRAHK-tee-koh / -kah | handy, practical | 30 |
 | se alquila | seh ahl-KEE-lah | for rent (on signs and ads) | 32 |
+| el mes | ehl mehs | month (*900 euros al mes*) | 32 |
 
 ## 📍 Where things are
 _Where something specific is takes *estar*: *El baño está al lado de la cocina*. Something new takes *hay*: *Hay un baño*. *De* + *el* = *del*: *cerca del metro*._
@@ -545,6 +572,7 @@ _Where something specific is takes *estar*: *El baño está al lado de la cocina
 | aquí | ah-KEE | here | 28 |
 | ahí | ah-EE | there (near you) | 28 |
 | allí | ah-YEE | over there | 28 |
+| atrás | ah-TRAHS | behind, at the back | 30 |
 | por aquí | por ah-KEE | around here, nearby | 28 |
 
 ### Prepositions of place
@@ -569,7 +597,7 @@ _Where something specific is takes *estar*: *El baño está al lado de la cocina
 | a la derecha | ah lah deh-REH-chah | on the right | 31 |
 | a la izquierda | ah lah eeth-KYEHR-dah | on the left | 31 |
 | todo recto | TOH-doh REHK-toh | straight on | 31 |
-| en la esquina | ehn lah ehs-KEE-nah | on the corner | 31 |
+| en la esquina | ehn lah ehs-KEE-nah | at the corner | 31 |
 | segundo / segunda | seh-GOON-doh / -dah | second | 31 |
 
 ## 🏘️ Around town
@@ -590,6 +618,7 @@ _Places in a neighbourhood. In Spain people say *el súper* for the supermarket 
 | el parque | ehl PAHR-keh | park | 30 |
 | la plaza | lah PLAH-thah | square | 30 |
 | la biblioteca | lah bee-blyoh-TEH-kah | library | 30 |
+| el vecino / la vecina | ehl beh-THEE-noh / lah -nah | neighbour | 30 |
 | cerrado / cerrada | theh-RRAH-doh / -dah | closed | 31 |
 
 ## 📝 Personal details
@@ -610,10 +639,52 @@ _The words on a form or a sign-up sheet._
 | hoy | oy | today | 21 |
 | mañana | mah-NYAH-nah | tomorrow | 14 |
 | ahora | ah-OH-rah | now | 18 |
-| siempre | SYEM-preh | always | 22 |
 | el día | ehl DEE-ah | day (masculine, despite the -a) | 7 |
-| el sábado | ehl SAH-bah-doh | Saturday | 15 |
 | tarde | TAR-deh | late | 8 |
+| el minuto | ehl mee-NOO-toh | minute (*a cinco minutos* = five minutes away) | 32 |
+
+## 🗓️ Days of the week
+_The week starts on Monday. Days are masculine and written with a small letter. *el lunes* = on Monday; *los lunes* = on Mondays (no word for "on")._
+
+| Spanish | Sounds like | English | Lesson |
+|---|---|---|---|
+| el lunes | ehl LOO-nehs | Monday | 33 |
+| el martes | ehl MAR-tehs | Tuesday | 33 |
+| el miércoles | ehl MYEHR-koh-lehs | Wednesday | 33 |
+| el jueves | ehl HWEH-behs | Thursday | 33 |
+| el viernes | ehl BYEHR-nehs | Friday | 33 |
+| el sábado | ehl SAH-bah-doh | Saturday | 15 |
+| el domingo | ehl doh-MEEN-goh | Sunday | 33 |
+| la semana | lah seh-MAH-nah | week | 33 |
+| el fin de semana | ehl feen deh seh-MAH-nah | weekend (Spain, spoken: *el finde*) | 33 |
+| ¿Qué día es hoy? | keh DEE-ah ehs oy | What day is it today? | 33 |
+| de lunes a viernes | deh LOO-nehs ah BYEHR-nehs | Monday to Friday | 33 |
+
+## 🔁 How often
+_*Nunca* goes before the verb, or after it with *no*: *Nunca desayuno* = *No desayuno nunca*._
+
+| Spanish | Sounds like | English | Lesson |
+|---|---|---|---|
+| siempre | SYEM-preh | always | 22 |
+| todos los días | TOH-dohs lohs DEE-ahs | every day | 37 |
+| a menudo | ah meh-NOO-doh | often (spoken Spain: *muchas veces*) | 37 |
+| a veces | ah BEH-thehs | sometimes | 37 |
+| nunca | NOON-kah | never | 37 |
+| una vez / dos veces | OO-nah behth / dohs BEH-thehs | once / twice | 37 |
+| al día / a la semana | ahl DEE-ah / ah lah seh-MAH-nah | a day / a week (*dos veces a la semana*) | 37 |
+| ¿Con qué frecuencia…? | kohn keh freh-KWEN-thyah | How often…? | 37 |
+| ¿Cuántas veces…? | KWAHN-tahs BEH-thehs | How many times…? | 37 |
+
+## 🪥 Daily routine
+_Routine verbs are mostly reflexive (see 🧩 Verbs): *me levanto, me ducho*. Body parts take *los / las*, not *mis*: *me lavo los dientes*._
+
+| Spanish | Sounds like | English | Lesson |
+|---|---|---|---|
+| los dientes | lohs DYEN-tehs | teeth | 35 |
+| temprano | tem-PRAH-noh | early | 35 |
+| volver a casa | bohl-BEHR ah KAH-sah | to get home, go home | 36 |
+| normalmente | nor-mahl-MEN-teh | normally, usually | 36 |
+| la clase | lah KLAH-seh | class, lesson | 34 |
 
 ## 🔗 Linking and little words
 _Small words that join ideas or add detail. No accent on *donde* and *cuando* unless it's a question._
@@ -639,6 +710,9 @@ _Small words that join ideas or add detail. No accent on *donde* and *cuando* un
 | casi | KAH-see | almost | 25 |
 | ya | yah | already; now | 25 |
 | ese / esa | EH-seh / EH-sah | that (one) | 26 |
+| entonces | ehn-TOHN-thehs | so, then | 32 |
+| luego | LWEH-goh | then, later | 36 |
+| hasta | AHS-tah | until (*hasta las siete*) | 36 |
 
 
 ## ✈️ Trips

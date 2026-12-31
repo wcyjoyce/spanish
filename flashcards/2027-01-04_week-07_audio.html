@@ -1,0 +1,608 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Week 7 Audio Cards</title>
+<style>
+  :root { --bg:#faf7f2; --card:#ffffff; --ink:#1f1b16; --muted:#6b6259; --accent:#c2410c; --line:#e7e0d6; }
+  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --bg:#171411; --card:#221e1a; --ink:#f3ede6; --muted:#a89f95; --accent:#fb923c; --line:#3a332c; } }
+  :root[data-theme="dark"] { --bg:#171411; --card:#221e1a; --ink:#f3ede6; --muted:#a89f95; --accent:#fb923c; --line:#3a332c; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  main { max-width:760px; margin:0 auto; padding:24px 16px 48px; }
+  h1 { font-size:1.6rem; margin:0 0 4px; }
+  h2 { font-size:1.05rem; margin:28px 0 10px; color:var(--accent); }
+  .sub { color:var(--muted); margin:0 0 16px; }
+  .bar { display:flex; flex-wrap:wrap; gap:12px; align-items:center; padding:12px; border:1px solid var(--line); border-radius:12px; background:var(--card); }
+  .bar label { display:flex; gap:6px; align-items:center; cursor:pointer; }
+  .warn { color:var(--accent); font-size:.9rem; }
+  .card { display:grid; grid-template-columns:auto 1fr; gap:4px 14px; align-items:center; padding:12px 14px; margin:8px 0; border:1px solid var(--line); border-radius:12px; background:var(--card); }
+  button.play { width:44px; height:44px; border-radius:50%; border:none; background:var(--accent); color:#fff; font-size:1rem; cursor:pointer; grid-row:span 2; }
+  .es { font-weight:600; font-size:1.1rem; }
+  .meta { color:var(--muted); font-size:.92rem; }
+  .hide-en .en { filter:blur(5px); }
+  .hide-en .card:hover .en, .hide-en .card:focus-within .en { filter:none; }
+  .playall { padding:8px 14px; border-radius:8px; border:1px solid var(--accent); background:transparent; color:var(--accent); cursor:pointer; font:inherit; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Semana 7: Audio Cards 🇪🇸</h1>
+  <p class="sub">Press ▶, listen, then say it out loud 3×. The voice is your browser's Spain Spanish (es-ES) voice.</p>
+  <div class="bar">
+    <label><input type="checkbox" id="slow"> Slow</label>
+    <label><input type="checkbox" id="hide"> Hide English (test yourself)</label>
+    <button class="playall" id="all">▶ Play all</button>
+    <span class="warn" id="warn"></span>
+  </div>
+  <div id="decks"></div>
+</main>
+<script>
+const decks = [
+ [
+  "Lección 33: Los días de la semana",
+  [
+   [
+    "lunes",
+    "LOO-nehs",
+    "Monday"
+   ],
+   [
+    "martes",
+    "MAR-tehs",
+    "Tuesday"
+   ],
+   [
+    "miércoles",
+    "MYEHR-koh-lehs",
+    "Wednesday"
+   ],
+   [
+    "jueves",
+    "HWEH-behs",
+    "Thursday"
+   ],
+   [
+    "viernes",
+    "BYEHR-nehs",
+    "Friday"
+   ],
+   [
+    "domingo",
+    "doh-MEEN-goh",
+    "Sunday"
+   ],
+   [
+    "la semana",
+    "lah seh-MAH-nah",
+    "week"
+   ],
+   [
+    "el fin de semana",
+    "ehl feen deh seh-MAH-nah",
+    "weekend"
+   ],
+   [
+    "descansar",
+    "dehs-kahn-SAR",
+    "to rest"
+   ],
+   [
+    "¿Qué día es hoy?",
+    "keh DEE-ah ehs oy",
+    "What day is it today?"
+   ],
+   [
+    "de lunes a viernes",
+    "deh LOO-nehs ah BYEHR-nehs",
+    "Monday to Friday"
+   ]
+  ]
+ ],
+ [
+  "Lección 33: dialogue",
+  [
+   [
+    "¿Qué día es hoy?",
+    "",
+    "What day is it today?"
+   ],
+   [
+    "Hoy es lunes.",
+    "",
+    "Today is Monday."
+   ],
+   [
+    "¿Trabajas el martes?",
+    "",
+    "Are you working on Tuesday?"
+   ],
+   [
+    "Sí, trabajo de lunes a viernes.",
+    "",
+    "Yes, I work Monday to Friday."
+   ],
+   [
+    "¿Y el fin de semana?",
+    "",
+    "And at the weekend?"
+   ],
+   [
+    "El sábado estudio español y el domingo descanso.",
+    "",
+    "On Saturday I study Spanish and on Sunday I rest."
+   ]
+  ]
+ ],
+ [
+  "Lección 34: ¿Qué hora es?",
+  [
+   [
+    "¿Qué hora es?",
+    "keh OH-rah ehs",
+    "What time is it?"
+   ],
+   [
+    "Es la una.",
+    "ehs lah OO-nah",
+    "It's one o'clock."
+   ],
+   [
+    "Son las dos.",
+    "sohn lahs dohs",
+    "It's two o'clock."
+   ],
+   [
+    "y cuarto",
+    "ee KWAR-toh",
+    "quarter past"
+   ],
+   [
+    "y media",
+    "ee MEH-dyah",
+    "half past"
+   ],
+   [
+    "menos cuarto",
+    "MEH-nohs KWAR-toh",
+    "quarter to"
+   ],
+   [
+    "en punto",
+    "ehn POON-toh",
+    "o'clock exactly"
+   ],
+   [
+    "¿A qué hora…?",
+    "ah keh OH-rah",
+    "(At) what time…?"
+   ],
+   [
+    "a las ocho",
+    "ah lahs OH-choh",
+    "at eight"
+   ],
+   [
+    "a las cinco de la tarde",
+    "ah lahs THEEN-koh deh lah TAR-deh",
+    "at 5 pm"
+   ],
+   [
+    "la clase",
+    "lah KLAH-seh",
+    "class, lesson"
+   ]
+  ]
+ ],
+ [
+  "Lección 34: dialogue",
+  [
+   [
+    "Perdona, ¿qué hora es?",
+    "",
+    "Sorry, what time is it?"
+   ],
+   [
+    "Son las seis y media.",
+    "",
+    "It's half past six."
+   ],
+   [
+    "¿Y a qué hora es la clase?",
+    "",
+    "And what time is the class?"
+   ],
+   [
+    "A las siete y cuarto.",
+    "",
+    "At quarter past seven."
+   ],
+   [
+    "¡Vale! Tengo cuarenta y cinco minutos.",
+    "",
+    "OK! I have forty-five minutes."
+   ]
+  ]
+ ],
+ [
+  "Lección 35: Me levanto",
+  [
+   [
+    "despertarse",
+    "dehs-pehr-TAR-seh",
+    "to wake up"
+   ],
+   [
+    "levantarse",
+    "leh-bahn-TAR-seh",
+    "to get up"
+   ],
+   [
+    "ducharse",
+    "doo-CHAR-seh",
+    "to have a shower"
+   ],
+   [
+    "lavarse los dientes",
+    "lah-BAR-seh lohs DYEN-tehs",
+    "to brush your teeth"
+   ],
+   [
+    "arreglarse",
+    "ah-rreh-GLAR-seh",
+    "to get ready"
+   ],
+   [
+    "desayunar",
+    "deh-sah-yoo-NAR",
+    "to have breakfast"
+   ],
+   [
+    "Me levanto a las siete.",
+    "meh leh-BAHN-toh ah lahs SYEH-teh",
+    "I get up at seven."
+   ],
+   [
+    "¿A qué hora te levantas?",
+    "ah keh OH-rah teh leh-BAHN-tahs",
+    "What time do you get up? (friend)"
+   ],
+   [
+    "Se ducha.",
+    "seh DOO-chah",
+    "She has a shower."
+   ],
+   [
+    "Nos despertamos.",
+    "nohs dehs-pehr-TAH-mohs",
+    "We wake up."
+   ],
+   [
+    "temprano",
+    "tem-PRAH-noh",
+    "early"
+   ]
+  ]
+ ],
+ [
+  "Lección 35: dialogue",
+  [
+   [
+    "Los lunes me despierto a las seis y media.",
+    "",
+    "On Mondays I wake up at half past six."
+   ],
+   [
+    "Me levanto a las siete menos cuarto.",
+    "",
+    "I get up at quarter to seven."
+   ],
+   [
+    "Me ducho y desayuno un café con leche.",
+    "",
+    "I have a shower and have a café con leche for breakfast."
+   ],
+   [
+    "Después me lavo los dientes y me arreglo.",
+    "",
+    "Then I brush my teeth and get ready."
+   ],
+   [
+    "¿Y tú? ¿A qué hora te levantas?",
+    "",
+    "And you? What time do you get up?"
+   ]
+  ]
+ ],
+ [
+  "Lección 36: Un día normal",
+  [
+   [
+    "volver",
+    "bohl-BEHR",
+    "to come back, go back"
+   ],
+   [
+    "volver a casa",
+    "bohl-BEHR ah KAH-sah",
+    "to get home"
+   ],
+   [
+    "acostarse",
+    "ah-kohs-TAR-seh",
+    "to go to bed"
+   ],
+   [
+    "normalmente",
+    "nor-mahl-MEN-teh",
+    "normally, usually"
+   ],
+   [
+    "luego",
+    "LWEH-goh",
+    "then, later"
+   ],
+   [
+    "hasta",
+    "AHS-tah",
+    "until"
+   ],
+   [
+    "Trabajo de nueve a dos.",
+    "trah-BAH-hoh deh NWEH-beh ah dohs",
+    "I work from nine to two."
+   ],
+   [
+    "Volvemos a casa.",
+    "bohl-BEH-mohs ah KAH-sah",
+    "We go back home."
+   ],
+   [
+    "¿A qué hora te acuestas?",
+    "ah keh OH-rah teh ah-KWEHS-tahs",
+    "What time do you go to bed? (friend)"
+   ],
+   [
+    "Primero ceno y luego me acuesto.",
+    "pree-MEH-roh THEH-noh ee LWEH-goh meh ah-KWEHS-toh",
+    "First I have dinner and then I go to bed."
+   ]
+  ]
+ ],
+ [
+  "Lección 36: reading",
+  [
+   [
+    "Normalmente me levanto a las siete.",
+    "",
+    "I normally get up at seven."
+   ],
+   [
+    "Primero me ducho y luego desayuno en un bar.",
+    "",
+    "First I have a shower and then I have breakfast in a bar."
+   ],
+   [
+    "Trabajo en una oficina de nueve a dos.",
+    "",
+    "I work in an office from nine to two."
+   ],
+   [
+    "Como a las tres con mis compañeros.",
+    "",
+    "I have lunch at three with my colleagues."
+   ],
+   [
+    "Después vuelvo a la oficina y trabajo hasta las siete.",
+    "",
+    "Afterwards I go back to the office and work until seven."
+   ],
+   [
+    "Vuelvo a casa a las ocho y ceno a las diez.",
+    "",
+    "I get home at eight and have dinner at ten."
+   ],
+   [
+    "Me acuesto tarde, a las doce. ¡Es muy español!",
+    "",
+    "I go to bed late, at twelve. It's very Spanish!"
+   ]
+  ]
+ ],
+ [
+  "Lección 37: ¿Con qué frecuencia?",
+  [
+   [
+    "todos los días",
+    "TOH-dohs lohs DEE-ahs",
+    "every day"
+   ],
+   [
+    "a menudo",
+    "ah meh-NOO-doh",
+    "often"
+   ],
+   [
+    "a veces",
+    "ah BEH-thehs",
+    "sometimes"
+   ],
+   [
+    "nunca",
+    "NOON-kah",
+    "never"
+   ],
+   [
+    "¿Con qué frecuencia…?",
+    "kohn keh freh-KWEN-thyah",
+    "How often…?"
+   ],
+   [
+    "una vez al día",
+    "OO-nah behth ahl DEE-ah",
+    "once a day"
+   ],
+   [
+    "dos veces a la semana",
+    "dohs BEH-thehs ah lah seh-MAH-nah",
+    "twice a week"
+   ],
+   [
+    "¿Cuántas veces a la semana…?",
+    "KWAHN-tahs BEH-thehs ah lah seh-MAH-nah",
+    "How many times a week…?"
+   ],
+   [
+    "Nunca desayuno. / No desayuno nunca.",
+    "NOON-kah deh-sah-YOO-noh",
+    "I never have breakfast. (two ways)"
+   ]
+  ]
+ ],
+ [
+  "Lección 37: dialogue",
+  [
+   [
+    "¿Desayunas todos los días?",
+    "",
+    "Do you have breakfast every day?"
+   ],
+   [
+    "No, a veces. Normalmente solo bebo un café.",
+    "",
+    "No, sometimes. I normally just drink a coffee."
+   ],
+   [
+    "¿Y estudias español todos los días?",
+    "",
+    "And do you study Spanish every day?"
+   ],
+   [
+    "¡Sí, siempre! Y dos veces a la semana tengo clase.",
+    "",
+    "Yes, always! And twice a week I have class."
+   ],
+   [
+    "Yo nunca estudio el domingo. Descanso.",
+    "",
+    "I never study on Sunday. I rest."
+   ]
+  ]
+ ],
+ [
+  "Lección 38: Mi día",
+  [
+   [
+    "Los sábados me levanto tarde.",
+    "lohs SAH-bah-dohs meh leh-BAHN-toh TAR-deh",
+    "On Saturdays I get up late."
+   ],
+   [
+    "Son las diez menos cuarto.",
+    "sohn lahs dyehth MEH-nohs KWAR-toh",
+    "It's quarter to ten."
+   ],
+   [
+    "Me acuesto a las doce.",
+    "meh ah-KWEHS-toh ah lahs DOH-theh",
+    "I go to bed at twelve."
+   ],
+   [
+    "Tengo clase dos veces a la semana.",
+    "TEN-goh KLAH-seh dohs BEH-thehs ah lah seh-MAH-nah",
+    "I have class twice a week."
+   ],
+   [
+    "¿Te arreglas?",
+    "teh ah-RREH-glahs",
+    "Do you (friend) get ready?"
+   ],
+   [
+    "Se despiertan a las seis.",
+    "seh dehs-PYEHR-tahn ah lahs seys",
+    "They wake up at six."
+   ],
+   [
+    "Nunca trabajo los domingos.",
+    "NOON-kah trah-BAH-hoh lohs doh-MEEN-gohs",
+    "I never work on Sundays."
+   ],
+   [
+    "¿Qué día es hoy? Hoy es viernes.",
+    "keh DEE-ah ehs oy · oy ehs BYEHR-nehs",
+    "What day is it today? It's Friday."
+   ]
+  ]
+ ],
+ [
+  "Lección 38: reading",
+  [
+   [
+    "De lunes a viernes me levanto a las siete y cuarto.",
+    "",
+    "Monday to Friday I get up at quarter past seven."
+   ],
+   [
+    "Trabajo de nueve a seis en una oficina en el centro.",
+    "",
+    "I work from nine to six in an office in the centre."
+   ],
+   [
+    "Los martes y los jueves tengo clase de inglés a las siete y media.",
+    "",
+    "On Tuesdays and Thursdays I have an English class at half past seven."
+   ],
+   [
+    "Los sábados me levanto tarde y desayuno churros con mis amigos.",
+    "",
+    "On Saturdays I get up late and have churros for breakfast with my friends."
+   ],
+   [
+    "Nunca trabajo el fin de semana. ¡El domingo descanso!",
+    "",
+    "I never work at the weekend. On Sunday I rest!"
+   ]
+  ]
+ ]
+];
+const synth = window.speechSynthesis;
+let voice = null;
+function pickVoice(){
+  if(!synth) return;
+  const vs = synth.getVoices();
+  voice = vs.find(v=>v.lang==="es-ES") || vs.find(v=>v.lang && v.lang.startsWith("es")) || null;
+  document.getElementById("warn").textContent = !vs.length ? "" :
+    (voice ? (voice.lang==="es-ES" ? "" : "No Spain voice found; using " + voice.lang + ".") : "No Spanish voice installed on this device.");
+}
+function say(text){
+  if(!synth) { document.getElementById("warn").textContent = "Audio isn't supported in this browser."; return Promise.resolve(); }
+  return new Promise(res=>{
+    const u = new SpeechSynthesisUtterance(text.replace(/[«»]/g,""));
+    u.lang = "es-ES"; if(voice) u.voice = voice;
+    u.rate = document.getElementById("slow").checked ? 0.6 : 0.9;
+    u.onend = res; u.onerror = res; synth.speak(u);
+  });
+}
+const root = document.getElementById("decks");
+decks.forEach(([title, cards])=>{
+  const h = document.createElement("h2"); h.textContent = title; root.appendChild(h);
+  cards.forEach(([es, sl, en])=>{
+    const d = document.createElement("div"); d.className = "card";
+    const b = document.createElement("button"); b.className = "play"; b.textContent = "▶"; b.setAttribute("aria-label","Play " + es);
+    b.onclick = ()=>{ synth && synth.cancel(); say(es); };
+    const e = document.createElement("div"); e.className = "es"; e.textContent = es;
+    const m = document.createElement("div"); m.className = "meta"; m.innerHTML = "<span></span> · <span class='en'></span>";
+    m.children[0].textContent = sl; m.children[1].textContent = en;
+    d.append(b, e, m); root.appendChild(d);
+  });
+});
+document.getElementById("hide").onchange = e => document.body.classList.toggle("hide-en", e.target.checked);
+document.getElementById("all").onclick = async ()=>{
+  if(!synth) return; synth.cancel();
+  for(const [, cards] of decks) for(const [es] of cards){ await say(es); await new Promise(r=>setTimeout(r, 2500)); }
+};
+pickVoice(); if(synth) synth.onvoiceschanged = pickVoice;
+</script>
+</body>
+</html>

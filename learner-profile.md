@@ -50,6 +50,7 @@ _Possible trip to Spain or a Spanish-speaking country in Q2 2027: tentative, not
 - **Warm-up reviews the week.** Start each lesson by revisiting what this week's earlier lessons taught (last week's, on a Monday), not with "how are you?", which has been practised plenty (added 21 Dec 2026, from Lesson 18 feedback).
 - **Plan follows my pace, at checkpoints only.** At each checkpoint, review my progress and adjust the plan and schedule: if I'm ahead, move the schedule earlier; never move it between checkpoints. Keep the original plan for reference (added 28 Dec 2026).
 - **Role-play audio: listen first.** Each of the role-play character's lines gets one ▶ for the whole line before the words, then the words with a ▶ after each sentence (added 29 Dec 2026).
+- **Fillers are for speaking.** Spoken fillers stay spoken: never ask the learner to use *pues*, *bueno* (or other fillers) in a written or typed sentence, where they sound unnatural. It's enough that they understand them; use them in spoken tasks only (added 1 Jan 2027, from Lesson 32 feedback).
 - **Smaller lessons.** One main grammar topic per lesson. Numbers get a lesson of their own rather than being added on top of grammar (added 7 Dec, from Lesson 6 feedback).
 
 ## Focus topics
@@ -79,6 +80,7 @@ None provided yet. Tutor to suggest; save any added under `resources/`.
 - 
 
 ## Change log
+- 2027-01-01: Lesson 32 feedback: never ask for *pues / bueno* in written sentences (spoken only). Lesson 31 feedback: *en la esquina* = "at the corner".
 - 2026-12-29: Role-play lines: one ▶ for the whole line first, then the words with a ▶ per sentence (dashboard lessons and tutor chat).
 - 2026-12-28: Checkpoint reviews: the plan and schedule adjust to my pace at each checkpoint (and only then); original plan kept as `learning/2026-12-01-plan.md`. Checkpoint 1 review moved the schedule 1 week earlier.
 - 2026-12-23: Lesson 21 feedback (first-time English still missing): the cause was a dashboard bug, not the rule. The chat counted a new word as known as soon as it appeared, even with no English, and then hid the tutor's gloss that came right after. Fixed: a word only counts as known once its English has been shown, and the chat now adds the English itself if the tutor leaves it out for a listed new word.

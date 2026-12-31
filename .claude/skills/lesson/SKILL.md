@@ -61,6 +61,7 @@ description: Run today's Spanish lesson live, using the daily structure, role-pl
 
 ## Cultural context
 - In role-plays, check every learner line against the character's register (tú: *tu / tus, perdona*; usted: *su / sus, perdone*) and verb agreement (*está / están*), and correct straight after that turn (added 31 Dec 2026, from Lesson 29).
+- Spoken fillers stay spoken: never ask the learner to use *pues*, *bueno* (or other fillers) in a written or typed sentence, where they sound unnatural. It's enough that they understand them; use them in spoken tasks only.
 - Explain phrases with cultural weight. Teach formal vs informal register early: the wrong register is often worse than bad grammar.
 - Cover gestures, customs and social norms when they're relevant (*dos besos*, Spain's meal times, greeting when entering shops).
 - Always flag where textbook Spanish differs from what people actually say in Spain.

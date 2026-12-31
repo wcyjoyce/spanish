@@ -92,10 +92,19 @@ Deck: [2026-12-31_my-barrio](../flashcards/2026-12-31_my-barrio.md)
 
 ---
 
-## Session notes _(filled in after the lesson)_
-- **Done:** ☐
+## Session notes _(from the dashboard lesson, Thu 31 Dec 2026, 14 min)_
+- **Done:** ✅ 2026-12-31 (14 min, in the dashboard)
 - **Wins 🎉:**
+  - *está* for one thing and *están* for two, right in the warm-up
+  - All ten places in town with the right *el* or *la*
+  - Read Pablo's text and answered the questions in Spanish
+  - Own sentences with *hay* (what there is) and *está* (where it is)
+  - *usted* all the way through with Señora Martín; *¿hay una farmacia por aquí también?*
+  - *enfrente del parque*: *del* used correctly
 - **Mistakes and corrections:**
-- **Role-play rating:**
-- **Learner feedback:** Liked: · Improve: · Rating:
-- **Carry-over to next lesson:**
+  - *¿Hay súper por aquí?* → **Perdone, ¿hay un súper por aquí?** (*perdone* to get a stranger's attention; *un* when asking whether one exists)
+  - *!Buenas¡* → **¡Buenas!** (¡ opens, ! closes; typing slip)
+  - *Génial* → **Genial** (no written accent; typing slip)
+- **Role-play rating:** 5/5 (tutor's rating)
+- **Learner feedback:** Liked: (none given) · Improve: (none given) · Rating: (none given)
+- **Carry-over to next lesson:** Homework: name 5 places near home out loud and where each is (*La farmacia está al lado del banco*); write 5 lines about the neighbourhood, using Pablo's text as a model.
