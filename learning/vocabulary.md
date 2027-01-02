@@ -659,6 +659,9 @@ _The week starts on Monday. Days are masculine and written with a small letter. 
 | el fin de semana | ehl feen deh seh-MAH-nah | weekend (Spain, spoken: *el finde*) | 33 |
 | ¿Qué día es hoy? | keh DEE-ah ehs oy | What day is it today? | 33 |
 | de lunes a viernes | deh LOO-nehs ah BYEHR-nehs | Monday to Friday | 33 |
+| entre semana | EHN-treh seh-MAH-nah | on weekdays | 33 |
+| el día laborable | ehl DEE-ah lah-boh-RAH-bleh | working day | 33 |
+| ¡Hasta el sábado! | AHS-tah ehl SAH-bah-doh | See you on Saturday! (*hasta* + day) | 33 |
 
 ## 🔁 How often
 _*Nunca* goes before the verb, or after it with *no*: *Nunca desayuno* = *No desayuno nunca*._

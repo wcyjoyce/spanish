@@ -106,10 +106,24 @@ Deck: [2027-01-04_days-of-the-week](../flashcards/2027-01-04_days-of-the-week.md
 
 ---
 
-## Session notes _(filled in after the lesson)_
-- **Done:** ☐
+## Session notes _(from the dashboard lesson, Sat 2 Jan 2027, 21 min)_
+- **Done:** ✅ 2027-01-02 (21 min, in the dashboard; taken two days early)
 - **Wins 🎉:**
+  - Warm-up: *La farmacia está al lado del banco* with *del*, and all four direction phrases right
+  - Days with the right article: *Hoy es lunes*, *Trabajo el viernes*, *Descanso el domingo*, *Estudio español los sábados* (every week)
+  - *de lunes a viernes* and *todos los días* used correctly
+  - Fixed every slip on the second try (*de un parque*, *descanso*, *fines de semana*, *puedes*)
+  - Role-play with Lucía: *no trabajo los lunes*, *buena idea, pero…*, *¡Hasta el sábado!*
 - **Mistakes and corrections:**
-- **Role-play rating:**
-- **Learner feedback:** Liked: · Improve: · Rating:
-- **Carry-over to next lesson:**
+  - *hay un bar enfrente del parque* (for "a park") → **enfrente de un parque** (*del* = de + el; with *un* it stays *de un*)
+  - *si, trabajo martes* → **Sí, trabajo el martes.** (*el* + day = on…; *sí* = yes has an accent)
+  - *sábado por la tarde es perfecto* → **el sábado por la tarde…** (a day in a sentence needs *el*)
+  - *no trabajo el lunes* (every week) → **no trabajo los lunes** (*los* = every Monday)
+  - *estudio el miércoles* → **Estudio español el miércoles.** (the task asked what)
+  - *samana* → **semana**; *descando* → **descanso** (spelling)
+  - *Sí, no practico el domingo…* → **Sí, buena idea, pero el domingo no puedo…** (*sí, no* sounds contradictory; *no puedo* = I can't)
+  - *¿puede practicar…?* to Lucía → **¿Puedes practicar el sábado?** (a friend: *tú*)
+  - *¡Hasta luego!* to end a plan → **¡Hasta el sábado!** (*hasta* + day = see you on…)
+- **Role-play rating:** 4/5 (tutor's rating)
+- **Learner feedback:** Liked: (none given) · Improve: (none given) · Rating: (none given)
+- **Carry-over to next lesson:** *el* vs *los* with days; *del* vs *de un*. Homework: say one thing you do each day this week (*El lunes trabajo. El martes…*); write 3 weekly habits with *los*.
