@@ -49,7 +49,7 @@ _Possible trip to Spain or a Spanish-speaking country in Q2 2027: tentative, not
 - **No English in role-plays.** The tutor's role-play lines are Spanish only, with no translation; a brand-new word still gets its first-time English right after the line (added 21 Dec 2026, from Lesson 18 feedback).
 - **Warm-up reviews the week.** Start each lesson by revisiting what this week's earlier lessons taught (last week's, on a Monday), not with "how are you?", which has been practised plenty (added 21 Dec 2026, from Lesson 18 feedback).
 - **Plan follows my pace, at checkpoints only.** At each checkpoint, review my progress and adjust the plan and schedule: if I'm ahead, move the schedule earlier; never move it between checkpoints. Keep the original plan for reference (added 28 Dec 2026).
-- **Role-play audio: listen first.** Each of the role-play character's lines gets one ▶ for the whole line before the words, then the words with a ▶ after each sentence (added 29 Dec 2026).
+- **Role-play audio: listen first.** In role-plays only, each of the character's lines gets one ▶ for the whole line before the words, then the words with a ▶ after each sentence. Other Spanish (dialogues, readings, examples) has a ▶ at the end of each sentence (added 29 Dec 2026; limited to role-plays 2 Jan 2027).
 - **Fillers are for speaking.** Spoken fillers stay spoken: never ask the learner to use *pues*, *bueno* (or other fillers) in a written or typed sentence, where they sound unnatural. It's enough that they understand them; use them in spoken tasks only (added 1 Jan 2027, from Lesson 32 feedback).
 - **Smaller lessons.** One main grammar topic per lesson. Numbers get a lesson of their own rather than being added on top of grammar (added 7 Dec, from Lesson 6 feedback).
 
@@ -80,6 +80,7 @@ None provided yet. Tutor to suggest; save any added under `resources/`.
 - 
 
 ## Change log
+- 2027-01-02: Whole-line role-play audio now appears in role-plays only; other Spanish sentences have their ▶ at the end of each sentence.
 - 2027-01-01: Lesson 32 feedback: never ask for *pues / bueno* in written sentences (spoken only). Lesson 31 feedback: *en la esquina* = "at the corner".
 - 2026-12-29: Role-play lines: one ▶ for the whole line first, then the words with a ▶ per sentence (dashboard lessons and tutor chat).
 - 2026-12-28: Checkpoint reviews: the plan and schedule adjust to my pace at each checkpoint (and only then); original plan kept as `learning/2026-12-01-plan.md`. Checkpoint 1 review moved the schedule 1 week earlier.

@@ -85,6 +85,7 @@ def _inline(t):
 def render_md(text):
     lines = text.splitlines()
     out, i = [], 0
+    rp_section = False  # inside a 🎭 role-play section: character lines get one ▶ for the whole line
     while i < len(lines):
         ln = lines[i]
         s = ln.strip()
@@ -96,6 +97,7 @@ def render_md(text):
         m = re.match(r"^(#{1,4})\s+(.*)", s)
         if m:
             lvl = min(4, len(m[1]) + 1)
+            rp_section = bool(re.search(r"role-play|🎭", m[2], re.I))
             out.append(f"<h{lvl}>{_inline(m[2])}</h{lvl}>"); i += 1; continue
         if s.startswith("|"):
             rows = []
@@ -142,10 +144,10 @@ def render_md(text):
                 for part in parts:
                     spoken = re.sub(r"\([^)]*\)", "", strip_md(part)).strip()
                     spoken_all.append(spoken)
-                    btn = f'<button class="say" data-say="{_html.escape(spoken, quote=True)}" aria-label="Play">▶</button> ' if spoken else ""
-                    html_parts.append(btn + _inline(part))
+                    btn = f' <button class="say" data-say="{_html.escape(spoken, quote=True)}" aria-label="Play">▶</button>' if spoken else ""
+                    html_parts.append(_inline(part) + btn)  # ▶ at the end of each sentence
                 who = strip_md(m2[1]).strip().lower()
-                if who not in ("tú", "tu", "you"):
+                if rp_section and who not in ("tú", "tu", "you"):
                     # role-play character line: one ▶ for the whole line first (listen before reading),
                     # then the words, with a ▶ after each sentence (none when it's a single sentence)
                     whole = " ".join(x for x in spoken_all if x)
@@ -156,7 +158,7 @@ def render_md(text):
                     else:
                         words = _inline(parts[0]) if parts else ""
                     return f'<span class="rp-line">{_inline(label)}{big}<span class="rp-words">{words}{tr}</span></span>'
-                return _inline(label) + " ".join(html_parts) + tr
+                return _inline(label) + " " + " ".join(html_parts) + tr
             out.append("<blockquote>" + "<br>".join(_bq(x) for x in buf if x) + "</blockquote>")
             continue
         if re.match(r"^([-*]|\d+\.)\s", s):

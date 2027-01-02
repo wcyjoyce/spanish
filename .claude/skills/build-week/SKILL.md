@@ -40,4 +40,4 @@ description: Build the next week's Spanish lesson files, flashcard decks and aud
 8. **Show the learner** each file group (lessons, flashcards, plan links), walk them through it, and **ask before committing**.
 
 ## Role-play lines
-Write scripted role-play lines as `> **Name:** Spanish line {English}`. The dashboard gives each character line one ▶ for the whole line first, then the words with a ▶ per sentence; `**Tú:**` lines (the learner's) keep a ▶ per sentence only.
+Write scripted role-play lines as `> **Name:** Spanish line {English}` under a heading with 🎭 or "Role-play". There, the dashboard gives each character line one ▶ for the whole line first, then the words with a ▶ per sentence; `**Tú:**` lines (the learner's) keep a ▶ per sentence only. Everywhere else (dialogues, readings, examples), each sentence gets its ▶ at the end.
